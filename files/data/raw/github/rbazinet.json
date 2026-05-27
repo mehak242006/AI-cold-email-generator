@@ -1,0 +1,54 @@
+{
+  "source": "github",
+  "username": "rbazinet",
+  "name": "Rob Bazinet",
+  "bio": "Entrepreneur, Ruby on Rails specialist, Go, long-time .NET and bootstrapping at http://stillriversoftware.com . Community editor at InfoQ. Runner and Dad.",
+  "company": "https://stillriversoftware.com",
+  "location": "Woodstock, CT",
+  "blog": "https://accidentaltechnologist.com",
+  "followers": 62,
+  "public_repos": 50,
+  "top_language": "Ruby",
+  "domain": "Software Engineering",
+  "seniority": "junior/unknown",
+  "top_repos": [
+    {
+      "name": "accidentaltechnologist.github.io",
+      "description": null,
+      "language": null,
+      "stars": 0,
+      "topics": [],
+      "updated_at": "2025-08-08T02:22:42Z"
+    },
+    {
+      "name": "stillriversoftware.github.io",
+      "description": "Still River Software Company",
+      "language": null,
+      "stars": 0,
+      "topics": [],
+      "updated_at": "2025-08-08T02:21:52Z"
+    },
+    {
+      "name": "stillrivergunworks.github.io",
+      "description": "Still River Gun Works Landing Page",
+      "language": "CSS",
+      "stars": 0,
+      "topics": [],
+      "updated_at": "2025-08-08T01:59:22Z"
+    }
+  ],
+  "total_stars": 0,
+  "activity": {
+    "recent_pushes": 1,
+    "recent_prs": 3,
+    "recent_issues": 0,
+    "repos_recently_active": [
+      "compound-engineering-plugin",
+      "claude-code",
+      "reissue",
+      "openclaw",
+      "discharger"
+    ]
+  },
+  "topics": []
+}

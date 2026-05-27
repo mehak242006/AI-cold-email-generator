@@ -1,0 +1,4157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Reachly — Personalized Outreach</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"/>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400;1,700&family=IBM+Plex+Mono:wght@400;500&family=Syne:wght@400;500;700&display=swap" rel="stylesheet"/>
+<style>
+
+*{margin:0;padding:0;box-sizing:border-box}
+:root{
+  --ink:#0a0a0a;
+  --paper:#f3efe8;
+  --white:#ffffff;
+  --ui-bg-a:rgba(26,63,255,0.12);
+  --ui-bg-b:rgba(26,63,255,0.08);
+  --ui-surface:#ffffff;
+  --ui-surface-soft:#f8f4ec;
+  --ui-dark-a:#0a0a0a;
+  --ui-dark-b:#171717;
+  --accent:#1a3fff;
+  --accent-dim:#e8edff;
+  --segment-glow:rgba(26,63,255,0.1);
+  --segment-grad-start:#1a3fff;
+  --segment-grad-end:#4f7bff;
+  --segment-grad-soft:rgba(79,123,255,0.12);
+  --muted:#6b6560;
+  --border:#ddd9d2;
+  --card:#ffffff;
+  --success:#1a7a4a;
+  --success-bg:#e6f4ed;
+  --accent-pop:#ff7a59;
+  --accent-soft:#fff0eb;
+  --radius:12px;
+  --radius-lg:20px;
+}
+html{scroll-behavior:smooth;font-size:16px}
+body{
+  font-family:'Syne',sans-serif;
+  background:
+    radial-gradient(1200px 500px at 8% -5%,var(--ui-bg-a),transparent 55%),
+    radial-gradient(1000px 500px at 100% 0%,var(--ui-bg-b),transparent 60%),
+    radial-gradient(700px 420px at 15% 75%,rgba(255,255,255,0.7),transparent 65%),
+    linear-gradient(180deg,rgba(255,255,255,0.35) 0%,rgba(255,255,255,0) 25%),
+    var(--paper);
+  color:var(--ink);
+  line-height:1.6;
+  min-height:100vh;
+}
+body::before,
+body::after{
+  content:'';
+  position:fixed;
+  width:340px;height:340px;
+  border-radius:50%;
+  z-index:-1;
+  filter:blur(28px);
+  pointer-events:none;
+}
+body::before{
+  left:-120px;top:180px;
+  background:radial-gradient(circle, rgba(255,122,89,0.26) 0%, rgba(255,122,89,0) 72%);
+  animation:floatAuraA 14s ease-in-out infinite;
+}
+body::after{
+  right:-120px;bottom:100px;
+  background:radial-gradient(circle, rgba(26,63,255,0.24) 0%, rgba(26,63,255,0) 74%);
+  animation:floatAuraB 16s ease-in-out infinite;
+}
+@keyframes floatAuraA{0%,100%{transform:translateY(0)}50%{transform:translateY(26px)}}
+@keyframes floatAuraB{0%,100%{transform:translateY(0)}50%{transform:translateY(-24px)}}
+
+.mouse-glow{
+  position:fixed;
+  left:0;top:0;
+  width:220px;height:220px;
+  border-radius:50%;
+  background:radial-gradient(circle, rgba(255,122,89,0.18) 0%, rgba(255,122,89,0) 65%);
+  transform:translate(-50%,-50%);
+  pointer-events:none;
+  z-index:2;
+  opacity:0;
+  transition:opacity .25s ease;
+}
+
+::selection{background:var(--accent-soft);color:var(--ink)}
+
+/* ── Typography ──────────────────────────────────────────────────────────── */
+.serif{font-family:'Playfair Display',serif}
+.mono{font-family:'IBM Plex Mono',monospace}
+h1,h2,h3{line-height:1.15;letter-spacing:-0.02em}
+
+/* ── Nav ─────────────────────────────────────────────────────────────────── */
+nav{
+  position:fixed;top:0;left:0;right:0;z-index:100;
+  display:flex;align-items:center;justify-content:space-between;
+  padding:0 40px;height:60px;
+  background:linear-gradient(110deg,rgba(255,255,255,0.9) 0%,var(--accent-dim) 100%);
+  backdrop-filter:blur(16px);
+  border-bottom:1px solid rgba(0,0,0,0.08);
+  box-shadow:0 8px 30px rgba(12,16,34,0.08);
+}
+nav::after{
+  content:'';
+  position:absolute;
+  left:0;right:0;bottom:-1px;height:2px;
+  background:linear-gradient(90deg,var(--segment-grad-start),var(--accent-pop),var(--segment-grad-end));
+  opacity:.75;
+}
+.nav-logo{
+  display:flex;align-items:center;gap:10px;
+  cursor:pointer;text-decoration:none;
+}
+.nav-logo-mark{
+  width:30px;height:30px;background:var(--ink);border-radius:8px;
+  display:flex;align-items:center;justify-content:center;
+  font-family:'Playfair Display',serif;font-weight:700;
+  color:var(--paper);font-size:15px;
+}
+.nav-logo-text{
+  font-family:'Playfair Display',serif;
+  font-weight:700;font-size:19px;color:var(--ink);
+}
+.nav-links{display:flex;align-items:center;gap:6px}
+.nav-right{display:flex;align-items:center;gap:10px}
+.nav-link{
+  padding:6px 14px;border-radius:8px;
+  font-size:14px;font-weight:500;color:var(--muted);
+  text-decoration:none;transition:all 0.15s;border:none;
+  background:none;cursor:pointer;font-family:'Syne',sans-serif;
+}
+.nav-link:hover{color:var(--ink);background:rgba(0,0,0,0.05)}
+.nav-auth-btn{
+  padding:8px 14px;border-radius:9px;
+  font-size:13px;font-weight:600;
+  border:1px solid rgba(0,0,0,0.1);
+  background:rgba(255,255,255,0.82);
+  color:var(--ink);cursor:pointer;font-family:'Syne',sans-serif;
+  transition:all 0.18s;
+}
+.nav-auth-btn:hover{background:var(--white);transform:translateY(-1px)}
+.nav-cta{
+  padding:8px 20px;background:linear-gradient(90deg,var(--segment-grad-start),var(--segment-grad-end));color:var(--paper);
+  border-radius:9px;font-size:14px;font-weight:500;
+  border:none;cursor:pointer;font-family:'Syne',sans-serif;
+  transition:all 0.18s;
+  box-shadow:0 10px 24px rgba(26,63,255,0.24);
+}
+.nav-cta:hover{transform:translateY(-1px) scale(1.01);filter:brightness(0.97)}
+.user-menu-wrap{position:relative;display:none}
+.user-icon-btn{
+  width:36px;height:36px;border-radius:50%;
+  border:1px solid rgba(0,0,0,0.1);
+  background:linear-gradient(90deg,var(--segment-grad-start),var(--segment-grad-end));
+  color:var(--paper);font-weight:700;cursor:pointer;
+  font-family:'IBM Plex Mono',monospace;
+}
+.user-menu-panel{
+  position:absolute;right:0;top:44px;
+  width:min(360px,92vw);
+  background:linear-gradient(165deg,var(--accent-dim) 0%,var(--ui-surface) 42%);
+  border:1px solid rgba(0,0,0,0.08);
+  border-radius:14px;
+  box-shadow:0 20px 50px rgba(12,16,34,0.22);
+  padding:12px;
+  display:none;
+}
+.user-menu-panel.open{display:block}
+.user-menu-head{
+  margin-bottom:10px;
+  padding-bottom:10px;
+  border-bottom:1px dashed rgba(0,0,0,0.12);
+}
+.user-menu-name{font-weight:700;font-size:13px;color:var(--ink)}
+.user-menu-email{font-size:12px;color:var(--muted)}
+
+/* ── Pages ───────────────────────────────────────────────────────────────── */
+.page{display:none}
+.page.active{display:block}
+
+/* ── Hero ────────────────────────────────────────────────────────────────── */
+.hero{
+  min-height:100vh;display:flex;flex-direction:column;
+  align-items:center;justify-content:center;
+  padding:100px 40px 80px;text-align:left;
+  position:relative;overflow:hidden;
+}
+.hero-grid{
+  position:absolute;inset:0;
+  background-image:
+    linear-gradient(var(--border) 1px,transparent 1px),
+    linear-gradient(90deg,var(--border) 1px,transparent 1px);
+  background-size:60px 60px;
+  opacity:0.35;
+  pointer-events:none;
+}
+.hero-glow{
+  position:absolute;
+  width:600px;height:600px;
+  background:radial-gradient(circle,var(--segment-glow) 0%,transparent 70%);
+  top:50%;left:50%;transform:translate(-50%,-55%);
+  pointer-events:none;
+  animation:floatGlow 9s ease-in-out infinite;
+}
+@keyframes floatGlow{
+  0%,100%{transform:translate(-50%,-55%) scale(1)}
+  50%{transform:translate(-47%,-52%) scale(1.08)}
+}
+.hero-tag{
+  display:inline-flex;align-items:center;gap:8px;
+  background:rgba(255,255,255,0.86);border:1px solid rgba(0,0,0,0.06);
+  border-radius:999px;padding:6px 16px;
+  font-family:'IBM Plex Mono',monospace;
+  font-size:11px;font-weight:500;color:var(--muted);
+  letter-spacing:0.06em;text-transform:uppercase;
+  margin-bottom:32px;position:relative;z-index:1;
+}
+.hero-tag-dot{
+  width:6px;height:6px;border-radius:50%;
+  background:var(--accent);
+  animation:pulse 2s ease-in-out infinite;
+}
+@keyframes pulse{0%,100%{opacity:1;transform:scale(1)}50%{opacity:0.5;transform:scale(0.8)}}
+.hero-title{
+  font-family:'Playfair Display',serif;
+  font-size:clamp(3rem,7vw,5.5rem);
+  font-weight:700;
+  line-height:1.05;
+  letter-spacing:-0.03em;
+  color:var(--ink);
+  max-width:900px;
+  position:relative;z-index:1;
+  margin-bottom:24px;
+}
+.hero-title em{
+  font-style:italic;color:var(--accent);
+}
+.hero-sub{
+  font-size:18px;color:var(--muted);
+  max-width:520px;line-height:1.7;
+  position:relative;z-index:1;
+  margin-bottom:44px;
+  font-weight:500;
+}
+.hero-actions{
+  display:flex;gap:14px;flex-wrap:wrap;
+  justify-content:flex-start;
+  position:relative;z-index:1;
+  margin-bottom:34px;
+}
+.btn-primary{
+  padding:14px 32px;background:linear-gradient(90deg,var(--segment-grad-start),var(--segment-grad-end));color:var(--paper);
+  border-radius:10px;font-size:15px;font-weight:500;
+  border:none;cursor:pointer;font-family:'Syne',sans-serif;
+  transition:all 0.18s;letter-spacing:-0.01em;
+  box-shadow:0 12px 26px rgba(26,63,255,0.24);
+}
+.btn-primary:hover{transform:translateY(-2px) scale(1.01);filter:brightness(0.97)}
+.btn-secondary{
+  padding:13px 28px;background:rgba(255,255,255,0.7);color:var(--ink);
+  border-radius:10px;font-size:15px;font-weight:500;
+  border:1.5px solid var(--border);cursor:pointer;font-family:'Syne',sans-serif;
+  transition:all 0.18s;
+}
+.btn-secondary:hover{border-color:var(--ink);background:var(--white)}
+
+/* stats row */
+.hero-stats{
+  display:flex;gap:48px;flex-wrap:wrap;justify-content:center;
+  position:relative;z-index:1;
+}
+.stat{
+  text-align:center;
+  background:rgba(255,255,255,0.72);
+  border:1px solid rgba(0,0,0,0.06);
+  border-radius:14px;
+  padding:14px 18px;
+  min-width:120px;
+  backdrop-filter:blur(4px);
+}
+.stat-n{
+  font-family:'Playfair Display',serif;
+  font-size:2rem;font-weight:700;color:var(--ink);
+  letter-spacing:-0.03em;line-height:1;margin-bottom:4px;
+}
+.stat-l{font-size:13px;color:var(--muted);font-weight:400}
+
+.hero-shell{
+  width:min(1220px,100%);
+  display:grid;
+  grid-template-columns:1.05fr 0.95fr;
+  gap:32px;
+  align-items:center;
+  position:relative;
+  z-index:1;
+}
+.hero-copy{position:relative}
+.hero-copy .hero-title,
+.hero-copy .hero-sub,
+.hero-copy .hero-actions,
+.hero-copy .hero-stats{margin-left:0}
+.hero-note{
+  margin-top:16px;
+  font-size:12px;
+  color:var(--muted);
+  font-family:'IBM Plex Mono',monospace;
+  letter-spacing:0.03em;
+}
+.hero-visual{
+  position:relative;
+  min-height:520px;
+  border-radius:28px;
+  overflow:hidden;
+  border:1px solid rgba(10,10,10,0.08);
+  background:
+    radial-gradient(500px 220px at 80% 0%,var(--segment-grad-soft),transparent 60%),
+    linear-gradient(155deg,rgba(255,255,255,0.93) 0%,var(--accent-dim) 100%);
+  box-shadow:0 30px 80px rgba(12,16,34,0.18);
+}
+.hero-visual::before{
+  content:'';
+  position:absolute;
+  inset:0;
+  background-image:
+    linear-gradient(rgba(10,10,10,0.07) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(10,10,10,0.07) 1px, transparent 1px);
+  background-size:42px 42px;
+  opacity:0.22;
+  pointer-events:none;
+}
+.visual-chip{
+  position:absolute;
+  padding:7px 11px;
+  border-radius:999px;
+  font-family:'IBM Plex Mono',monospace;
+  font-size:10px;
+  letter-spacing:0.05em;
+  text-transform:uppercase;
+  background:rgba(255,255,255,0.86);
+  border:1px solid rgba(10,10,10,0.1);
+  box-shadow:0 10px 24px rgba(10,10,10,0.08);
+  animation:floatTag 7s ease-in-out infinite;
+}
+.visual-chip.c1{top:18px;left:18px}
+.visual-chip.c2{top:18px;right:18px;animation-delay:1.2s}
+.visual-chip.c3{bottom:20px;left:20px;animation-delay:2.4s}
+@keyframes floatTag{
+  0%,100%{transform:translateY(0)}
+  50%{transform:translateY(-8px)}
+}
+.visual-stack{
+  position:absolute;
+  left:50%;top:52%;
+  transform:translate(-50%,-50%);
+  width:min(430px,86%);
+  display:flex;
+  flex-direction:column;
+  gap:12px;
+}
+.glass-panel{
+  border-radius:16px;
+  border:1px solid rgba(10,10,10,0.12);
+  background:rgba(255,255,255,0.88);
+  box-shadow:0 16px 36px rgba(12,16,34,0.1);
+  padding:14px;
+}
+.panel-head{
+  display:flex;justify-content:space-between;align-items:center;
+  font-family:'IBM Plex Mono',monospace;
+  font-size:10px;text-transform:uppercase;letter-spacing:0.07em;
+  color:var(--muted);
+  margin-bottom:9px;
+}
+.panel-title{
+  font-size:13px;
+  color:var(--ink);
+  line-height:1.65;
+}
+.signal-row{display:flex;gap:8px;flex-wrap:wrap;margin-top:10px}
+.signal-pill{
+  padding:5px 9px;border-radius:999px;font-size:11px;
+  background:var(--segment-grad-soft);
+  border:1px solid rgba(26,63,255,0.2);
+  color:var(--ink);
+}
+.metric-grid{
+  display:grid;grid-template-columns:repeat(3,1fr);gap:8px;
+}
+.metric-cell{
+  border-radius:11px;padding:9px 8px;
+  background:rgba(255,255,255,0.78);
+  border:1px solid rgba(0,0,0,0.08);
+}
+.metric-k{font-size:10px;color:var(--muted);font-family:'IBM Plex Mono',monospace}
+.metric-v{font-size:14px;font-weight:700;letter-spacing:-0.02em}
+
+/* ── Segments section ────────────────────────────────────────────────────── */
+.section{padding:100px 40px;max-width:1200px;margin:0 auto}
+.section-label{
+  font-family:'IBM Plex Mono',monospace;
+  font-size:11px;font-weight:500;letter-spacing:0.08em;
+  text-transform:uppercase;color:var(--accent);
+  margin-bottom:16px;display:block;
+}
+.section-title{
+  font-family:'Playfair Display',serif;
+  font-size:clamp(2rem,4vw,3rem);font-weight:700;
+  letter-spacing:-0.03em;margin-bottom:16px;
+}
+.section-sub{
+  font-size:17px;color:var(--muted);max-width:500px;
+  line-height:1.7;margin-bottom:56px;font-weight:400;
+}
+
+/* segment tabs */
+.seg-tabs{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:40px}
+.seg-tab{
+  padding:9px 20px;border-radius:999px;
+  border:1.5px solid rgba(0,0,0,0.1);
+  background:rgba(255,255,255,0.75);color:var(--muted);
+  font-size:13px;font-weight:500;cursor:pointer;
+  font-family:'Syne',sans-serif;transition:all 0.15s;
+}
+.seg-tab.active{
+  background:linear-gradient(90deg,var(--segment-grad-start),var(--segment-grad-end));
+  color:var(--paper);
+  border-color:transparent;
+  box-shadow:0 8px 18px rgba(26,63,255,0.22);
+}
+.seg-tab:not(.active):hover{border-color:var(--ink);color:var(--ink)}
+
+/* segment content */
+.seg-content{
+  display:grid;grid-template-columns:1fr 1.5fr;
+  gap:28px;align-items:start;
+}
+.seg-info{
+  background:linear-gradient(160deg,var(--accent-dim) 0%,var(--ui-surface) 30%);
+  border:1px solid var(--border);
+  border-radius:var(--radius-lg);padding:32px;
+  box-shadow:0 18px 45px rgba(15,20,40,0.08);
+}
+.seg-icon{font-size:36px;margin-bottom:16px;display:block}
+.seg-info h3{
+  font-family:'Playfair Display',serif;
+  font-size:1.5rem;font-weight:700;margin-bottom:10px;
+  letter-spacing:-0.02em;
+}
+.seg-info p{color:var(--muted);line-height:1.7;margin-bottom:24px;font-size:15px}
+.seg-meta{margin-bottom:28px}
+.seg-meta-row{
+  display:flex;justify-content:space-between;align-items:center;
+  padding:9px 0;border-bottom:1px solid var(--border);
+  font-size:13px;
+}
+.seg-meta-row:last-child{border-bottom:none}
+.seg-meta-k{color:var(--muted);font-weight:500}
+.seg-meta-v{font-weight:600}
+.seg-autofill{
+  width:100%;padding:13px;
+  background:linear-gradient(90deg,var(--segment-grad-start),var(--segment-grad-end));
+  color:var(--paper);
+  border:none;border-radius:10px;font-size:14px;font-weight:500;
+  cursor:pointer;font-family:'Syne',sans-serif;transition:all 0.18s;
+}
+.seg-autofill:hover{filter:brightness(0.95)}
+
+/* email preview card */
+.email-preview{
+  background:var(--ui-surface);border:1px solid var(--border);
+  border-radius:var(--radius-lg);overflow:hidden;
+  box-shadow:0 18px 45px rgba(15,20,40,0.08);
+}
+.email-preview-header{
+  background:linear-gradient(90deg,var(--segment-grad-start),var(--segment-grad-end));
+  color:var(--paper);
+  padding:12px 18px;display:flex;align-items:center;
+  justify-content:space-between;
+}
+.email-preview-header span{
+  font-family:'IBM Plex Mono',monospace;
+  font-size:11px;font-weight:500;letter-spacing:0.05em;
+  opacity:0.7;
+}
+.email-preview-body{padding:22px}
+.email-field-label{
+  font-family:'IBM Plex Mono',monospace;
+  font-size:10px;font-weight:500;letter-spacing:0.07em;
+  text-transform:uppercase;color:var(--muted);margin-bottom:5px;
+}
+.email-subject{
+  font-size:14px;font-weight:600;color:var(--ink);
+  margin-bottom:16px;padding-bottom:14px;border-bottom:1px solid var(--border);
+}
+.email-body-text{
+  font-size:13px;line-height:1.85;color:#444;
+  white-space:pre-wrap;font-family:'IBM Plex Mono',monospace;
+}
+.email-followup{
+  margin-top:16px;padding-top:16px;border-top:1px solid var(--border);
+}
+.email-followup p{font-size:13px;line-height:1.75;color:#666}
+
+/* ── How it works ────────────────────────────────────────────────────────── */
+.hiw-bg{background:var(--white);border-top:1px solid var(--border);border-bottom:1px solid var(--border)}
+.hiw-inner{max-width:800px;margin:0 auto;padding:100px 40px}
+.steps{display:flex;flex-direction:column;gap:0}
+.step{display:flex;gap:28px;position:relative;padding-bottom:36px}
+.step:last-child{padding-bottom:0}
+.step-line{
+  position:absolute;left:19px;top:42px;bottom:0;
+  width:1.5px;background:linear-gradient(to bottom,var(--accent),transparent);
+}
+.step-num{
+  flex-shrink:0;width:40px;height:40px;border-radius:50%;
+  background:var(--ink);color:var(--paper);
+  display:flex;align-items:center;justify-content:center;
+  font-family:'IBM Plex Mono',monospace;font-size:12px;font-weight:500;
+  z-index:1;
+}
+.step-body{padding-top:8px}
+.step-body h3{font-size:16px;font-weight:700;margin-bottom:6px;letter-spacing:-0.01em}
+.step-body p{color:var(--muted);font-size:15px;line-height:1.7;font-weight:400}
+
+/* ── Features ────────────────────────────────────────────────────────────── */
+.features-grid{
+  display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));
+  gap:20px;
+}
+.feature-card{
+  background:linear-gradient(160deg,var(--ui-surface-soft) 0%,var(--ui-surface) 65%);
+  border:1px solid var(--border);
+  border-radius:var(--radius-lg);padding:28px;
+  transition:all 0.2s;
+}
+.feature-card:hover{transform:translateY(-6px) rotate(-0.2deg);box-shadow:0 20px 46px rgba(12,16,34,0.14)}
+.feature-card:nth-child(1){background:linear-gradient(150deg,#eef4ff 0%,#ffffff 62%)}
+.feature-card:nth-child(2){background:linear-gradient(150deg,#fff8e8 0%,#ffffff 62%)}
+.feature-card:nth-child(3){background:linear-gradient(150deg,#ffeef8 0%,#ffffff 62%)}
+.feature-card:nth-child(4){background:linear-gradient(150deg,#ecfbf4 0%,#ffffff 62%)}
+.feature-icon{
+  width:44px;height:44px;border-radius:12px;
+  display:flex;align-items:center;justify-content:center;
+  font-size:20px;margin-bottom:16px;
+}
+.feature-card h3{font-size:16px;font-weight:700;margin-bottom:8px;letter-spacing:-0.01em}
+.feature-card p{font-size:14px;color:var(--muted);line-height:1.7;font-weight:400}
+
+/* ── Pricing model ───────────────────────────────────────────────────────── */
+.pricing-grid{
+  display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+  gap:20px;
+}
+.price-card{
+  background:linear-gradient(165deg,var(--accent-dim) 0%,var(--ui-surface) 45%);
+  border:1px solid var(--border);
+  border-radius:18px;
+  padding:24px;
+  box-shadow:0 14px 36px rgba(12,16,34,0.08);
+  transition:transform .2s ease, box-shadow .2s ease;
+}
+.price-card:hover{transform:translateY(-5px);box-shadow:0 20px 42px rgba(12,16,34,0.12)}
+.price-tier{
+  font-family:'IBM Plex Mono',monospace;
+  font-size:11px;letter-spacing:0.08em;text-transform:uppercase;
+  color:var(--accent);font-weight:700;margin-bottom:8px;
+}
+.price-card h3{
+  font-family:'Playfair Display',serif;
+  font-size:1.45rem;letter-spacing:-0.02em;
+  margin-bottom:8px;
+}
+.price-amount{
+  display:inline-block;
+  margin-bottom:10px;
+  padding:5px 10px;
+  border-radius:999px;
+  font-family:'IBM Plex Mono',monospace;
+  font-size:11px;
+  background:rgba(255,255,255,0.78);
+  border:1px solid rgba(0,0,0,0.08);
+}
+.price-card p{
+  font-size:14px;color:var(--muted);line-height:1.7;
+}
+.price-card ul{
+  margin-top:14px;padding-left:18px;
+}
+.price-card li{
+  margin:6px 0;font-size:13px;color:var(--ink);
+}
+
+/* ── Team ────────────────────────────────────────────────────────────────── */
+.team-bg{background:linear-gradient(130deg,var(--ui-dark-a) 0%,var(--ui-dark-b) 100%)}
+.team-inner{max-width:900px;margin:0 auto;padding:100px 40px;text-align:center}
+.team-title{
+  font-family:'Playfair Display',serif;
+  font-size:clamp(2rem,4vw,3rem);font-weight:700;
+  color:var(--paper);letter-spacing:-0.03em;margin-bottom:16px;
+}
+.team-sub{color:rgba(245,242,237,0.5);font-size:17px;margin-bottom:56px;font-weight:400}
+.team-grid{
+  display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));
+  gap:20px;
+}
+.team-card{
+  background:rgba(255,255,255,0.05);
+  border:1px solid rgba(255,255,255,0.1);
+  border-radius:var(--radius-lg);padding:32px 24px;
+  text-align:center;transition:all 0.2s;
+  backdrop-filter:blur(3px);
+}
+.team-card:hover{background:rgba(255,255,255,0.11);border-color:rgba(255,255,255,0.25);transform:translateY(-3px)}
+.team-avatar{
+  width:64px;height:64px;border-radius:50%;
+  margin:0 auto 16px;display:flex;align-items:center;
+  justify-content:center;font-weight:700;font-size:18px;
+  font-family:'Playfair Display',serif;
+}
+.team-card h3{
+  font-family:'Playfair Display',serif;
+  font-size:17px;font-weight:700;color:var(--paper);
+  margin-bottom:4px;
+}
+.team-card p{color:rgba(245,242,237,0.45);font-size:13px;font-weight:400}
+
+/* ── CTA band ────────────────────────────────────────────────────────────── */
+.cta-band{
+  background:linear-gradient(120deg,var(--segment-grad-start) 0%,var(--segment-grad-end) 100%);
+  padding:80px 40px;text-align:center;
+}
+.cta-band h2{
+  font-family:'Playfair Display',serif;
+  font-size:clamp(1.8rem,4vw,2.8rem);font-weight:700;
+  color:white;letter-spacing:-0.03em;margin-bottom:14px;
+}
+.cta-band p{color:rgba(255,255,255,0.7);font-size:17px;margin-bottom:32px;font-weight:400}
+.cta-band-btn{
+  padding:14px 36px;background:white;color:var(--accent);
+  border:none;border-radius:10px;font-size:15px;font-weight:700;
+  cursor:pointer;font-family:'Syne',sans-serif;
+  transition:all 0.18s;
+}
+.cta-band-btn:hover{transform:translateY(-2px);box-shadow:0 8px 28px rgba(0,0,0,0.2)}
+
+/* ── Footer ──────────────────────────────────────────────────────────────── */
+footer{
+  background:linear-gradient(130deg,var(--ui-dark-b) 0%,var(--ui-dark-a) 100%);
+  padding:48px 40px 32px;
+  display:flex;align-items:center;justify-content:space-between;
+  flex-wrap:wrap;gap:24px;
+}
+.footer-logo{
+  font-family:'Playfair Display',serif;
+  font-size:20px;font-weight:700;color:var(--paper);
+}
+.footer-mid{
+  font-size:13px;color:rgba(245,242,237,0.35);text-align:center;font-weight:400;
+}
+.footer-right{font-size:13px;color:rgba(245,242,237,0.35);font-weight:400}
+
+/* ── Generator page ──────────────────────────────────────────────────────── */
+.gen-page{
+  min-height:100vh;padding-top:60px;
+  background:
+    linear-gradient(155deg,var(--accent-dim) 0%,rgba(255,255,255,0) 45%),
+    radial-gradient(900px 500px at 100% 10%,var(--ui-bg-a),transparent 65%),
+    var(--paper);
+}
+.gen-header{
+  background:linear-gradient(130deg,var(--accent-dim) 0%,var(--ui-surface) 44%);
+  border-bottom:1px solid var(--border);
+  padding:40px 40px 36px;
+}
+.gen-header-inner{max-width:1200px;margin:0 auto}
+.gen-header-inner h1{
+  font-family:'Playfair Display',serif;
+  font-size:clamp(1.8rem,3vw,2.4rem);font-weight:700;
+  letter-spacing:-0.03em;margin-bottom:8px;
+}
+.gen-header-inner p{color:var(--muted);font-size:16px;font-weight:400}
+
+.gen-body{max-width:1200px;margin:0 auto;padding:36px 40px}
+.gen-layout{
+  display:grid;grid-template-columns:420px 1fr;
+  gap:28px;align-items:start;
+}
+
+/* form card */
+.form-card{
+  background:linear-gradient(180deg,var(--accent-dim) 0%,var(--ui-surface) 22%);
+  border:1px solid var(--border);
+  border-radius:var(--radius-lg);padding:28px;
+  position:sticky;top:80px;
+  box-shadow:0 24px 56px rgba(12,16,34,0.1);
+}
+.form-card-title{
+  font-size:15px;font-weight:700;margin-bottom:20px;
+  letter-spacing:-0.01em;
+}
+.form-field{margin-bottom:16px}
+.form-label{
+  font-size:12px;font-weight:600;color:var(--ink);
+  margin-bottom:6px;display:block;letter-spacing:0.02em;
+  text-transform:uppercase;
+  font-family:'IBM Plex Mono',monospace;
+}
+.form-input{
+  width:100%;padding:10px 13px;
+  border:1.5px solid var(--border);border-radius:9px;
+  font-family:'Syne',sans-serif;font-size:14px;
+  background:var(--ui-surface-soft);color:var(--ink);
+  outline:none;transition:all 0.15s;
+}
+.form-input:focus{border-color:var(--accent);background:var(--ui-surface);box-shadow:0 0 0 3px rgba(26,63,255,0.1)}
+select.form-input{cursor:pointer}
+
+/* quick fill chips */
+.quick-fills{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:18px}
+.qf-chip{
+  padding:5px 12px;border-radius:999px;
+  border:1px solid var(--border);background:rgba(255,255,255,0.84);
+  font-size:12px;font-weight:500;color:var(--muted);
+  cursor:pointer;font-family:'Syne',sans-serif;transition:all 0.15s;
+}
+.qf-chip:hover{border-color:var(--ink);color:var(--ink);background:var(--white)}
+
+.mini-actions{display:flex;gap:8px;flex-wrap:wrap;margin-top:8px}
+.mini-btn{
+  padding:8px 10px;border-radius:8px;
+  border:1px solid var(--border);background:var(--paper);
+  color:var(--muted);font-size:12px;font-weight:600;
+  cursor:pointer;font-family:'Syne',sans-serif;transition:all 0.15s;
+}
+.mini-btn:hover{border-color:var(--ink);color:var(--ink);background:var(--white)}
+.mini-btn.primary{
+  background:linear-gradient(90deg,var(--segment-grad-start),var(--segment-grad-end));
+  color:var(--paper);border-color:transparent;
+}
+.mini-btn.primary:hover{filter:brightness(0.95)}
+
+.history-list{
+  margin-top:8px;padding:10px;border-radius:10px;
+  border:1px solid var(--border);background:var(--ui-surface-soft);
+  font-family:'IBM Plex Mono',monospace;font-size:11px;color:var(--muted);
+  max-height:120px;overflow:auto;
+}
+.history-item{padding:5px 0;border-bottom:1px dashed var(--border)}
+.history-item:last-child{border-bottom:none}
+
+.profile-plan-box{
+  border:1px solid var(--border);
+  border-radius:12px;
+  padding:12px;
+  background:linear-gradient(170deg,var(--ui-surface) 0%,var(--accent-dim) 100%);
+}
+.plan-summary{
+  margin-top:8px;
+  padding:9px 10px;
+  border-radius:10px;
+  border:1px solid rgba(0,0,0,0.08);
+  background:rgba(255,255,255,0.82);
+  font-size:12px;
+  color:var(--muted);
+  line-height:1.6;
+}
+.plan-price{font-weight:700;color:var(--ink)}
+.plan-credits{font-weight:700;color:var(--accent)}
+.form-helper{margin-top:6px;font-size:12px;color:var(--muted);font-family:'IBM Plex Mono',monospace}
+
+/* tone pills */
+.tone-pills{display:flex;flex-wrap:wrap;gap:7px;margin-top:6px}
+.tone-pill{
+  padding:7px 16px;border-radius:999px;
+  border:1.5px solid var(--border);background:transparent;
+  color:var(--muted);font-size:13px;font-weight:500;
+  cursor:pointer;font-family:'Syne',sans-serif;transition:all 0.15s;
+}
+.tone-pill.active{background:var(--ink);color:var(--paper);border-color:var(--ink)}
+.tone-pill:not(.active):hover{border-color:var(--ink);color:var(--ink)}
+
+/* segment theme picker */
+.seg-picker{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:6px}
+.seg-pill{
+  padding:9px 8px;border-radius:10px;
+  border:1.5px solid var(--border);background:var(--paper);
+  color:var(--muted);font-size:12px;font-weight:600;
+  cursor:pointer;text-align:center;font-family:'Syne',sans-serif;
+  transition:all 0.15s;line-height:1.4;
+}
+.seg-pill.active{
+  background:linear-gradient(90deg,var(--segment-grad-start),var(--segment-grad-end));
+  color:var(--paper);border-color:transparent;
+}
+.seg-pill:not(.active):hover{border-color:var(--ink);color:var(--ink)}
+
+/* tone desc */
+.tone-desc{
+  font-size:12px;color:var(--muted);
+  background:var(--paper);border-radius:8px;
+  padding:9px 12px;margin-top:10px;
+  border-left:2px solid var(--accent);
+  font-family:'IBM Plex Mono',monospace;
+  line-height:1.6;
+}
+
+/* goal tabs */
+.goal-grid{display:grid;grid-template-columns:1fr 1fr 1fr;gap:8px;margin-top:6px}
+.goal-btn{
+  padding:10px 6px;border-radius:10px;
+  border:1.5px solid var(--border);background:var(--paper);
+  color:var(--muted);font-size:12px;font-weight:500;
+  cursor:pointer;text-align:center;font-family:'Syne',sans-serif;
+  transition:all 0.15s;line-height:1.4;
+}
+.goal-btn .gico{font-size:16px;display:block;margin-bottom:3px}
+.goal-btn.active{background:var(--ink);color:var(--paper);border-color:var(--ink)}
+.goal-btn:not(.active):hover{border-color:var(--ink)}
+
+/* generate button */
+.gen-submit{
+  width:100%;padding:13px;background:linear-gradient(90deg,var(--segment-grad-start),var(--segment-grad-end));color:var(--paper);
+  border:none;border-radius:10px;font-size:15px;font-weight:600;
+  cursor:pointer;font-family:'Syne',sans-serif;margin-top:6px;
+  transition:all 0.18s;display:flex;align-items:center;justify-content:center;gap:10px;
+  box-shadow:0 12px 26px rgba(26,63,255,0.22);
+}
+.gen-submit:hover:not(:disabled){transform:translateY(-1px) scale(1.01);filter:brightness(0.97)}
+.gen-submit:disabled{opacity:0.5;cursor:not-allowed}
+
+/* api endpoint display */
+.api-badge{
+  display:flex;align-items:center;gap:8px;margin-top:14px;
+  padding:8px 12px;background:var(--ui-surface-soft);border-radius:8px;
+  border:1px solid var(--border);
+}
+.api-dot{width:6px;height:6px;border-radius:50%;background:#22c55e;animation:pulse 2s infinite}
+.api-url{font-family:'IBM Plex Mono',monospace;font-size:11px;color:var(--muted)}
+
+/* spinner */
+@keyframes spin{to{transform:rotate(360deg)}}
+.spinner{
+  width:16px;height:16px;border:2px solid rgba(255,255,255,0.3);
+  border-top-color:white;border-radius:50%;animation:spin 0.7s linear infinite;
+  flex-shrink:0;
+}
+
+/* output panel */
+.out-panel{min-height:400px}
+.out-panel{
+  position:relative;
+  background:linear-gradient(175deg,rgba(255,255,255,0.62) 0%,rgba(255,255,255,0.3) 100%);
+  border:1px solid rgba(10,10,10,0.08);
+  border-radius:22px;
+  padding:16px;
+}
+.out-empty{
+  background:var(--ui-surface);border:1.5px dashed var(--border);
+  border-radius:var(--radius-lg);padding:64px 24px;
+  text-align:center;color:var(--muted);
+}
+.out-empty-icon{
+  width:52px;height:52px;border-radius:50%;
+  border:1.5px dashed var(--border);
+  margin:0 auto 16px;display:flex;align-items:center;justify-content:center;
+  font-size:22px;
+}
+.out-empty h3{font-size:15px;font-weight:600;color:var(--ink);margin-bottom:6px}
+.out-empty p{font-size:14px}
+.out-success{
+  display:flex;align-items:center;gap:8px;
+  font-size:13px;color:var(--success);font-weight:600;margin-bottom:16px;
+}
+.out-success-dot{width:7px;height:7px;border-radius:50%;background:var(--success)}
+
+/* output cards */
+.out-card{
+  background:var(--ui-surface);border:1px solid var(--border);
+  border-radius:var(--radius-lg);overflow:hidden;margin-bottom:16px;
+  box-shadow:0 14px 36px rgba(12,16,34,0.08);
+  transition:transform .2s ease, box-shadow .2s ease;
+}
+.out-card:hover{transform:translateY(-3px);box-shadow:0 18px 40px rgba(12,16,34,0.12)}
+
+.reveal-ready{opacity:0;transform:translateY(18px);transition:opacity .5s ease, transform .5s ease}
+.reveal-visible{opacity:1;transform:translateY(0)}
+.out-card:last-child{margin-bottom:0}
+.out-card-head{
+  background:linear-gradient(90deg,var(--accent-dim) 0%,var(--ui-surface-soft) 72%);
+  border-bottom:1px solid var(--border);
+  padding:11px 18px;display:flex;align-items:center;justify-content:space-between;
+}
+.out-card-label{
+  font-family:'IBM Plex Mono',monospace;
+  font-size:11px;font-weight:500;letter-spacing:0.06em;
+  text-transform:uppercase;color:var(--muted);
+}
+.copy-btn{
+  padding:4px 12px;border-radius:6px;
+  border:1px solid var(--border);background:transparent;
+  font-family:'IBM Plex Mono',monospace;
+  font-size:11px;color:var(--muted);cursor:pointer;
+  transition:all 0.15s;
+}
+.copy-btn:hover{background:var(--accent);color:white;border-color:var(--accent)}
+.copy-btn.copied{background:#22c55e;color:white;border-color:#22c55e}
+.out-card-body{padding:18px 20px}
+.out-subj-label{
+  font-family:'IBM Plex Mono',monospace;
+  font-size:10px;font-weight:500;letter-spacing:0.07em;
+  text-transform:uppercase;color:var(--muted);margin-bottom:4px;
+}
+.out-subj{
+  font-size:14px;font-weight:600;color:var(--ink);
+  padding-bottom:12px;margin-bottom:12px;
+  border-bottom:1px solid var(--border);
+}
+.out-msg-label{
+  font-family:'IBM Plex Mono',monospace;
+  font-size:10px;font-weight:500;letter-spacing:0.07em;
+  text-transform:uppercase;color:var(--muted);margin-bottom:8px;
+}
+.out-msg{
+  font-size:14px;color:#333;line-height:1.85;
+  white-space:pre-wrap;font-family:'IBM Plex Mono',monospace;
+}
+
+/* tip box */
+.tip-box{
+  background:var(--accent-dim);border:1px solid rgba(26,63,255,0.2);
+  border-radius:10px;padding:12px 16px;
+  font-size:13px;color:#1a3fff;line-height:1.6;margin-top:16px;
+  box-shadow:0 10px 24px rgba(26,63,255,0.15);
+}
+
+/* error */
+.err-msg{
+  font-size:13px;color:#dc2626;
+  margin-bottom:10px;padding:9px 12px;
+  background:#fef2f2;border-radius:8px;border:1px solid #fecaca;
+}
+
+/* auth modal */
+.auth-modal{
+  position:fixed;inset:0;z-index:300;
+  display:none;align-items:center;justify-content:center;
+  padding:24px;
+}
+.auth-modal.open{display:flex}
+.auth-backdrop{
+  position:absolute;inset:0;
+  background:rgba(9,10,18,0.55);
+  backdrop-filter:blur(4px);
+}
+.auth-card{
+  position:relative;
+  width:min(460px,96vw);
+  background:linear-gradient(165deg,var(--accent-dim) 0%,var(--ui-surface) 42%);
+  border:1px solid rgba(0,0,0,0.08);
+  border-radius:20px;
+  box-shadow:0 30px 80px rgba(12,16,34,0.28);
+  padding:26px;
+}
+.auth-close{
+  position:absolute;top:12px;right:12px;
+  width:30px;height:30px;border-radius:50%;
+  border:1px solid rgba(0,0,0,0.1);background:rgba(255,255,255,0.8);
+  cursor:pointer;font-size:14px;
+}
+.auth-title{
+  font-family:'Playfair Display',serif;
+  font-size:1.8rem;letter-spacing:-0.03em;
+  margin-bottom:6px;
+}
+.auth-sub{font-size:14px;color:var(--muted);margin-bottom:18px}
+.auth-tabs{display:flex;gap:8px;margin-bottom:16px}
+.auth-tab{
+  flex:1;padding:9px 10px;border-radius:999px;
+  border:1px solid rgba(0,0,0,0.12);
+  background:rgba(255,255,255,0.72);cursor:pointer;
+  font-size:12px;font-weight:700;color:var(--muted);
+}
+.auth-tab.active{
+  color:var(--paper);border-color:transparent;
+  background:linear-gradient(90deg,var(--segment-grad-start),var(--segment-grad-end));
+}
+.auth-row{margin-bottom:12px}
+.auth-input{
+  width:100%;padding:11px 12px;border-radius:10px;
+  border:1.5px solid var(--border);
+  background:rgba(255,255,255,0.84);
+  font-size:14px;font-family:'Syne',sans-serif;
+}
+.auth-input:focus{outline:none;border-color:var(--accent);box-shadow:0 0 0 3px rgba(26,63,255,0.12)}
+.auth-inline{
+  display:flex;align-items:center;justify-content:space-between;
+  gap:10px;margin:2px 0 10px;
+}
+.auth-remember{
+  display:flex;align-items:center;gap:7px;
+  font-size:12px;color:var(--muted);
+}
+.auth-remember input{accent-color:var(--accent)}
+.auth-link-btn{
+  border:none;background:transparent;padding:0;
+  font-size:12px;font-weight:700;cursor:pointer;
+  color:var(--accent);
+}
+.auth-link-btn:hover{text-decoration:underline}
+.auth-submit{
+  width:100%;margin-top:4px;padding:11px 12px;border-radius:10px;
+  border:none;color:var(--paper);font-weight:700;cursor:pointer;
+  background:linear-gradient(90deg,var(--segment-grad-start),var(--segment-grad-end));
+  box-shadow:0 10px 22px rgba(26,63,255,0.2);
+}
+.auth-note{font-size:12px;color:var(--muted);margin-top:10px;line-height:1.5}
+.auth-msg{display:none;margin-top:10px;font-size:12px;padding:8px 10px;border-radius:8px}
+.auth-msg.ok{display:block;background:#ecfdf5;border:1px solid #86efac;color:#166534}
+.auth-msg.err{display:block;background:#fef2f2;border:1px solid #fecaca;color:#991b1b}
+
+/* upgrade modal */
+.upgrade-modal{
+  position:fixed;inset:0;z-index:320;
+  display:none;align-items:center;justify-content:center;
+  padding:24px;
+}
+.upgrade-modal.open{display:flex}
+.upgrade-backdrop{
+  position:absolute;inset:0;
+  background:rgba(9,10,18,0.55);
+  backdrop-filter:blur(4px);
+}
+.upgrade-card{
+  position:relative;
+  width:min(520px,96vw);
+  background:linear-gradient(165deg,var(--accent-dim) 0%,var(--ui-surface) 42%);
+  border:1px solid rgba(0,0,0,0.08);
+  border-radius:20px;
+  box-shadow:0 30px 80px rgba(12,16,34,0.28);
+  padding:24px;
+}
+.upgrade-card h3{
+  font-family:'Playfair Display',serif;
+  font-size:1.6rem;
+  letter-spacing:-0.03em;
+  margin-bottom:8px;
+}
+.upgrade-card p{font-size:14px;color:var(--muted);line-height:1.7}
+.upgrade-actions{display:flex;gap:8px;flex-wrap:wrap;margin-top:16px}
+
+/* payment section */
+.billing-wrap{
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:18px;
+}
+.billing-card{
+  border:1px solid var(--border);
+  border-radius:16px;
+  background:linear-gradient(170deg,var(--ui-surface) 0%,var(--accent-dim) 100%);
+  padding:18px;
+}
+.billing-title{font-size:15px;font-weight:700;margin-bottom:10px}
+.billing-grid{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.billing-grid .full{grid-column:1 / -1}
+.billing-note{
+  margin-top:10px;
+  font-size:12px;
+  color:var(--muted);
+  font-family:'IBM Plex Mono',monospace;
+}
+
+/* user profile panel */
+.user-profile-box{
+  border:1px solid var(--border);
+  border-radius:12px;
+  background:linear-gradient(170deg,var(--ui-surface) 0%,var(--accent-dim) 100%);
+  padding:12px;
+  margin-bottom:16px;
+}
+.user-profile-row{
+  display:flex;
+  justify-content:space-between;
+  gap:8px;
+  padding:6px 0;
+  border-bottom:1px dashed rgba(0,0,0,0.1);
+  font-size:12px;
+}
+.user-profile-row:last-child{border-bottom:none}
+.user-profile-k{color:var(--muted);font-family:'IBM Plex Mono',monospace}
+.user-profile-v{font-weight:700;color:var(--ink);text-align:right}
+
+/* profile page */
+.profile-page-wrap{
+  max-width:1040px;
+  margin:0 auto;
+  padding:36px 24px 60px;
+}
+.profile-grid{
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:16px;
+}
+.profile-card{
+  border:1px solid var(--border);
+  border-radius:16px;
+  background:linear-gradient(170deg,var(--ui-surface) 0%,var(--accent-dim) 100%);
+  padding:16px;
+}
+.profile-card.full{grid-column:1 / -1}
+.profile-title{font-size:15px;font-weight:700;margin-bottom:8px}
+.profile-list{
+  max-height:280px;
+  overflow:auto;
+  border:1px dashed var(--border);
+  border-radius:12px;
+  padding:10px;
+  background:#fff;
+}
+.profile-actions{
+  display:flex;
+  gap:8px;
+  flex-wrap:wrap;
+  margin-top:12px;
+}
+
+/* ── Responsive ──────────────────────────────────────────────────────────── */
+@media(max-width:900px){
+  .gen-layout{grid-template-columns:1fr}
+  .form-card{position:static}
+  .seg-content{grid-template-columns:1fr}
+  .billing-wrap{grid-template-columns:1fr}
+  nav{padding:0 20px}
+  .nav-links{display:none}
+  .nav-right{gap:6px}
+  .nav-auth-btn{padding:7px 10px}
+  .user-menu-panel{right:-10px}
+  .section,.gen-body,.gen-header,.hiw-inner{padding-left:20px;padding-right:20px}
+  .hero{padding-left:20px;padding-right:20px}
+  .hero-shell{grid-template-columns:1fr;gap:18px}
+  .hero-visual{min-height:420px}
+  .hero-actions{justify-content:flex-start}
+  .hero-stats{justify-content:flex-start;gap:10px}
+  .mouse-glow{display:none}
+  .profile-grid{grid-template-columns:1fr}
+}
+
+/* ── Fade-in animations ──────────────────────────────────────────────────── */
+@keyframes fadeUp{from{opacity:0;transform:translateY(20px)}to{opacity:1;transform:translateY(0)}}
+.fade-1{animation:fadeUp 0.5s 0.1s ease both}
+.fade-2{animation:fadeUp 0.5s 0.22s ease both}
+.fade-3{animation:fadeUp 0.5s 0.34s ease both}
+.fade-4{animation:fadeUp 0.5s 0.46s ease both}
+.fade-5{animation:fadeUp 0.5s 0.58s ease both}
+</style>
+</head>
+<body>
+<div class="mouse-glow" id="mouse-glow" aria-hidden="true"></div>
+
+<!-- ── NAV ─────────────────────────────────────────────────────────────── -->
+<nav>
+  <a class="nav-logo" onclick="showPage('home')">
+    <div class="nav-logo-mark">R</div>
+    <span class="nav-logo-text">Reachly</span>
+  </a>
+  <div class="nav-links">
+    <a class="nav-link" href="#segments" onclick="showPage('home')">Segments</a>
+    <a class="nav-link" href="#features" onclick="showPage('home')">Features</a>
+    <a class="nav-link" href="#pricing" onclick="showPage('home')">Pricing</a>
+    <a class="nav-link" href="#billing" onclick="showPage('home')">Billing</a>
+    <a class="nav-link" href="#how-it-works" onclick="showPage('home')">How it works</a>
+    <a class="nav-link" href="#team" onclick="showPage('home')">Team</a>
+  </div>
+  <div class="nav-right">
+    <button class="nav-auth-btn" id="auth-open-btn" onclick="openAuthModal('signin')">Sign in</button>
+    <div class="user-menu-wrap" id="user-menu-wrap">
+      <button class="user-icon-btn" id="user-icon-btn" onclick="openProfilePage()">U</button>
+      <div class="user-menu-panel" id="user-menu-panel">
+        <div class="user-menu-head">
+          <div class="user-menu-name" id="user-menu-name">Guest User</div>
+          <div class="user-menu-email" id="user-menu-email">Not signed in</div>
+        </div>
+
+        <div class="user-profile-box" style="margin-bottom:10px">
+          <div class="form-label" style="margin-bottom:8px">User profile</div>
+          <div class="user-profile-row"><span class="user-profile-k">Name</span><span class="user-profile-v" id="prof-name">Guest</span></div>
+          <div class="user-profile-row"><span class="user-profile-k">Email</span><span class="user-profile-v" id="prof-email">Not signed in</span></div>
+          <div class="user-profile-row"><span class="user-profile-k">Current plan</span><span class="user-profile-v" id="prof-plan">Freemium</span></div>
+          <div class="user-profile-row"><span class="user-profile-k">Credits left</span><span class="user-profile-v" id="prof-credits">4</span></div>
+          <div class="user-profile-row"><span class="user-profile-k">Business model</span><span class="user-profile-v" id="prof-model">Freemium SaaS</span></div>
+          <div class="user-profile-row"><span class="user-profile-k">Billing status</span><span class="user-profile-v" id="prof-billing">Not active</span></div>
+        </div>
+
+        <div class="profile-plan-box" style="margin-bottom:10px">
+          <label class="form-label">Account plan</label>
+          <select class="form-input" id="plan-select" onchange="previewSelectedPlan()">
+            <option value="free">Freemium · ₹0 · 4 emails/week</option>
+            <option value="pro">Pro · ₹299/month · 30 emails/week</option>
+            <option value="team">Team · ₹499/month · 140 emails/week</option>
+            <option value="api">API · ₹799/month + usage · 550 emails/week</option>
+          </select>
+          <div class="plan-summary" id="plan-summary">Sign in to view and manage your credits.</div>
+          <div class="form-helper" id="business-model-type">Business model: Choose a plan or try for free.</div>
+          <div class="mini-actions">
+            <button class="mini-btn" onclick="choosePlanOrFree('free')">Try for free</button>
+            <button class="mini-btn primary" onclick="choosePlanOrFree('paid')">Choose selected plan</button>
+            <button class="mini-btn" onclick="savePlanSelection()">Switch plan</button>
+            <button class="mini-btn" onclick="goToPricingUpgrade()">Upgrade plan</button>
+          </div>
+        </div>
+
+        <div class="user-profile-box" style="margin-bottom:10px">
+          <div class="form-label" style="margin-bottom:8px">Credits used emails (this week)</div>
+          <div class="history-list" id="credit-usage-list">No credit usage yet this week.</div>
+        </div>
+
+        <button class="nav-auth-btn" id="signout-btn" onclick="signOut()" style="width:100%">Sign out</button>
+      </div>
+    </div>
+    <button class="nav-cta" onclick="showPage('generator')">Try it free →</button>
+  </div>
+</nav>
+
+<div class="auth-modal" id="auth-modal" aria-hidden="true">
+  <div class="auth-backdrop" onclick="closeAuthModal()"></div>
+  <div class="auth-card">
+    <button class="auth-close" onclick="closeAuthModal()">✕</button>
+    <h2 class="auth-title" id="auth-title">Welcome back</h2>
+    <p class="auth-sub" id="auth-sub">Sign in to save profiles and email history.</p>
+
+    <div class="auth-tabs">
+      <button class="auth-tab active" id="tab-signin" onclick="setAuthMode('signin')">Sign in</button>
+      <button class="auth-tab" id="tab-signup" onclick="setAuthMode('signup')">Create account</button>
+    </div>
+
+    <div class="auth-row">
+      <input class="auth-input" id="auth-name" type="text" placeholder="Full name (for sign up)" style="display:none"/>
+    </div>
+    <div class="auth-row">
+      <input class="auth-input" id="auth-email" type="email" placeholder="Email"/>
+    </div>
+    <div class="auth-row">
+      <input class="auth-input" id="auth-password" type="password" placeholder="Password"/>
+    </div>
+    <div class="auth-row" id="auth-reset-row" style="display:none">
+      <input class="auth-input" id="auth-new-password" type="password" placeholder="New password"/>
+    </div>
+    <div class="auth-inline" id="auth-inline-row">
+      <label class="auth-remember"><input id="auth-remember" type="checkbox" checked/>Remember me</label>
+      <button class="auth-link-btn" id="auth-forgot-btn" onclick="toggleResetMode()">Forgot password?</button>
+    </div>
+    <button class="auth-submit" id="auth-submit" onclick="submitAuth()">Sign in</button>
+    <div class="auth-msg" id="auth-msg"></div>
+    <p class="auth-note">This demo stores accounts locally in your browser (no external auth server yet).</p>
+  </div>
+</div>
+
+<!-- ════════════════════════════════════════════════════════════════════════ -->
+<!--  HOME PAGE                                                              -->
+<!-- ════════════════════════════════════════════════════════════════════════ -->
+<div id="page-home" class="page active">
+
+<!-- HERO -->
+<section class="hero">
+  <div class="hero-grid"></div>
+  <div class="hero-glow"></div>
+  <div class="hero-shell">
+    <div class="hero-copy">
+      <div class="hero-tag fade-1">
+        <span class="hero-tag-dot"></span>
+        Outreach trained on real lead data
+      </div>
+      <h1 class="hero-title fade-2">
+        Smarter outreach<br/><em>that gets responses</em>
+      </h1>
+      <p class="hero-sub fade-3">
+        Craft personalized cold emails tailored to every role, company, and industry — powered by a model trained on real LinkedIn, GitHub, and job board data.
+      </p>
+      <div class="hero-actions fade-4">
+        <button class="btn-primary" onclick="showPage('generator')">Generate an email →</button>
+        <a href="#how-it-works"><button class="btn-secondary">See how it works</button></a>
+      </div>
+      <div class="hero-stats fade-5">
+        <div class="stat"><div class="stat-n">4</div><div class="stat-l">Data sources</div></div>
+        <div class="stat"><div class="stat-n">5</div><div class="stat-l">Tone modes</div></div>
+        <div class="stat"><div class="stat-n">500+</div><div class="stat-l">Training pairs</div></div>
+        <div class="stat"><div class="stat-n">3×</div><div class="stat-l">Higher reply rates</div></div>
+      </div>
+      <div class="hero-note">No templates. No spammy tone. Context-first outreach with measurable uplift.</div>
+    </div>
+
+    <div class="hero-visual fade-3">
+      <div class="visual-chip c1">live generation</div>
+      <div class="visual-chip c2">crm ready</div>
+      <div class="visual-chip c3">follow-up stack</div>
+
+      <div class="visual-stack">
+        <div class="glass-panel">
+          <div class="panel-head"><span>Lead context</span><span>GitHub + Jobs</span></div>
+          <div class="panel-title">Alex Chen · Stripe · Senior Engineer</div>
+          <div class="signal-row">
+            <span class="signal-pill">Distributed systems</span>
+            <span class="signal-pill">Fintech</span>
+            <span class="signal-pill">Hiring intent</span>
+          </div>
+        </div>
+
+        <div class="glass-panel">
+          <div class="panel-head"><span>Email quality</span><span>Auto-fit enabled</span></div>
+          <div class="metric-grid">
+            <div class="metric-cell"><div class="metric-k">Open</div><div class="metric-v">63%</div></div>
+            <div class="metric-cell"><div class="metric-k">Reply</div><div class="metric-v">28%</div></div>
+            <div class="metric-cell"><div class="metric-k">Time</div><div class="metric-v">41s</div></div>
+          </div>
+        </div>
+
+        <div class="glass-panel">
+          <div class="panel-head"><span>Sequence</span><span>3 messages</span></div>
+          <div class="panel-title">Cold email + Day 3 + Day 7 follow-up with tone-adjusted CTA and profile-aware opener.</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- BILLING / UPGRADE -->
+<section id="billing" style="background:linear-gradient(155deg,var(--ui-surface) 0%,var(--accent-dim) 100%);border-top:1px solid var(--border);border-bottom:1px solid var(--border)">
+  <div class="section">
+    <span class="section-label">Payments</span>
+    <h2 class="section-title">Upgrade plan with billing details</h2>
+    <p class="section-sub">Use this section to activate paid plans. Free plan remains available at ₹0.</p>
+
+    <div class="billing-wrap">
+      <div class="billing-card">
+        <div class="billing-title">Selected upgrade</div>
+        <div class="form-field">
+          <label class="form-label">Plan</label>
+          <select class="form-input" id="billing-plan-select" onchange="renderBillingSummary()">
+            <option value="pro">Pro · ₹299/month · 30 emails/week</option>
+            <option value="team">Team · ₹499/month · 140 emails/week</option>
+            <option value="api">API · ₹799/month + usage · 550 emails/week</option>
+          </select>
+        </div>
+        <div class="plan-summary" id="billing-summary">Plan details will appear here.</div>
+        <div class="billing-note" id="billing-status">No payment processed yet.</div>
+      </div>
+
+      <div class="billing-card">
+        <div class="billing-title">Billing information</div>
+        <div class="billing-grid">
+          <input class="form-input full" id="bill-name" type="text" placeholder="Card holder name"/>
+          <input class="form-input full" id="bill-card" type="text" placeholder="Card number (16 digits)"/>
+          <input class="form-input" id="bill-exp" type="text" placeholder="MM/YY"/>
+          <input class="form-input" id="bill-cvv" type="password" placeholder="CVV"/>
+          <input class="form-input full" id="bill-upi" type="text" placeholder="UPI ID (optional)"/>
+          <input class="form-input full" id="bill-address" type="text" placeholder="Billing address"/>
+        </div>
+        <div class="mini-actions" style="margin-top:12px">
+          <button class="mini-btn primary" onclick="payAndUpgrade()">Pay and upgrade</button>
+          <button class="mini-btn" onclick="goToFreePlan()">Keep free plan</button>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SEGMENTS -->
+<section id="segments">
+  <div class="section">
+    <span class="section-label">Recruiter segments</span>
+    <h2 class="section-title">Built for every domain</h2>
+    <p class="section-sub">Different roles demand different openers. The model knows the difference between a data scientist and a creative director.</p>
+
+    <div class="seg-tabs">
+      <button class="seg-tab active" onclick="setSeg('tech',this)">💻 Software / Tech</button>
+      <button class="seg-tab" onclick="setSeg('commerce',this)">💼 Commerce / Sales</button>
+      <button class="seg-tab" onclick="setSeg('creative',this)">🎨 Creative / Marketing</button>
+      <button class="seg-tab" onclick="setSeg('data',this)">📊 Data / Analytics</button>
+    </div>
+
+    <div class="seg-content">
+      <div class="seg-info" id="seg-info"></div>
+      <div class="email-preview" id="seg-preview"></div>
+    </div>
+  </div>
+</section>
+
+<!-- FEATURES -->
+<section id="features" style="background:linear-gradient(155deg,var(--accent-dim) 0%,var(--ui-surface) 45%);border-top:1px solid var(--border);border-bottom:1px solid var(--border)">
+  <div class="section">
+    <span class="section-label">Features</span>
+    <h2 class="section-title">Everything you need to reach out well</h2>
+    <p class="section-sub">No gimmicks — just features built around what actually drives replies.</p>
+    <div class="features-grid">
+      <div class="feature-card">
+        <div class="feature-icon" style="background:#eff6ff">✉️</div>
+        <h3>Lead-aware generation</h3>
+        <p>Every message is grounded in real signals extracted from LinkedIn, GitHub, and job boards — not merged templates.</p>
+      </div>
+      <div class="feature-card">
+        <div class="feature-icon" style="background:#fef9c3">🔁</div>
+        <h3>Smart follow-up sequences</h3>
+        <p>Multi-step follow-ups that add new value at each touchpoint and reference the original message naturally.</p>
+      </div>
+      <div class="feature-card">
+        <div class="feature-icon" style="background:#fdf4ff">🎛️</div>
+        <h3>5 tone modes</h3>
+        <p>Friendly, Formal, Persuasive, Concise, or Casual — structural changes to how the message is built, not just word swaps.</p>
+      </div>
+      <div class="feature-card">
+        <div class="feature-icon" style="background:#f0fdf4">📈</div>
+        <h3>Conversion-focused output</h3>
+        <p>Trained on examples that actually get replies: specific openers, relevant value props, and low-friction CTAs.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PRICING / BUSINESS MODEL -->
+<section id="pricing" style="background:linear-gradient(155deg,var(--ui-surface) 0%,var(--accent-dim) 100%);border-top:1px solid var(--border);border-bottom:1px solid var(--border)">
+  <div class="section">
+    <span class="section-label">Business model</span>
+    <h2 class="section-title">SaaS pricing built for growth</h2>
+    <p class="section-sub">Reachly follows a usage and feature-based SaaS model that starts free, scales with value, and supports both individual users and teams.</p>
+
+    <div class="pricing-grid">
+      <div class="price-card">
+        <div class="price-tier">Freemium</div>
+        <h3>Start free</h3>
+        <div class="price-amount">₹0 / month</div>
+        <p>Users can generate a limited number of personalized emails each month to experience real value before committing.</p>
+        <ul>
+          <li>4 personalized emails per week</li>
+          <li>Core personalization experience</li>
+          <li>No upfront commitment</li>
+        </ul>
+      </div>
+
+      <div class="price-card">
+        <div class="price-tier">Pro</div>
+        <h3>Upgrade by value</h3>
+        <div class="price-amount">₹299 / month</div>
+        <p>When users see better response rates, they can unlock advanced capabilities with paid plans.</p>
+        <ul>
+          <li>30 emails per week</li>
+          <li>Bulk email generation</li>
+          <li>Automated follow-up sequences</li>
+          <li>Tone controls and deeper personalization</li>
+        </ul>
+      </div>
+
+      <div class="price-card">
+        <div class="price-tier">Business</div>
+        <h3>Teams & subscriptions</h3>
+        <div class="price-amount">₹499 / month</div>
+        <p>Business plans support multiple users, higher limits, and shared workflows for recruiting and sales teams.</p>
+        <ul>
+          <li>140 emails per week</li>
+          <li>Multi-user access</li>
+          <li>Higher generation limits</li>
+          <li>CRM integration support</li>
+        </ul>
+      </div>
+
+      <div class="price-card">
+        <div class="price-tier">Platform</div>
+        <h3>API usage model</h3>
+        <div class="price-amount">₹799 / month + usage</div>
+        <p>Companies can integrate Reachly into existing tools and pay by API usage, creating scalable enterprise adoption.</p>
+        <ul>
+          <li>550 emails per week included</li>
+          <li>Additional usage-based billing</li>
+          <li>Direct workflow integration</li>
+          <li>Additional recurring revenue stream</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- HOW IT WORKS -->
+<section id="how-it-works" class="hiw-bg">
+  <div class="hiw-inner">
+    <span class="section-label">Process</span>
+    <h2 class="section-title">How Reachly works</h2>
+    <p class="section-sub" style="margin-bottom:48px">Five steps from raw lead data to ready-to-send email.</p>
+    <div class="steps">
+      <div class="step">
+        <div class="step-line"></div>
+        <div class="step-num">01</div>
+        <div class="step-body">
+          <h3>Data collection</h3>
+          <p>Scrapes GitHub profiles, Greenhouse & Lever job boards, and LinkedIn exports. Pulls real signals — repos, stacks, company stage, hiring intent.</p>
+        </div>
+      </div>
+      <div class="step">
+        <div class="step-line"></div>
+        <div class="step-num">02</div>
+        <div class="step-body">
+          <h3>Feature extraction</h3>
+          <p>Normalises raw data into a structured lead JSON: seniority, domain, top language, OSS activity, company stage, and intent signals.</p>
+        </div>
+      </div>
+      <div class="step">
+        <div class="step-line"></div>
+        <div class="step-num">03</div>
+        <div class="step-body">
+          <h3>Model fine-tuning</h3>
+          <p>Mistral-7B fine-tuned via LoRA on 500+ domain-specific (lead profile → ideal email) pairs. The model learns outreach patterns, not general text generation.</p>
+        </div>
+      </div>
+      <div class="step">
+        <div class="step-line"></div>
+        <div class="step-num">04</div>
+        <div class="step-body">
+          <h3>Inference pipeline</h3>
+          <p>At generation time, the lead's scraped signals are injected as context. The fine-tuned model writes from real, specific facts — not imagination.</p>
+        </div>
+      </div>
+      <div class="step">
+        <div class="step-num">05</div>
+        <div class="step-body">
+          <h3>Output delivery</h3>
+          <p>Returns a subject line, cold email, and two follow-up steps — each tuned to your selected tone and goal. Copy to clipboard, send immediately.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- TEAM -->
+<section id="team" class="team-bg">
+  <div class="team-inner">
+    <h2 class="team-title">Built by three</h2>
+    <p class="team-sub">A hackathon team that ships real products.</p>
+    <div class="team-grid">
+      <div class="team-card">
+        <div class="team-avatar" style="background:rgba(26,63,255,0.15);color:#7aa2ff">MS</div>
+        <h3>Mehak Sharma</h3>
+        <p>Product &amp; Strategy</p>
+      </div>
+      <div class="team-card">
+        <div class="team-avatar" style="background:rgba(168,85,247,0.15);color:#c084fc">SC</div>
+        <h3>Shreyanka Chakrabarti</h3>
+        <p>Frontend &amp; Design</p>
+      </div>
+      <div class="team-card">
+        <div class="team-avatar" style="background:rgba(34,197,94,0.15);color:#4ade80">VA</div>
+        <h3>Vaanya Agarwal</h3>
+        <p>Backend &amp; Data</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CTA BAND -->
+<div class="cta-band">
+  <h2>Ready to send outreach that actually works?</h2>
+  <p>Generate your first email in under a minute.</p>
+  <button class="cta-band-btn" onclick="showPage('generator')">Start for free →</button>
+</div>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-logo">Reachly</div>
+  <div class="footer-mid">Built at hackathon · 2025</div>
+  <div class="footer-right">Mehak · Shreyanka · Vaanya</div>
+</footer>
+
+</div><!-- /page-home -->
+
+<!-- ════════════════════════════════════════════════════════════════════════ -->
+<!--  GENERATOR PAGE                                                         -->
+<!-- ════════════════════════════════════════════════════════════════════════ -->
+<div id="page-generator" class="page gen-page">
+
+<div class="gen-header">
+  <div class="gen-header-inner">
+    <span class="section-label" style="margin-bottom:8px">Email generator</span>
+    <h1>Generate your outreach</h1>
+    <p>Enter lead details — the model uses your scraped signals to write something that actually sounds like it's about them.</p>
+
+  </div>
+</div>
+
+<div class="gen-body">
+  <div class="gen-layout">
+
+    <!-- FORM -->
+    <div class="form-card">
+      <div class="form-card-title">Lead details</div>
+
+      <div style="margin-bottom:16px">
+        <div class="form-label" style="margin-bottom:8px">Quick fill</div>
+        <div class="quick-fills">
+          <button class="qf-chip" onclick="quickFill('tech')">💻 Tech</button>
+          <button class="qf-chip" onclick="quickFill('data')">📊 Data</button>
+          <button class="qf-chip" onclick="quickFill('creative')">🎨 Creative</button>
+          <button class="qf-chip" onclick="quickFill('finance')">💼 Finance</button>
+        </div>
+      </div>
+
+      <div class="form-field">
+        <label class="form-label">Existing profile URL <span style="font-weight:400;color:var(--muted)">(optional)</span></label>
+        <input class="form-input" id="f-profile-url" type="url" placeholder="https://github.com/username or linkedin.com/in/..."/>
+        <div class="mini-actions">
+          <button class="mini-btn" id="extract-url-btn" onclick="extractProfileFromUrl()">Extract profile fields</button>
+          <button class="mini-btn primary" id="gen-url-btn" onclick="generateFromProfileUrl()">Generate from URL</button>
+        </div>
+      </div>
+
+      <div class="form-field">
+        <label class="form-label">Saved profiles</label>
+        <select class="form-input" id="saved-profile-select">
+          <option value="">No saved profiles yet</option>
+        </select>
+        <div class="mini-actions">
+          <button class="mini-btn" onclick="loadSavedProfile()">Load selected</button>
+          <button class="mini-btn" onclick="saveCurrentProfile()">Save current</button>
+          <button class="mini-btn" onclick="clearSavedProfiles()">Clear all</button>
+        </div>
+        <div class="mini-actions" style="margin-top:10px">
+          <button class="mini-btn" onclick="loadSelectedHistoryEmail()">Load selected email draft</button>
+        </div>
+        <select class="form-input" id="saved-history-select" style="margin-top:8px">
+          <option value="">No saved email history yet</option>
+        </select>
+        <div class="history-list" id="saved-history-list">No saved email history yet.</div>
+      </div>
+
+      <div class="form-field">
+        <label class="form-label">Segment theme</label>
+        <div class="seg-picker">
+          <button class="seg-pill active" data-segment="tech" onclick="setSegment('tech', this)">💻 Tech</button>
+          <button class="seg-pill" data-segment="finance" onclick="setSegment('finance', this)">💼 Finance</button>
+          <button class="seg-pill" data-segment="creative" onclick="setSegment('creative', this)">🎨 Creative</button>
+          <button class="seg-pill" data-segment="data" onclick="setSegment('data', this)">📊 Data</button>
+        </div>
+      </div>
+
+      <div class="form-field">
+        <label class="form-label">Domain subfield</label>
+        <select class="form-input" id="f-subfield" onchange="onSubfieldChange()">
+          <option value="">General</option>
+        </select>
+        <div class="mini-actions" style="margin-top:10px">
+          <button class="mini-btn" onclick="loadSampleLeadForCurrentSelection()">Load sample lead for selected subfield</button>
+        </div>
+      </div>
+
+      <div class="form-field">
+        <label class="form-label">Name</label>
+        <input class="form-input" id="f-name" type="text" placeholder="Alex Chen"/>
+      </div>
+      <div class="form-field">
+        <label class="form-label">Company</label>
+        <input class="form-input" id="f-company" type="text" placeholder="e.g. Stripe, Airbnb"/>
+      </div>
+      <div class="form-field">
+        <label class="form-label">Role / Title</label>
+        <input class="form-input" id="f-role" type="text" placeholder="e.g. Senior Engineer"/>
+      </div>
+      <div class="form-field">
+        <label class="form-label">Industry</label>
+        <input class="form-input" id="f-industry" type="text" placeholder="e.g. Fintech, E-Commerce"/>
+      </div>
+      <div class="form-field">
+        <label class="form-label">Context hint <span style="font-weight:400;color:var(--muted)">(optional)</span></label>
+        <input class="form-input" id="f-context" type="text" placeholder="e.g. raised Series B last month"/>
+      </div>
+
+      <div class="form-field">
+        <label class="form-label">Word limit <span style="font-weight:400;color:var(--muted)">(optional, default 80-90)</span></label>
+        <input class="form-input" id="f-word-limit" type="number" min="40" max="250" step="1" placeholder="e.g. 100"/>
+      </div>
+
+      <div class="form-field">
+        <label class="form-label">Goal</label>
+        <div class="goal-grid">
+          <button class="goal-btn active" id="goal-Hiring" onclick="setGoal('Hiring')"><span class="gico">👤</span>Hiring</button>
+          <button class="goal-btn" id="goal-Sales" onclick="setGoal('Sales')"><span class="gico">📈</span>Sales</button>
+          <button class="goal-btn" id="goal-Networking" onclick="setGoal('Networking')"><span class="gico">🤝</span>Network</button>
+        </div>
+      </div>
+
+      <div class="form-field">
+        <label class="form-label">Tone</label>
+        <div class="tone-pills">
+          <button class="tone-pill active" data-tone="Friendly" onclick="setTone(this)">Friendly</button>
+          <button class="tone-pill" data-tone="Formal" onclick="setTone(this)">Formal</button>
+          <button class="tone-pill" data-tone="Persuasive" onclick="setTone(this)">Persuasive</button>
+          <button class="tone-pill" data-tone="Concise" onclick="setTone(this)">Concise</button>
+          <button class="tone-pill" data-tone="Casual" onclick="setTone(this)">Casual</button>
+        </div>
+        <div class="tone-desc" id="tone-desc">Warm, conversational opener. Uses first name. Ends with a low-friction ask.</div>
+      </div>
+
+      <div id="form-err" class="err-msg" style="display:none"></div>
+
+      <button class="gen-submit" id="gen-btn" onclick="generate()">
+        Generate email →
+      </button>
+
+      <!-- API status -->
+      <div class="api-badge">
+        <div class="api-dot"></div>
+        <span class="api-url" id="api-status">POST localhost:8000/generate-email</span>
+      </div>
+    </div>
+
+    <!-- OUTPUT -->
+    <div class="out-panel" id="out-panel">
+      <div class="out-empty" id="out-empty">
+        <div class="out-empty-icon">✉️</div>
+        <h3>Your email will appear here</h3>
+        <p>Fill in the form and click generate</p>
+      </div>
+    </div>
+
+  </div>
+</div>
+</div><!-- /page-generator -->
+
+<!-- ════════════════════════════════════════════════════════════════════════ -->
+<!--  PROFILE PAGE                                                           -->
+<!-- ════════════════════════════════════════════════════════════════════════ -->
+<div id="page-profile" class="page">
+  <div class="profile-page-wrap">
+    <span class="section-label">Account</span>
+    <h1 class="section-title" style="margin-top:10px">Your profile</h1>
+    <p class="section-sub" id="profile-sub">All account details, plan, credits and history in one place.</p>
+
+    <div class="profile-grid" style="margin-top:14px">
+      <div class="profile-card">
+        <div class="profile-title">User details</div>
+        <div class="user-profile-row"><span class="user-profile-k">Name</span><span class="user-profile-v" id="profile-name">Guest</span></div>
+        <div class="user-profile-row"><span class="user-profile-k">Email</span><span class="user-profile-v" id="profile-email">Not signed in</span></div>
+        <div class="user-profile-row"><span class="user-profile-k">Current plan</span><span class="user-profile-v" id="profile-plan">Freemium</span></div>
+        <div class="user-profile-row"><span class="user-profile-k">Billing status</span><span class="user-profile-v" id="profile-billing">Not active</span></div>
+      </div>
+
+      <div class="profile-card">
+        <div class="profile-title">Usage summary</div>
+        <div class="user-profile-row"><span class="user-profile-k">Credits left</span><span class="user-profile-v" id="profile-credits-left">4</span></div>
+        <div class="user-profile-row"><span class="user-profile-k">Used this week</span><span class="user-profile-v" id="profile-credits-used">0</span></div>
+        <div class="user-profile-row"><span class="user-profile-k">Weekly limit</span><span class="user-profile-v" id="profile-credits-limit">4</span></div>
+        <div class="user-profile-row"><span class="user-profile-k">Week key</span><span class="user-profile-v" id="profile-week-key">-</span></div>
+      </div>
+
+      <div class="profile-card full">
+        <div class="profile-title">Generated emails using credits (this week)</div>
+        <div class="profile-list" id="profile-credit-list">No credit usage yet this week.</div>
+      </div>
+
+      <div class="profile-card full">
+        <div class="profile-title">Payments history</div>
+        <div class="profile-list" id="profile-payment-list">No payments yet.</div>
+      </div>
+
+      <div class="profile-card full">
+        <div class="profile-title">Workspace stats</div>
+        <div class="user-profile-row"><span class="user-profile-k">Saved profiles</span><span class="user-profile-v" id="profile-saved-count">0</span></div>
+        <div class="user-profile-row"><span class="user-profile-k">Saved drafts</span><span class="user-profile-v" id="profile-drafts-count">0</span></div>
+        <div class="user-profile-row"><span class="user-profile-k">Business model</span><span class="user-profile-v" id="profile-model">Freemium SaaS</span></div>
+        <div class="profile-actions">
+          <button class="mini-btn" onclick="showPage('generator')">Go to generator</button>
+          <button class="mini-btn" onclick="showPage('home')">Back to home</button>
+          <button class="mini-btn" onclick="goToPricingUpgrade()">Upgrade plan</button>
+          <button class="mini-btn primary" onclick="signOut()">Sign out</button>
+        </div>
+      </div>
+    </div>
+  </div>
+</div><!-- /page-profile -->
+
+<div class="upgrade-modal" id="upgrade-modal" aria-hidden="true">
+  <div class="upgrade-backdrop" onclick="closeUpgradeModal(true)"></div>
+  <div class="upgrade-card">
+    <h3 id="upgrade-title">Upgrade your plan</h3>
+    <p id="upgrade-msg">You are on the free plan. You can continue or upgrade anytime.</p>
+    <div class="upgrade-actions">
+      <button class="mini-btn" onclick="closeUpgradeModal(true)">Ignore for now</button>
+      <button class="mini-btn" onclick="goToFreePlan();closeUpgradeModal(true)">Stay on free</button>
+      <button class="mini-btn primary" onclick="openBillingFromPopup()">Upgrade now</button>
+    </div>
+  </div>
+</div>
+
+<div class="upgrade-modal" id="login-choice-modal" aria-hidden="true">
+  <div class="upgrade-backdrop" onclick="stayLoggedOutFromChoice()"></div>
+  <div class="upgrade-card">
+    <h3>Welcome to Reachly</h3>
+    <p>Choose how you want to continue right now: sign in to save your workspace, or stay logged out and use the free experience.</p>
+    <div class="upgrade-actions">
+      <button class="mini-btn primary" onclick="chooseSignInFromChoice()">Sign in</button>
+      <button class="mini-btn" onclick="stayLoggedOutFromChoice()">Stay logged out</button>
+    </div>
+  </div>
+</div>
+
+<!-- ════════════════════════════════════════════════════════════════════════ -->
+<!--  JAVASCRIPT                                                             -->
+<!-- ════════════════════════════════════════════════════════════════════════ -->
+<script>
+// ── Config ─────────────────────────────────────────────────────────────────
+var API_BASE = 'http://localhost:8000';
+var state = { goal: 'Hiring', tone: 'Friendly', segment: 'tech', subfield: '' };
+var SAVED_PROFILES_KEY = 'reachly_saved_profiles_v1';
+var AUTH_USERS_KEY = 'reachly_users_v1';
+var AUTH_SESSION_KEY = 'reachly_session_v1';
+var authState = { mode: 'signin', user: null, resetMode: false };
+var PAYMENT_LOG_KEY = 'reachly_payments_v1';
+var GUEST_GEN_COUNT_KEY = 'reachly_guest_generations_v1';
+var upgradePopupDismissed = false;
+var MAX_CREDIT_EVENTS = 80;
+
+var PLAN_CONFIG = {
+  free: {
+    label: 'Freemium',
+    price: '₹0 / month',
+    weeklyLimit: 4,
+    blurb: 'Great for trying Reachly and validating response lift.',
+    modelType: 'Freemium SaaS'
+  },
+  pro: {
+    label: 'Pro',
+    price: '₹299 / month',
+    weeklyLimit: 30,
+    blurb: 'For active solo users who run regular outreach.',
+    modelType: 'Paid SaaS Subscription'
+  },
+  team: {
+    label: 'Team',
+    price: '₹499 / month',
+    weeklyLimit: 140,
+    blurb: 'For recruiting or sales teams with shared usage.',
+    modelType: 'B2B Team Subscription'
+  },
+  api: {
+    label: 'API',
+    price: '₹799 / month + usage',
+    weeklyLimit: 550,
+    blurb: 'For workflow integration and high-volume automation.',
+    modelType: 'Usage-Based API Billing'
+  }
+};
+
+function loadPayments() {
+  try {
+    var raw = localStorage.getItem(PAYMENT_LOG_KEY);
+    var p = raw ? JSON.parse(raw) : [];
+    return Array.isArray(p) ? p : [];
+  } catch (_) {
+    return [];
+  }
+}
+
+function savePayments(payments) {
+  localStorage.setItem(PAYMENT_LOG_KEY, JSON.stringify(payments || []));
+}
+
+function loadUsers() {
+  try {
+    var raw = localStorage.getItem(AUTH_USERS_KEY);
+    var users = raw ? JSON.parse(raw) : [];
+    return Array.isArray(users) ? users : [];
+  } catch (_) {
+    return [];
+  }
+}
+
+function saveUsers(users) {
+  localStorage.setItem(AUTH_USERS_KEY, JSON.stringify(users || []));
+}
+
+function loadSession() {
+  try {
+    var tempRaw = sessionStorage.getItem(AUTH_SESSION_KEY);
+    if(tempRaw) return { user: JSON.parse(tempRaw), remember: false };
+    var raw = localStorage.getItem(AUTH_SESSION_KEY);
+    if(raw) return { user: JSON.parse(raw), remember: true };
+    return null;
+  } catch (_) {
+    return null;
+  }
+}
+
+function saveSession(user, remember) {
+  clearSession();
+  var sessionPayload = JSON.stringify({
+    email: user.email,
+    name: user.name || user.email.split('@')[0],
+    plan: user.plan || 'free'
+  });
+  if(remember) localStorage.setItem(AUTH_SESSION_KEY, sessionPayload);
+  else sessionStorage.setItem(AUTH_SESSION_KEY, sessionPayload);
+}
+
+function clearSession() {
+  localStorage.removeItem(AUTH_SESSION_KEY);
+  sessionStorage.removeItem(AUTH_SESSION_KEY);
+}
+
+function currentProfilesKey() {
+  var email = authState.user && authState.user.email ? authState.user.email.toLowerCase() : 'guest';
+  return SAVED_PROFILES_KEY + '__' + email;
+}
+
+function currentWeekKey() {
+  var now = new Date();
+  var oneJan = new Date(now.getFullYear(), 0, 1);
+  var dayOfYear = Math.floor((now - oneJan) / 86400000) + 1;
+  var week = Math.ceil(dayOfYear / 7);
+  return now.getFullYear() + '-W' + week;
+}
+
+function getCurrentUserIndex(users) {
+  if(!authState.user || !authState.user.email) return -1;
+  var email = authState.user.email.toLowerCase();
+  return users.findIndex(function(u){ return (u.email || '').toLowerCase() === email; });
+}
+
+function getCurrentUserRecord() {
+  var users = loadUsers();
+  var idx = getCurrentUserIndex(users);
+  if(idx < 0) return null;
+  return users[idx];
+}
+
+function getPlanKey(user) {
+  var key = user && user.plan;
+  return PLAN_CONFIG[key] ? key : 'free';
+}
+
+function getPlanStatus(user) {
+  if(!user) {
+    return { key: 'free', label: 'Freemium', price: '₹0 / month', limit: 4, used: 0, remaining: 4, weekKey: currentWeekKey() };
+  }
+  var key = getPlanKey(user);
+  var conf = PLAN_CONFIG[key];
+  var week = currentWeekKey();
+  var usage = user.weekly_usage || {};
+  var used = usage[week] || 0;
+  return {
+    key: key,
+    label: conf.label,
+    price: conf.price,
+    limit: conf.weeklyLimit,
+    used: used,
+    remaining: Math.max(0, conf.weeklyLimit - used),
+    weekKey: week,
+    blurb: conf.blurb
+  };
+}
+
+function getCurrentWeekCreditEvents(user) {
+  if(!user) return [];
+  var week = currentWeekKey();
+  var eventsByWeek = user.credit_events || {};
+  var events = eventsByWeek[week] || [];
+  return Array.isArray(events) ? events : [];
+}
+
+function hasPlanDecision(user) {
+  return !!(user && user.plan_choice_made === true);
+}
+
+function getBillingStatus(user) {
+  if(!user) return 'Not active';
+  if(user.plan === 'free') return 'Free plan active';
+  return user.billing_active ? 'Paid active' : 'Payment pending';
+}
+
+function renderBusinessModelType(planKey) {
+  var target = document.getElementById('business-model-type');
+  if(!target) return;
+  var key = PLAN_CONFIG[planKey] ? planKey : (authState.user && authState.user.plan ? authState.user.plan : 'free');
+  var conf = PLAN_CONFIG[key] || PLAN_CONFIG.free;
+  target.textContent = 'Business model: ' + conf.modelType + ' (' + conf.label + ')';
+}
+
+function renderUserProfilePanel() {
+  var nameEl = document.getElementById('prof-name');
+  var emailEl = document.getElementById('prof-email');
+  var planEl = document.getElementById('prof-plan');
+  var creditsEl = document.getElementById('prof-credits');
+  var modelEl = document.getElementById('prof-model');
+  var billingEl = document.getElementById('prof-billing');
+  if(!nameEl || !emailEl || !planEl || !creditsEl || !modelEl || !billingEl) return;
+
+  if(!authState.user || !authState.user.email) {
+    nameEl.textContent = 'Guest';
+    emailEl.textContent = 'Not signed in';
+    planEl.textContent = 'Freemium';
+    creditsEl.textContent = '4';
+    modelEl.textContent = PLAN_CONFIG.free.modelType;
+    billingEl.textContent = 'Not active';
+    var menuNameGuest = document.getElementById('user-menu-name');
+    var menuEmailGuest = document.getElementById('user-menu-email');
+    if(menuNameGuest) menuNameGuest.textContent = 'Guest User';
+    if(menuEmailGuest) menuEmailGuest.textContent = 'Not signed in';
+    renderCreditUsageHistory();
+    return;
+  }
+
+  var user = getCurrentUserRecord();
+  if(!user) return;
+  var plan = getPlanStatus(user);
+  nameEl.textContent = user.name || authState.user.name || 'User';
+  emailEl.textContent = user.email || authState.user.email;
+  planEl.textContent = plan.label;
+  creditsEl.textContent = String(plan.remaining);
+  modelEl.textContent = (PLAN_CONFIG[plan.key] || PLAN_CONFIG.free).modelType;
+  billingEl.textContent = getBillingStatus(user);
+
+  var menuName = document.getElementById('user-menu-name');
+  var menuEmail = document.getElementById('user-menu-email');
+  if(menuName) menuName.textContent = user.name || authState.user.name || 'User';
+  if(menuEmail) menuEmail.textContent = user.email || authState.user.email;
+  renderCreditUsageHistory();
+}
+
+function renderCreditUsageHistory() {
+  var list = document.getElementById('credit-usage-list');
+  if(!list) return;
+
+  if(!authState.user || !authState.user.email) {
+    list.textContent = 'Sign in to see credit usage history.';
+    return;
+  }
+
+  var user = getCurrentUserRecord();
+  if(!user) {
+    list.textContent = 'No credit usage yet this week.';
+    return;
+  }
+
+  var events = getCurrentWeekCreditEvents(user);
+  if(!events.length) {
+    list.textContent = 'No credit usage yet this week.';
+    return;
+  }
+
+  list.innerHTML = events.map(function(ev, idx){
+    var when = ev.at ? new Date(ev.at).toLocaleString() : 'Recently';
+    var subj = (ev.subject || 'Generated email').slice(0, 56);
+    var lead = [ev.name || '', ev.company || ''].filter(Boolean).join(' · ');
+    var meta = [ev.source || 'gen', ev.plan || 'plan'].join(' · ');
+    var detail = [lead, meta].filter(Boolean).join(' · ');
+    return '<div class="history-item">' + (idx + 1) + '. ' + subj + '<br/>' + detail + '<br/>' + when + '</div>';
+  }).join('');
+}
+
+function toggleUserMenu(event) {
+  if(event) event.stopPropagation();
+  var panel = document.getElementById('user-menu-panel');
+  if(!panel) return;
+  panel.classList.toggle('open');
+}
+
+function closeUserMenu() {
+  var panel = document.getElementById('user-menu-panel');
+  if(panel) panel.classList.remove('open');
+}
+
+function openProfilePage() {
+  if(!requireAuth('opening profile')) return;
+  closeUserMenu();
+  showPage('profile');
+  renderProfilePageDetails();
+}
+
+function renderProfilePageDetails() {
+  var sub = document.getElementById('profile-sub');
+  var nameEl = document.getElementById('profile-name');
+  var emailEl = document.getElementById('profile-email');
+  var planEl = document.getElementById('profile-plan');
+  var billingEl = document.getElementById('profile-billing');
+  var leftEl = document.getElementById('profile-credits-left');
+  var usedEl = document.getElementById('profile-credits-used');
+  var limitEl = document.getElementById('profile-credits-limit');
+  var weekEl = document.getElementById('profile-week-key');
+  var creditList = document.getElementById('profile-credit-list');
+  var paymentList = document.getElementById('profile-payment-list');
+  var savedCount = document.getElementById('profile-saved-count');
+  var draftsCount = document.getElementById('profile-drafts-count');
+  var modelEl = document.getElementById('profile-model');
+  if(!nameEl || !emailEl || !planEl || !billingEl || !leftEl || !usedEl || !limitEl || !weekEl || !creditList || !paymentList || !savedCount || !draftsCount || !modelEl) return;
+
+  if(!authState.user || !authState.user.email) {
+    sub.textContent = 'Sign in to view full profile details.';
+    nameEl.textContent = 'Guest';
+    emailEl.textContent = 'Not signed in';
+    planEl.textContent = 'Freemium';
+    billingEl.textContent = 'Not active';
+    leftEl.textContent = '4';
+    usedEl.textContent = '0';
+    limitEl.textContent = '4';
+    weekEl.textContent = currentWeekKey();
+    creditList.textContent = 'No credit usage yet this week.';
+    paymentList.textContent = 'No payments yet.';
+    savedCount.textContent = '0';
+    draftsCount.textContent = '0';
+    modelEl.textContent = PLAN_CONFIG.free.modelType;
+    return;
+  }
+
+  var user = getCurrentUserRecord();
+  if(!user) return;
+  var plan = getPlanStatus(user);
+  var conf = PLAN_CONFIG[plan.key] || PLAN_CONFIG.free;
+  var creditEvents = getCurrentWeekCreditEvents(user);
+  var userPayments = loadPayments().filter(function(p){
+    return (p.email || '').toLowerCase() === (user.email || '').toLowerCase();
+  });
+  var profiles = readSavedProfiles();
+  var totalDrafts = profiles.reduce(function(sum, p){
+    return sum + ((p && Array.isArray(p.output_history)) ? p.output_history.length : 0);
+  }, 0);
+
+  sub.textContent = 'All details for ' + (user.name || user.email) + ' are shown below.';
+  nameEl.textContent = user.name || authState.user.name || 'User';
+  emailEl.textContent = user.email || authState.user.email;
+  planEl.textContent = plan.label + ' (' + plan.price + ')';
+  billingEl.textContent = getBillingStatus(user);
+  leftEl.textContent = String(plan.remaining);
+  usedEl.textContent = String(plan.used);
+  limitEl.textContent = String(plan.limit);
+  weekEl.textContent = plan.weekKey;
+  savedCount.textContent = String(profiles.length);
+  draftsCount.textContent = String(totalDrafts);
+  modelEl.textContent = conf.modelType;
+
+  if(!creditEvents.length) {
+    creditList.textContent = 'No credit usage yet this week.';
+  } else {
+    creditList.innerHTML = creditEvents.map(function(ev, idx){
+      var when = ev.at ? new Date(ev.at).toLocaleString() : 'Recently';
+      var subj = (ev.subject || 'Generated email').slice(0, 72);
+      var lead = [ev.name || '', ev.company || ''].filter(Boolean).join(' · ');
+      var meta = [ev.source || 'generator', ev.plan || plan.key].join(' · ');
+      return '<div class="history-item">' + (idx + 1) + '. ' + subj + '<br/>' + [lead, meta].filter(Boolean).join(' · ') + '<br/>' + when + '</div>';
+    }).join('');
+  }
+
+  if(!userPayments.length) {
+    paymentList.textContent = 'No payments yet.';
+  } else {
+    paymentList.innerHTML = userPayments.slice(0, 20).map(function(pay, idx){
+      var when = pay.paid_at ? new Date(pay.paid_at).toLocaleString() : 'Recently';
+      var label = (PLAN_CONFIG[pay.plan] && PLAN_CONFIG[pay.plan].label) || (pay.plan || 'Plan');
+      var amount = pay.amount || '-';
+      var last4 = pay.last4 ? ('•••• ' + pay.last4) : 'card';
+      return '<div class="history-item">' + (idx + 1) + '. ' + label + ' · ' + amount + '<br/>' + last4 + '<br/>' + when + '</div>';
+    }).join('');
+  }
+}
+
+function openUpgradeModal(reason) {
+  var modal = document.getElementById('upgrade-modal');
+  var title = document.getElementById('upgrade-title');
+  var msg = document.getElementById('upgrade-msg');
+  if(!modal || !title || !msg) return;
+
+  if(reason === 'credits-over') {
+    title.textContent = 'Credits exhausted';
+    msg.textContent = 'Your weekly credits are over. You can ignore this and wait for reset, or upgrade and pay to continue now.';
+  } else {
+    title.textContent = 'Choose or change your plan';
+    msg.textContent = 'You start on ₹0 Freemium. You can ignore this popup and continue free, or upgrade any time.';
+  }
+
+  modal.classList.add('open');
+}
+
+function closeUpgradeModal(ignore) {
+  var modal = document.getElementById('upgrade-modal');
+  if(modal) modal.classList.remove('open');
+  if(ignore) upgradePopupDismissed = true;
+}
+
+function openBillingFromPopup() {
+  closeUpgradeModal(true);
+  showPage('home');
+  window.location.hash = 'billing';
+  renderBillingSummary();
+}
+
+function maybePromptUpgradeForNewUser() {
+  if(!authState.user || !authState.user.email) return;
+  if(upgradePopupDismissed) return;
+  var user = getCurrentUserRecord();
+  if(!user) return;
+  if(user.plan === 'free') openUpgradeModal('new-user');
+}
+
+function renderPlanSummary() {
+  var summary = document.getElementById('plan-summary');
+  var select = document.getElementById('plan-select');
+  if(!summary || !select) return;
+
+  if(!authState.user || !authState.user.email) {
+    summary.innerHTML = 'Sign in, then choose a plan or click Try for free before generating emails.';
+    select.value = 'free';
+    renderBusinessModelType('free');
+    renderUserProfilePanel();
+    renderCreditUsageHistory();
+    return;
+  }
+
+  var user = getCurrentUserRecord();
+  if(!user) {
+    summary.innerHTML = 'Unable to load your account profile.';
+    renderBusinessModelType('free');
+    renderUserProfilePanel();
+    renderCreditUsageHistory();
+    return;
+  }
+
+  var plan = getPlanStatus(user);
+  select.value = plan.key;
+  if(!hasPlanDecision(user)) {
+    summary.innerHTML =
+      '<span class="plan-price">Choose selected plan or Try for free</span><br/>' +
+      '<span class="plan-credits">Selection required before generation</span><br/>' +
+      'After free credits finish, upgrade plan and pay to continue.';
+    renderBusinessModelType(plan.key);
+    renderUserProfilePanel();
+    renderCreditUsageHistory();
+    return;
+  }
+  summary.innerHTML =
+    '<span class="plan-price">' + plan.label + ' · ' + plan.price + '</span><br/>' +
+    '<span class="plan-credits">Credits this week: ' + plan.used + ' / ' + plan.limit + ' (' + plan.remaining + ' left)</span><br/>' +
+    plan.blurb;
+  renderBusinessModelType(plan.key);
+  renderUserProfilePanel();
+  renderCreditUsageHistory();
+}
+
+function previewSelectedPlan() {
+  var summary = document.getElementById('plan-summary');
+  var select = document.getElementById('plan-select');
+  if(!summary || !select) return;
+  var key = PLAN_CONFIG[select.value] ? select.value : 'free';
+  var conf = PLAN_CONFIG[key];
+  summary.innerHTML =
+    '<span class="plan-price">' + conf.label + ' · ' + conf.price + '</span><br/>' +
+    '<span class="plan-credits">Weekly limit: ' + conf.weeklyLimit + ' emails</span><br/>' +
+    conf.blurb + '<br/>Business model: ' + conf.modelType;
+  renderBusinessModelType(key);
+}
+
+function choosePlanOrFree(mode) {
+  if(!requireAuth('plan choice')) return;
+
+  var selected = document.getElementById('plan-select').value;
+  var key = mode === 'free' ? 'free' : selected;
+  if(!PLAN_CONFIG[key]) key = 'free';
+
+  var users = loadUsers();
+  var idx = getCurrentUserIndex(users);
+  if(idx < 0) return;
+
+  users[idx].plan = key;
+  users[idx].plan_choice_made = true;
+  users[idx].billing_active = key === 'free';
+  users[idx].updated_at = new Date().toISOString();
+  if(!users[idx].weekly_usage) users[idx].weekly_usage = {};
+  saveUsers(users);
+
+  authState.user.plan = key;
+  var remember = !!(localStorage.getItem(AUTH_SESSION_KEY));
+  saveSession(authState.user, remember);
+  updateAuthUI();
+  renderPlanSummary();
+  document.getElementById('api-status').textContent =
+    key === 'free'
+      ? 'Free plan selected. You can generate until weekly credits are used.'
+      : PLAN_CONFIG[key].label + ' plan selected. Complete payment on your billing flow to continue at scale.';
+  if(key !== 'free') openBillingFromPopup();
+}
+
+function savePlanSelection() {
+  if(!requireAuth('plan selection')) return;
+
+  var key = document.getElementById('plan-select').value;
+  if(!PLAN_CONFIG[key]) key = 'free';
+
+  var users = loadUsers();
+  var idx = getCurrentUserIndex(users);
+  if(idx < 0) return;
+
+  users[idx].plan = key;
+  users[idx].plan_choice_made = true;
+  users[idx].billing_active = key === 'free';
+  users[idx].updated_at = new Date().toISOString();
+  if(!users[idx].weekly_usage) users[idx].weekly_usage = {};
+  saveUsers(users);
+
+  authState.user.plan = key;
+  var remember = !!(localStorage.getItem(AUTH_SESSION_KEY));
+  saveSession(authState.user, remember);
+  updateAuthUI();
+  renderPlanSummary();
+  document.getElementById('api-status').textContent = 'Plan updated to ' + PLAN_CONFIG[key].label + '.';
+}
+
+function goToPricingUpgrade() {
+  showPage('home');
+  window.location.hash = 'billing';
+  document.getElementById('api-status').textContent = 'Open Billing section to upgrade and complete payment.';
+  renderBillingSummary();
+}
+
+function ensurePlanChoice() {
+  if(!authState.user || !authState.user.email) return false;
+  var user = getCurrentUserRecord();
+  if(!user) return false;
+  if(hasPlanDecision(user)) return true;
+  if(upgradePopupDismissed) return true;
+  openUpgradeModal('new-user');
+  document.getElementById('api-status').textContent = 'You are on ₹0 free plan. Upgrade popup shown, you can ignore and continue.';
+  return false;
+}
+
+function ensurePlanCredits() {
+  if(!authState.user || !authState.user.email) return false;
+
+  var user = getCurrentUserRecord();
+  if(!user) return false;
+  var plan = getPlanStatus(user);
+  if(plan.remaining > 0) return true;
+
+  document.getElementById('api-status').textContent =
+    plan.label + ' plan weekly credits exhausted. No more emails can be generated until reset or upgrade.';
+  showAuthMsg('You have used all ' + plan.limit + ' weekly credits on ' + plan.label + '. No more emails can be generated. Upgrade plan and complete payment to continue now.', 'err');
+  openUpgradeModal('credits-over');
+  return false;
+}
+
+function getGuestGenerationCount() {
+  try {
+    return parseInt(sessionStorage.getItem(GUEST_GEN_COUNT_KEY) || '0', 10) || 0;
+  } catch (_) {
+    return 0;
+  }
+}
+
+function setGuestGenerationCount(count) {
+  try {
+    sessionStorage.setItem(GUEST_GEN_COUNT_KEY, String(Math.max(0, count || 0)));
+  } catch (_) {}
+}
+
+function ensureGuestGenerationAllowed() {
+  if(authState.user && authState.user.email) return true;
+  var used = getGuestGenerationCount();
+  if(used < 1) return true;
+  document.getElementById('api-status').textContent = 'Guest limit reached: sign in to generate more emails.';
+  showAuthMsg('You used your 1 free logged-out generation. Sign in to continue.', 'err');
+  openAuthModal('signin');
+  return false;
+}
+
+function ensureGenerationAccess() {
+  if(authState.user && authState.user.email) {
+    if(!ensurePlanChoice()) return false;
+    if(!ensurePlanCredits()) return false;
+    return true;
+  }
+  return ensureGuestGenerationAllowed();
+}
+
+function consumeGenerationCredit(meta) {
+  if(authState.user && authState.user.email) {
+    consumePlanCredit(meta);
+    return;
+  }
+  setGuestGenerationCount(getGuestGenerationCount() + 1);
+}
+
+function consumePlanCredit(meta) {
+  if(!authState.user || !authState.user.email) return;
+
+  var users = loadUsers();
+  var idx = getCurrentUserIndex(users);
+  if(idx < 0) return;
+
+  var week = currentWeekKey();
+  if(!users[idx].weekly_usage) users[idx].weekly_usage = {};
+  users[idx].weekly_usage[week] = (users[idx].weekly_usage[week] || 0) + 1;
+
+  if(!users[idx].credit_events) users[idx].credit_events = {};
+  if(!Array.isArray(users[idx].credit_events[week])) users[idx].credit_events[week] = [];
+  users[idx].credit_events[week].unshift({
+    at: new Date().toISOString(),
+    subject: (meta && meta.subject) || 'Generated email',
+    name: (meta && meta.name) || '',
+    company: (meta && meta.company) || '',
+    source: (meta && meta.source) || 'generator',
+    plan: users[idx].plan || 'free'
+  });
+  users[idx].credit_events[week] = users[idx].credit_events[week].slice(0, MAX_CREDIT_EVENTS);
+
+  users[idx].updated_at = new Date().toISOString();
+  saveUsers(users);
+  renderPlanSummary();
+  updateAuthUI();
+  renderUserProfilePanel();
+  renderCreditUsageHistory();
+}
+
+function openAuthModal(mode) {
+  closeLoginChoiceModal();
+  if(mode) setAuthMode(mode);
+  document.getElementById('auth-modal').classList.add('open');
+}
+
+function closeAuthModal() {
+  document.getElementById('auth-modal').classList.remove('open');
+}
+
+function openLoginChoiceModal() {
+  var modal = document.getElementById('login-choice-modal');
+  if(!modal) return;
+  modal.classList.add('open');
+}
+
+function closeLoginChoiceModal() {
+  var modal = document.getElementById('login-choice-modal');
+  if(!modal) return;
+  modal.classList.remove('open');
+}
+
+function chooseSignInFromChoice() {
+  closeLoginChoiceModal();
+  openAuthModal('signin');
+}
+
+function stayLoggedOutFromChoice() {
+  closeLoginChoiceModal();
+  if(authState.user && authState.user.email) return;
+  var apiStatus = document.getElementById('api-status');
+  if(apiStatus) apiStatus.textContent = 'Continuing in logged out mode. Sign in anytime to save profiles and history.';
+}
+
+function setAuthMode(mode) {
+  authState.mode = mode === 'signup' ? 'signup' : 'signin';
+  setResetMode(false);
+  var signIn = authState.mode === 'signin';
+  document.getElementById('tab-signin').classList.toggle('active', signIn);
+  document.getElementById('tab-signup').classList.toggle('active', !signIn);
+  document.getElementById('auth-name').style.display = signIn ? 'none' : 'block';
+  document.getElementById('auth-submit').textContent = signIn ? 'Sign in' : 'Create account';
+  document.getElementById('auth-title').textContent = signIn ? 'Welcome back' : 'Create your account';
+  document.getElementById('auth-sub').textContent = signIn
+    ? 'Sign in to save profiles and email history.'
+    : 'Create an account to keep your outreach workspace synced locally.';
+  document.getElementById('auth-inline-row').style.display = signIn ? 'flex' : 'none';
+  showAuthMsg('', '');
+}
+
+function setResetMode(enabled) {
+  authState.resetMode = !!enabled;
+  var resetRow = document.getElementById('auth-reset-row');
+  var nameField = document.getElementById('auth-name');
+  var submitBtn = document.getElementById('auth-submit');
+  var forgotBtn = document.getElementById('auth-forgot-btn');
+
+  if(authState.mode !== 'signin') {
+    resetRow.style.display = 'none';
+    if(forgotBtn) forgotBtn.textContent = 'Forgot password?';
+    return;
+  }
+
+  if(authState.resetMode) {
+    resetRow.style.display = 'block';
+    nameField.style.display = 'none';
+    submitBtn.textContent = 'Reset password';
+    if(forgotBtn) forgotBtn.textContent = 'Back to sign in';
+    document.getElementById('auth-sub').textContent = 'Reset your password locally for this browser.';
+  } else {
+    resetRow.style.display = 'none';
+    submitBtn.textContent = 'Sign in';
+    if(forgotBtn) forgotBtn.textContent = 'Forgot password?';
+    document.getElementById('auth-sub').textContent = 'Sign in to save profiles and email history.';
+  }
+}
+
+function toggleResetMode() {
+  if(authState.mode !== 'signin') return;
+  setResetMode(!authState.resetMode);
+  showAuthMsg('', '');
+}
+
+function showAuthMsg(text, kind) {
+  var msg = document.getElementById('auth-msg');
+  if(!text) {
+    msg.className = 'auth-msg';
+    msg.textContent = '';
+    return;
+  }
+  msg.className = 'auth-msg ' + (kind === 'ok' ? 'ok' : 'err');
+  msg.textContent = text;
+}
+
+function submitAuth() {
+  var name = (document.getElementById('auth-name').value || '').trim();
+  var email = (document.getElementById('auth-email').value || '').trim().toLowerCase();
+  var password = (document.getElementById('auth-password').value || '').trim();
+  var newPassword = (document.getElementById('auth-new-password').value || '').trim();
+  var remember = !!document.getElementById('auth-remember').checked;
+
+  if(!email || !password) {
+    showAuthMsg('Email and password are required.', 'err');
+    return;
+  }
+
+  var users = loadUsers();
+  var existing = users.find(function(u){ return u.email === email; });
+
+  if(authState.mode === 'signin' && authState.resetMode) {
+    if(!existing) {
+      showAuthMsg('No account found for this email.', 'err');
+      return;
+    }
+    if(existing.password !== password) {
+      showAuthMsg('Current password is incorrect.', 'err');
+      return;
+    }
+    if(!newPassword || newPassword.length < 4) {
+      showAuthMsg('New password must be at least 4 characters.', 'err');
+      return;
+    }
+    existing.password = newPassword;
+    existing.updated_at = new Date().toISOString();
+    saveUsers(users);
+    document.getElementById('auth-password').value = '';
+    document.getElementById('auth-new-password').value = '';
+    setResetMode(false);
+    showAuthMsg('Password reset successful. Please sign in.', 'ok');
+    return;
+  }
+
+  if(authState.mode === 'signup') {
+    if(!name) {
+      showAuthMsg('Please enter your name for sign up.', 'err');
+      return;
+    }
+    if(existing) {
+      showAuthMsg('This email is already registered. Please sign in.', 'err');
+      setAuthMode('signin');
+      return;
+    }
+    var newUser = {
+      email: email,
+      password: password,
+      name: name,
+      plan: 'free',
+      plan_choice_made: false,
+      billing_active: false,
+      weekly_usage: {},
+      credit_events: {},
+      created_at: new Date().toISOString()
+    };
+    users.push(newUser);
+    saveUsers(users);
+    authState.user = { email: newUser.email, name: newUser.name, plan: newUser.plan };
+    saveSession(authState.user, remember);
+    updateAuthUI();
+    renderSavedProfiles();
+    renderPlanSummary();
+    showAuthMsg('Account created. You are signed in.', 'ok');
+    maybePromptUpgradeForNewUser();
+    setTimeout(closeAuthModal, 450);
+    return;
+  }
+
+  if(!existing || existing.password !== password) {
+    showAuthMsg('Invalid email or password.', 'err');
+    return;
+  }
+
+  if(!existing.plan) existing.plan = 'free';
+  if(typeof existing.plan_choice_made !== 'boolean') existing.plan_choice_made = false;
+  if(typeof existing.billing_active !== 'boolean') existing.billing_active = existing.plan === 'free';
+  if(!existing.weekly_usage) existing.weekly_usage = {};
+  if(!existing.credit_events) existing.credit_events = {};
+  saveUsers(users);
+
+  authState.user = {
+    email: existing.email,
+    name: existing.name || existing.email.split('@')[0],
+    plan: existing.plan
+  };
+  saveSession(authState.user, remember);
+  updateAuthUI();
+  renderSavedProfiles();
+  renderPlanSummary();
+  showAuthMsg('Signed in successfully.', 'ok');
+  maybePromptUpgradeForNewUser();
+  setTimeout(closeAuthModal, 350);
+}
+
+function signOut() {
+  authState.user = null;
+  clearSession();
+  closeUserMenu();
+  updateAuthUI();
+  showPage('home');
+  renderSavedProfiles();
+  renderSavedHistoryForProfile(null);
+  renderPlanSummary();
+  renderProfilePageDetails();
+  document.getElementById('api-status').textContent = 'Signed out. Sign in to keep profile history.';
+}
+
+function updateAuthUI() {
+  var signedIn = !!(authState.user && authState.user.email);
+  var menuWrap = document.getElementById('user-menu-wrap');
+  var iconBtn = document.getElementById('user-icon-btn');
+  var authBtn = document.getElementById('auth-open-btn');
+  var signoutBtn = document.getElementById('signout-btn');
+
+  if(signedIn) {
+    var user = getCurrentUserRecord();
+    var plan = getPlanStatus(user);
+    var name = (authState.user.name || authState.user.email || 'U').trim();
+    var initials = name.split(/\s+/).map(function(part){ return part[0] || ''; }).join('').slice(0,2).toUpperCase();
+    if(iconBtn) iconBtn.textContent = initials || 'U';
+    if(menuWrap) menuWrap.style.display = 'block';
+    authBtn.style.display = 'none';
+    signoutBtn.style.display = 'inline-flex';
+  } else {
+    if(menuWrap) menuWrap.style.display = 'none';
+    closeUserMenu();
+    authBtn.style.display = 'inline-flex';
+    signoutBtn.style.display = 'none';
+  }
+  renderUserProfilePanel();
+  renderProfilePageDetails();
+}
+
+function renderBillingSummary() {
+  var sel = document.getElementById('billing-plan-select');
+  var sum = document.getElementById('billing-summary');
+  var status = document.getElementById('billing-status');
+  if(!sel || !sum || !status) return;
+
+  var key = PLAN_CONFIG[sel.value] ? sel.value : 'pro';
+  var conf = PLAN_CONFIG[key];
+  sum.innerHTML = '<span class="plan-price">' + conf.label + ' · ' + conf.price + '</span><br/>' +
+    '<span class="plan-credits">Weekly credits: ' + conf.weeklyLimit + '</span><br/>' + conf.blurb;
+
+  var user = getCurrentUserRecord();
+  if(!user) {
+    status.textContent = 'Sign in to process payment.';
+    return;
+  }
+  status.textContent = 'Billing status: ' + getBillingStatus(user);
+}
+
+function payAndUpgrade() {
+  if(!requireAuth('billing upgrade')) return;
+
+  var name = (document.getElementById('bill-name').value || '').trim();
+  var card = (document.getElementById('bill-card').value || '').replace(/\s+/g, '');
+  var exp = (document.getElementById('bill-exp').value || '').trim();
+  var cvv = (document.getElementById('bill-cvv').value || '').trim();
+  var address = (document.getElementById('bill-address').value || '').trim();
+  if(!name || !card || !exp || !cvv || !address) {
+    document.getElementById('billing-status').textContent = 'Please fill all required billing fields.';
+    return;
+  }
+
+  var planKey = document.getElementById('billing-plan-select').value;
+  if(!PLAN_CONFIG[planKey] || planKey === 'free') {
+    document.getElementById('billing-status').textContent = 'Select a paid plan to upgrade.';
+    return;
+  }
+
+  var users = loadUsers();
+  var idx = getCurrentUserIndex(users);
+  if(idx < 0) return;
+
+  users[idx].plan = planKey;
+  users[idx].plan_choice_made = true;
+  users[idx].billing_active = true;
+  users[idx].billing_last_paid_at = new Date().toISOString();
+  users[idx].updated_at = new Date().toISOString();
+  saveUsers(users);
+
+  var payments = loadPayments();
+  payments.unshift({
+    email: users[idx].email,
+    plan: planKey,
+    amount: PLAN_CONFIG[planKey].price,
+    paid_at: new Date().toISOString(),
+    last4: card.slice(-4)
+  });
+  savePayments(payments.slice(0, 100));
+
+  authState.user.plan = planKey;
+  saveSession(authState.user, !!localStorage.getItem(AUTH_SESSION_KEY));
+  renderPlanSummary();
+  renderBillingSummary();
+  updateAuthUI();
+  document.getElementById('api-status').textContent = 'Payment successful. Upgraded to ' + PLAN_CONFIG[planKey].label + '.';
+}
+
+function goToFreePlan() {
+  if(!requireAuth('free plan')) return;
+  choosePlanOrFree('free');
+  renderBillingSummary();
+}
+
+function requireAuth(action) {
+  if(authState.user && authState.user.email) return true;
+  document.getElementById('api-status').textContent = 'Please sign in to use this feature.';
+  if(action) showAuthMsg('Sign in required for ' + action + '.', 'err');
+  openAuthModal('signin');
+  return false;
+}
+
+var SEG_THEMES = {
+  tech: {
+    accent: '#1a3fff',
+    accentDim: '#e8edff',
+    gradStart: '#1a3fff',
+    gradEnd: '#4f7bff',
+    glow: 'rgba(26,63,255,0.12)'
+  },
+  finance: {
+    accent: '#a14f0f',
+    accentDim: '#fff2e6',
+    gradStart: '#b35400',
+    gradEnd: '#f08b3e',
+    glow: 'rgba(240,139,62,0.14)'
+  },
+  creative: {
+    accent: '#d1287a',
+    accentDim: '#ffe9f4',
+    gradStart: '#d1287a',
+    gradEnd: '#ff6fa8',
+    glow: 'rgba(255,111,168,0.15)'
+  },
+  data: {
+    accent: '#0f7a5c',
+    accentDim: '#e7f8f2',
+    gradStart: '#0f7a5c',
+    gradEnd: '#38b48b',
+    glow: 'rgba(56,180,139,0.14)'
+  }
+};
+
+function normalizeSegmentKey(key) {
+  return key === 'commerce' ? 'finance' : key;
+}
+
+function syncSegmentButtons(key) {
+  var normalized = normalizeSegmentKey(key);
+  document.querySelectorAll('.seg-pill').forEach(function(btn){
+    btn.classList.toggle('active', btn.dataset.segment === normalized);
+  });
+}
+
+function applySegmentTheme(key) {
+  var normalized = normalizeSegmentKey(key);
+  var theme = SEG_THEMES[normalized] || SEG_THEMES.tech;
+  var root = document.documentElement;
+  root.style.setProperty('--accent', theme.accent);
+  root.style.setProperty('--accent-dim', theme.accentDim);
+  root.style.setProperty('--segment-grad-start', theme.gradStart);
+  root.style.setProperty('--segment-grad-end', theme.gradEnd);
+  root.style.setProperty('--segment-glow', theme.glow);
+  state.segment = normalized;
+  syncSegmentButtons(normalized);
+}
+
+function setSegment(key, btn) {
+  if(btn && btn.blur) btn.blur();
+  var normalized = normalizeSegmentKey(key);
+  applySegmentTheme(normalized);
+  populateSubfieldOptions(normalized);
+  onSubfieldChange(true);
+}
+
+// ── Page routing ────────────────────────────────────────────────────────────
+function showPage(id) {
+  document.querySelectorAll('.page').forEach(function(p){ p.classList.remove('active'); });
+  document.getElementById('page-' + id).classList.add('active');
+  window.scrollTo({ top: 0, behavior: 'smooth' });
+}
+
+// ── Segment data ────────────────────────────────────────────────────────────
+var SEGS = {
+  tech: {
+    icon:'💻', label:'Software / Tech',
+    pitch:'Engineers respond to specificity — reference their stack, their repos, their actual contributions.',
+    fields: { name:'Alex Chen', company:'Stripe', role:'Senior Software Engineer', industry:'Fintech' },
+    goal:'Hiring', tone:'Friendly',
+    sample: {
+      subject:'Loved your distributed systems work — let\'s talk',
+      body:'Hope your week is off to a great start, Alex!\n\nI came across your rate-limiter repo — the approach to consensus at scale stood out immediately. It\'s the kind of engineering depth we rarely find at senior level.\n\nWe\'re building next-gen payment infrastructure and looking for someone to own hard problems from architecture to production. Given your background at Stripe, I\'d love to explore if there\'s a fit.\n\nWould a 20-minute call this week work?',
+      followup:'Just bumping this up in case it got buried — I know inboxes move fast. Genuinely think there\'s something worth a conversation here.'
+    }
+  },
+  commerce: {
+    icon:'💼', label:'Commerce / Sales',
+    pitch:'Sales and growth leads respond to outcomes. Lead with revenue impact, not product features.',
+    fields: { name:'Sarah Kim', company:'Shopify', role:'Head of Growth', industry:'E-Commerce' },
+    goal:'Sales', tone:'Persuasive',
+    sample: {
+      subject:'A quick idea for Shopify\'s E-Commerce team',
+      body:'Hi Sarah — I\'ll get straight to the point.\n\nI noticed Shopify expanded into APAC last quarter — impressive timing. Scaling revenue ops in new regions typically creates friction around lead qualification and outbound efficiency.\n\nWe work with growth teams at your stage to cut prospecting time by 60% while doubling response rates — without adding headcount.\n\nWorth 15 minutes? I\'ll bring specifics, not slides.',
+      followup:'Wanted to follow up before things get busier. Teams like yours are seeing real results — happy to share specifics on a short call.'
+    }
+  },
+  creative: {
+    icon:'🎨', label:'Creative / Marketing',
+    pitch:'Creatives are allergic to generic pitches. Acknowledge their craft first — always.',
+    fields: { name:'Jamie Lee', company:'Ogilvy', role:'Creative Director', industry:'Advertising' },
+    goal:'Networking', tone:'Casual',
+    sample: {
+      subject:'Your rebrand work for Ogilvy — genuinely brilliant',
+      body:'Hey Jamie —\n\nThe visual identity work your team led — specifically the balance between typographic restraint and brand consistency at scale — has been on my mind since I first saw it. That\'s a hard balance to strike.\n\nI\'m building a design-led team and would love to trade notes on how you approach brand systems. No agenda — just a good conversation.\n\nWant to hop on a call? I promise it won\'t be a pitch deck.',
+      followup:'Still thinking about that campaign — if you\'re open to it, I\'d love just 15 minutes. I\'ll bring the interesting questions.'
+    }
+  },
+  data: {
+    icon:'📊', label:'Data / Analytics',
+    pitch:'Data people respond to precision and rigour. Be specific about the methodology, not the job title.',
+    fields: { name:'Priya Sharma', company:'Airbnb', role:'Data Science Lead', industry:'Travel Tech' },
+    goal:'Hiring', tone:'Formal',
+    sample: {
+      subject:'Open DS Lead role — marketplace experimentation focus',
+      body:'Dear Priya,\n\nI reviewed your work on causal inference in two-sided marketplace experiments — it addresses a problem most teams work around rather than solve. The methodology was particularly compelling.\n\nWe are building out an experimentation platform and looking for someone to lead challenges at scale — causal models, supply-demand attribution, and long-term metric design.\n\nI would welcome the opportunity to discuss whether the scope aligns with where you want to take your work.',
+      followup:'I am following up on my previous message. The role has evolved slightly — we\'ve added budget for a dedicated platform engineering partner. Happy to send the updated scope.'
+    }
+  }
+};
+
+var activeSeg = 'tech';
+
+function setSeg(key, btn) {
+  activeSeg = key;
+  applySegmentTheme(key);
+  document.querySelectorAll('.seg-tab').forEach(function(b){ b.classList.remove('active'); });
+  btn.classList.add('active');
+  renderSeg(key);
+}
+
+function renderSeg(key) {
+  var s = SEGS[key];
+  var info = document.getElementById('seg-info');
+  var preview = document.getElementById('seg-preview');
+
+  info.innerHTML = '<span class="seg-icon">' + s.icon + '</span>' +
+    '<h3>' + s.label + ' outreach</h3>' +
+    '<p>' + s.pitch + '</p>' +
+    '<div class="seg-meta">' +
+      ['Role','Company','Industry','Goal','Tone'].map(function(k,i){
+        var vals = [s.fields.role, s.fields.company, s.fields.industry, s.goal, s.tone];
+        return '<div class="seg-meta-row"><span class="seg-meta-k">' + k + '</span><span class="seg-meta-v">' + vals[i] + '</span></div>';
+      }).join('') +
+    '</div>' +
+    '<button class="seg-autofill" onclick="autoFill(\'' + key + '\')">Auto-fill &amp; generate →</button>';
+
+  preview.innerHTML =
+    '<div class="email-preview-header">' +
+      '<span>EMAIL PREVIEW</span>' +
+      '<span>' + s.goal.toUpperCase() + ' · ' + s.tone.toUpperCase() + '</span>' +
+    '</div>' +
+    '<div class="email-preview-body">' +
+      '<div class="email-field-label">SUBJECT</div>' +
+      '<div class="email-subject">' + s.sample.subject + '</div>' +
+      '<div class="email-field-label">COLD EMAIL</div>' +
+      '<div class="email-body-text">' + s.sample.body + '</div>' +
+      '<div class="email-followup">' +
+        '<div class="email-field-label">FOLLOW-UP (DAY 3)</div>' +
+        '<p>' + s.sample.followup + '</p>' +
+      '</div>' +
+    '</div>';
+}
+
+function autoFill(key) {
+  var s = SEGS[key];
+  applySegmentTheme(key);
+  populateSubfieldOptions(key);
+  showPage('generator');
+  setTimeout(function(){
+    document.getElementById('f-name').value = s.fields.name;
+    document.getElementById('f-company').value = s.fields.company;
+    document.getElementById('f-role').value = s.fields.role;
+    document.getElementById('f-industry').value = s.fields.industry;
+    setGoal(s.goal);
+    document.querySelectorAll('.tone-pill').forEach(function(p){
+      p.classList.remove('active');
+      if(p.dataset.tone === s.tone) p.classList.add('active');
+    });
+    state.tone = s.tone;
+    updateToneDesc();
+    loadSampleLeadForCurrentSelection();
+  }, 100);
+}
+
+// ── Tone / Goal ─────────────────────────────────────────────────────────────
+var TONE_DESCS = {
+  Friendly:   'Warm, conversational opener. Uses first name. Ends with a low-friction ask.',
+  Formal:     'Professional salutation. Full sentences. Closes with a formal call to action.',
+  Persuasive: 'Leads with outcome or value. Creates mild urgency. CTA frames the next step as easy.',
+  Concise:    'Three sentences max per section. No filler. Direct subject line.',
+  Casual:     'Drops formality entirely. Short, punchy lines. Feels like a DM, not a pitch.'
+};
+
+function setTone(btn) {
+  document.querySelectorAll('.tone-pill').forEach(function(b){ b.classList.remove('active'); });
+  btn.classList.add('active');
+  state.tone = btn.dataset.tone;
+  updateToneDesc();
+}
+
+function updateToneDesc() {
+  document.getElementById('tone-desc').textContent = TONE_DESCS[state.tone] || '';
+}
+
+function setGoal(g) {
+  ['Hiring','Sales','Networking'].forEach(function(x){
+    var el = document.getElementById('goal-' + x);
+    if(el) el.classList.remove('active');
+  });
+  var el = document.getElementById('goal-' + g);
+  if(el) el.classList.add('active');
+  state.goal = g;
+}
+
+// ── Quick fills ─────────────────────────────────────────────────────────────
+var QF = {
+  tech:     { name:'Alex Chen',     company:'Stripe',    role:'Senior Software Engineer', industry:'Fintech'      },
+  data:     { name:'Priya Sharma',  company:'Airbnb',    role:'Data Science Lead',        industry:'Travel Tech'  },
+  creative: { name:'Jamie Lee',     company:'Ogilvy',    role:'Creative Director',        industry:'Advertising'  },
+  finance:  { name:'Sarah Kim',     company:'Shopify',   role:'Head of Growth',           industry:'E-Commerce'   },
+  commerce: { name:'Sarah Kim',     company:'Shopify',   role:'Head of Growth',           industry:'E-Commerce'   }
+};
+
+var SUBFIELDS = {
+  tech: ['Fintech', 'Software', 'Engineering', 'Cloud', 'AI/ML', 'DevTools'],
+  finance: ['Fintech', 'Banking', 'Insurtech', 'WealthTech', 'Payments', 'Risk'],
+  creative: ['Brand', 'Content', 'Performance Marketing', 'Product Design', 'UX Research', 'Motion'],
+  data: ['Analytics', 'Data Engineering', 'Machine Learning', 'Experimentation', 'BI', 'MLOps']
+};
+
+var SAMPLE_LEADS = {
+  tech: {
+    fintech: [
+      { name:'Arjun Mehta', company:'Razorpay', role:'Staff Backend Engineer', industry:'Fintech', context_hint:'scaled payout retries across UPI and cards' },
+      { name:'Neha Rao', company:'Jupiter', role:'Engineering Manager', industry:'Fintech', context_hint:'recently launched card fraud prevention initiative' }
+    ],
+    software: [
+      { name:'Karan Bhatt', company:'Atlassian', role:'Senior Software Engineer', industry:'B2B SaaS', context_hint:'owns collaboration performance roadmap' },
+      { name:'Ira Sethi', company:'Freshworks', role:'Principal Engineer', industry:'SaaS', context_hint:'shipped multi-region tenant isolation' }
+    ],
+    engineering: [
+      { name:'Ritika Das', company:'Postman', role:'Platform Engineer', industry:'Developer Tools', context_hint:'improved internal deployment reliability SLOs' },
+      { name:'Aman Kulkarni', company:'Zoho', role:'Engineering Lead', industry:'Enterprise Software', context_hint:'led migration off monolith services' }
+    ],
+    cloud: [
+      { name:'Dev Malik', company:'Google Cloud', role:'Site Reliability Engineer', industry:'Cloud Infrastructure', context_hint:'worked on autoscaling controls for compute clusters' },
+      { name:'Maya Iyer', company:'AWS', role:'Solutions Architect', industry:'Cloud', context_hint:'focuses on migration outcomes for enterprise workloads' }
+    ],
+    'ai/ml': [
+      { name:'Sana Mir', company:'Hugging Face', role:'ML Engineer', industry:'AI', context_hint:'contributed to inference optimization pipelines' },
+      { name:'Rahul Jain', company:'NVIDIA', role:'Applied Scientist', industry:'AI Infrastructure', context_hint:'published work on LLM latency reduction' }
+    ],
+    devtools: [
+      { name:'Tushar Menon', company:'GitHub', role:'Developer Advocate', industry:'DevTools', context_hint:'led launch support for code security features' },
+      { name:'Pooja Verma', company:'Snyk', role:'Product Engineer', industry:'Security DevTools', context_hint:'built dependency risk workflows for teams' }
+    ]
+  },
+  finance: {
+    fintech: [
+      { name:'Sara Khan', company:'Pine Labs', role:'Head of Product', industry:'Fintech', context_hint:'driving merchant credit underwriting products' },
+      { name:'Aditya Nair', company:'PhonePe', role:'Growth Lead', industry:'Fintech', context_hint:'scaled wallet retention campaigns across cohorts' }
+    ],
+    banking: [
+      { name:'Kavya Menon', company:'HDFC Bank', role:'Digital Banking Manager', industry:'Banking', context_hint:'rolling out SME digital onboarding journeys' },
+      { name:'Rohan Pal', company:'ICICI Bank', role:'VP Risk', industry:'Banking', context_hint:'reduced default risk in unsecured portfolios' }
+    ],
+    insurtech: [
+      { name:'Aditi Bose', company:'Acko', role:'Partnerships Director', industry:'Insurtech', context_hint:'expanded embedded insurance integrations' },
+      { name:'Nikhil Ghosh', company:'Policybazaar', role:'Product Analyst', industry:'Insurtech', context_hint:'improved quote-to-bind funnel conversion' }
+    ],
+    wealthtech: [
+      { name:'Parth Shah', company:'Groww', role:'Senior Product Manager', industry:'WealthTech', context_hint:'launched goal-based investing modules' },
+      { name:'Meera R', company:'Zerodha', role:'Customer Experience Lead', industry:'WealthTech', context_hint:'optimized active investor onboarding' }
+    ],
+    payments: [
+      { name:'Vikram Arora', company:'PayU', role:'Payments Ops Lead', industry:'Payments', context_hint:'cut payment failure rates across acquiring banks' },
+      { name:'Rhea Anand', company:'Cashfree', role:'Integration Engineer', industry:'Payments', context_hint:'owns checkout integration reliability' }
+    ],
+    risk: [
+      { name:'Manav S', company:'CRED', role:'Risk Scientist', industry:'Consumer Finance', context_hint:'built fraud scorecards for card transactions' },
+      { name:'Anushka De', company:'Lendingkart', role:'Credit Analytics Manager', industry:'Lending', context_hint:'improved loan eligibility precision for MSMEs' }
+    ]
+  },
+  creative: {
+    brand: [
+      { name:'Aarav Gill', company:'Wieden+Kennedy', role:'Brand Strategist', industry:'Advertising', context_hint:'built rebranding narratives for global launches' },
+      { name:'Naina P', company:'Ogilvy', role:'Brand Director', industry:'Marketing', context_hint:'led integrated brand refresh across channels' }
+    ],
+    content: [
+      { name:'Yashika Gupta', company:'HubSpot', role:'Content Lead', industry:'B2B Marketing', context_hint:'scaled organic content for product-led growth' },
+      { name:'Ishan Roy', company:'Canva', role:'Editorial Manager', industry:'Design SaaS', context_hint:'owns creator-focused content program' }
+    ],
+    'performance marketing': [
+      { name:'Ritu Chawla', company:'Nykaa', role:'Performance Marketing Manager', industry:'E-Commerce', context_hint:'increased ROAS in high-competition categories' },
+      { name:'Keshav Rao', company:'Myntra', role:'Growth Marketing Lead', industry:'Fashion Commerce', context_hint:'drives paid acquisition experimentation' }
+    ],
+    'product design': [
+      { name:'Anaya Kapoor', company:'Figma', role:'Product Designer', industry:'Design Tools', context_hint:'led collaboration flow redesigns' },
+      { name:'Vivek Thomas', company:'Notion', role:'Senior Product Designer', industry:'Productivity', context_hint:'crafted editor and template UX improvements' }
+    ],
+    'ux research': [
+      { name:'Samar Bedi', company:'Swiggy', role:'UX Researcher', industry:'Consumer Apps', context_hint:'ran mixed-method studies on order trust' },
+      { name:'Diya Malhotra', company:'Zomato', role:'Research Lead', industry:'FoodTech', context_hint:'mapped behavior across premium cohorts' }
+    ],
+    motion: [
+      { name:'Harsh M', company:'CRED', role:'Motion Designer', industry:'Brand Design', context_hint:'developed high-retention campaign motion systems' },
+      { name:'Kiara Sen', company:'Adobe', role:'Creative Technologist', industry:'Creative Software', context_hint:'prototyped motion-heavy storytelling formats' }
+    ]
+  },
+  data: {
+    analytics: [
+      { name:'Pranav I', company:'Uber', role:'Analytics Manager', industry:'Mobility', context_hint:'improved city-level demand forecasting dashboards' },
+      { name:'Leena D', company:'Meesho', role:'Senior Analyst', industry:'E-Commerce', context_hint:'optimized seller quality metrics tracking' }
+    ],
+    'data engineering': [
+      { name:'Omkar J', company:'Databricks', role:'Data Engineer', industry:'Data Infrastructure', context_hint:'rebuilt batch pipelines into near real-time streams' },
+      { name:'Tanya K', company:'Snowflake', role:'Senior Data Engineer', industry:'Cloud Data', context_hint:'owns warehousing performance tuning' }
+    ],
+    'machine learning': [
+      { name:'Bhavya Arora', company:'Spotify', role:'ML Engineer', industry:'Media Tech', context_hint:'personalization experiments for recommendation quality' },
+      { name:'Rehan Ali', company:'Netflix', role:'Applied ML Scientist', industry:'Streaming', context_hint:'developed ranking features for content discovery' }
+    ],
+    experimentation: [
+      { name:'Mitali S', company:'Booking.com', role:'Experimentation Scientist', industry:'Travel Tech', context_hint:'managed large-scale online experiment governance' },
+      { name:'Aniket P', company:'Airbnb', role:'Data Scientist', industry:'Marketplace', context_hint:'focuses on causal impact attribution' }
+    ],
+    bi: [
+      { name:'Kunal Verma', company:'Tableau', role:'BI Consultant', industry:'Analytics', context_hint:'built exec dashboards for GTM teams' },
+      { name:'Sonia Naik', company:'Power BI Practice', role:'BI Lead', industry:'Enterprise Analytics', context_hint:'standardized KPI taxonomy across business units' }
+    ],
+    mlops: [
+      { name:'Raghav P', company:'Weights & Biases', role:'MLOps Engineer', industry:'AI Ops', context_hint:'productionized model monitoring alerts' },
+      { name:'Ira Menon', company:'Scale AI', role:'Platform ML Engineer', industry:'AI Infrastructure', context_hint:'improved model deployment lifecycle tooling' }
+    ]
+  }
+};
+
+function keyify(value) {
+  return (value || '').toLowerCase().replace(/[^a-z0-9]+/g, '').trim();
+}
+
+function populateSubfieldOptions(segment, selectedSubfield) {
+  var sel = document.getElementById('f-subfield');
+  if(!sel) return;
+
+  var normalized = normalizeSegmentKey(segment || state.segment || 'tech');
+  var list = SUBFIELDS[normalized] || [];
+  var preferred = selectedSubfield || state.subfield || '';
+  var preferredKey = keyify(preferred);
+  var matched = '';
+
+  sel.innerHTML = '<option value="">General</option>' + list.map(function(item){
+    var selected = keyify(item) === preferredKey ? ' selected' : '';
+    if(selected) matched = item;
+    return '<option value="' + item + '"' + selected + '>' + item + '</option>';
+  }).join('');
+
+  if(matched) sel.value = matched;
+  else if(list.length) sel.value = list[0];
+  else sel.value = '';
+
+  state.subfield = sel.value || '';
+}
+
+function defaultLeadForSubfield(segment, subfield) {
+  var normalized = normalizeSegmentKey(segment || state.segment || 'tech');
+  var sub = keyify(subfield || state.subfield);
+  var bank = SAMPLE_LEADS[normalized] || {};
+  var candidates = bank[sub] || [];
+
+  if(!candidates.length) {
+    var firstKey = Object.keys(bank)[0];
+    candidates = firstKey ? bank[firstKey] : [];
+  }
+  return candidates.length ? candidates[0] : null;
+}
+
+function updateFieldPlaceholdersFromLead(lead) {
+  if(!lead) return;
+  var nameEl = document.getElementById('f-name');
+  var companyEl = document.getElementById('f-company');
+  var roleEl = document.getElementById('f-role');
+  var industryEl = document.getElementById('f-industry');
+
+  if(nameEl) nameEl.placeholder = lead.name || 'Lead name';
+  if(companyEl) companyEl.placeholder = lead.company || 'Company';
+  if(roleEl) roleEl.placeholder = lead.role || 'Role / Title';
+  if(industryEl) industryEl.placeholder = lead.industry || 'Industry';
+}
+
+function onSubfieldChange(forceFill) {
+  var sel = document.getElementById('f-subfield');
+  state.subfield = sel ? (sel.value || '') : '';
+
+  var lead = defaultLeadForSubfield(state.segment, state.subfield);
+  if(!lead) return;
+
+  updateFieldPlaceholdersFromLead(lead);
+
+  var shouldFill = !!forceFill || !v('f-name') || !v('f-company') || !v('f-role') || !v('f-industry');
+  if(shouldFill) applyLeadToForm(lead, false);
+}
+
+function chooseSampleLead(segment, subfield) {
+  var normalized = normalizeSegmentKey(segment || state.segment || 'tech');
+  var sub = keyify(subfield || state.subfield);
+  var bank = SAMPLE_LEADS[normalized] || {};
+
+  var candidates = bank[sub] || [];
+  if(!candidates.length) {
+    var firstKey = Object.keys(bank)[0];
+    candidates = firstKey ? bank[firstKey] : [];
+  }
+  if(!candidates.length) return null;
+  return candidates[Math.floor(Math.random() * candidates.length)];
+}
+
+function applyLeadToForm(lead, keepContext) {
+  if(!lead) return;
+  document.getElementById('f-name').value = lead.name || '';
+  document.getElementById('f-company').value = lead.company || '';
+  document.getElementById('f-role').value = lead.role || '';
+  document.getElementById('f-industry').value = lead.industry || '';
+  if(!keepContext) {
+    document.getElementById('f-context').value = lead.context_hint || '';
+  }
+}
+
+function loadSampleLeadForCurrentSelection() {
+  var sample = chooseSampleLead(state.segment, state.subfield);
+  if(!sample) return;
+  applyLeadToForm(sample, false);
+}
+
+function quickFill(key) {
+  var normalized = normalizeSegmentKey(key);
+  var d = QF[normalized] || QF[key];
+  if(!d) return;
+  applySegmentTheme(normalized);
+  populateSubfieldOptions(normalized);
+  applyLeadToForm(d, true);
+  loadSampleLeadForCurrentSelection();
+}
+
+function readSavedProfiles() {
+  try {
+    var raw = localStorage.getItem(currentProfilesKey());
+    var parsed = raw ? JSON.parse(raw) : [];
+    return Array.isArray(parsed) ? parsed : [];
+  } catch (_) {
+    return [];
+  }
+}
+
+function writeSavedProfiles(profiles) {
+  localStorage.setItem(currentProfilesKey(), JSON.stringify(profiles || []));
+}
+
+function profileKey(p) {
+  return [p.name || '', p.company || '', p.role || ''].join('|').toLowerCase();
+}
+
+function slimOutput(data) {
+  if(!data) return null;
+  return {
+    subject: data.subject || '',
+    cold_email: data.cold_email || '',
+    followup_1_subject: data.followup_1_subject || '',
+    followup_1: data.followup_1 || '',
+    followup_2_subject: data.followup_2_subject || '',
+    followup_2: data.followup_2 || '',
+    model_used: data.model_used || 'saved',
+    generation_time_ms: data.generation_time_ms || 0,
+    saved_at: new Date().toISOString()
+  };
+}
+
+function renderSavedProfiles() {
+  var select = document.getElementById('saved-profile-select');
+  if(!select) return;
+
+  var profiles = readSavedProfiles();
+  if(!profiles.length) {
+    select.innerHTML = '<option value="">No saved profiles yet</option>';
+    renderSavedHistoryForProfile(null);
+    return;
+  }
+
+  select.innerHTML = '<option value="">Choose a saved profile</option>' + profiles.map(function(p, idx){
+    var segment = (p.segment || 'tech').toUpperCase();
+    var label = (p.name || 'Unknown') + ' · ' + (p.company || 'Unknown') + ' · ' + segment;
+    return '<option value="' + idx + '">' + label + '</option>';
+  }).join('');
+
+  if(select.value) {
+    var selIdx = parseInt(select.value, 10);
+    renderSavedHistoryForProfile(isNaN(selIdx) ? null : profiles[selIdx]);
+  } else {
+    renderSavedHistoryForProfile(null);
+  }
+}
+
+function collectCurrentProfile() {
+  var wordLimitRaw = v('f-word-limit');
+  var wordLimit = wordLimitRaw ? parseInt(wordLimitRaw, 10) : null;
+  return {
+    name: v('f-name'),
+    company: v('f-company'),
+    role: v('f-role'),
+    industry: v('f-industry'),
+    subfield: state.subfield || v('f-subfield') || '',
+    context_hint: v('f-context') || '',
+    profile_url: v('f-profile-url') || '',
+    word_limit: isNaN(wordLimit) ? null : wordLimit,
+    goal: state.goal,
+    tone: state.tone,
+    segment: state.segment,
+    saved_at: new Date().toISOString()
+  };
+}
+
+function saveProfileObject(profile) {
+  if(!profile || !profile.name || !profile.company || !profile.role || !profile.industry) return;
+
+  var profiles = readSavedProfiles();
+  var key = profileKey(profile);
+  var idx = profiles.findIndex(function(p){ return profileKey(p) === key; });
+
+  if(idx >= 0) {
+    profiles[idx] = Object.assign({}, profiles[idx], profile);
+    if(!profiles[idx].output_history && profiles[idx].latest_output) {
+      profiles[idx].output_history = [profiles[idx].latest_output];
+    }
+  }
+  else profiles.unshift(profile);
+
+  writeSavedProfiles(profiles.slice(0, 50));
+  renderSavedProfiles();
+}
+
+function mergeGeneratedOutputIntoProfile(profile, output) {
+  var out = slimOutput(output);
+  if(!out) return profile;
+
+  var current = profile || {};
+  current.latest_output = out;
+
+  var history = Array.isArray(current.output_history) ? current.output_history : [];
+  history.unshift(out);
+  current.output_history = history.slice(0, 5);
+  current.saved_at = new Date().toISOString();
+  return current;
+}
+
+function saveGeneratedEmailToProfile(data, source, urlHint) {
+  if(!data) return;
+
+  var p = collectCurrentProfile();
+  if(urlHint && !p.profile_url) p.profile_url = urlHint;
+
+  // URL-first flow may not have all fields populated yet; synthesize a minimal profile for persistence.
+  if((!p.name || !p.company || !p.role || !p.industry) && p.profile_url) {
+    var ghUser = parseGithubUsername(p.profile_url);
+    var liProfile = parseLinkedInProfile(p.profile_url);
+    if(ghUser) {
+      p.name = p.name || ghUser;
+      p.company = p.company || 'Independent';
+      p.role = p.role || 'Software Engineer';
+      p.industry = p.industry || 'Technology';
+      p.segment = p.segment || 'tech';
+    } else if(liProfile) {
+      p.name = p.name || liProfile.name;
+      p.company = p.company || 'Independent';
+      p.role = p.role || 'Professional';
+      p.industry = p.industry || 'Business';
+      p.segment = p.segment || 'finance';
+    }
+  }
+
+  var profiles = readSavedProfiles();
+  var key = profileKey(p);
+  var idx = profiles.findIndex(function(x){ return profileKey(x) === key; });
+
+  if(idx < 0 && p.profile_url) {
+    idx = profiles.findIndex(function(x){
+      var existingUrl = ((x.profile_url) || '').trim().toLowerCase();
+      return existingUrl && existingUrl === p.profile_url.trim().toLowerCase();
+    });
+  }
+
+  if(idx >= 0) {
+    var merged = Object.assign({}, profiles[idx], p);
+    profiles[idx] = mergeGeneratedOutputIntoProfile(merged, data);
+  } else if(p.name && p.company && p.role && p.industry) {
+    profiles.unshift(mergeGeneratedOutputIntoProfile(p, data));
+  } else {
+    return;
+  }
+
+  writeSavedProfiles(profiles.slice(0, 50));
+  renderSavedProfiles();
+
+  // Select the updated profile so users can immediately see its saved history.
+  var select = document.getElementById('saved-profile-select');
+  if(select) {
+    var updated = readSavedProfiles();
+    var sIdx = updated.findIndex(function(x){ return profileKey(x) === profileKey(p); });
+    if(sIdx >= 0) {
+      select.value = String(sIdx);
+      renderSavedHistoryForProfile(updated[sIdx]);
+    }
+  }
+}
+
+function saveCurrentProfile() {
+  if(!requireAuth('saving profiles')) return;
+  var err = document.getElementById('form-err');
+  var p = collectCurrentProfile();
+  if(!p.name || !p.company || !p.role || !p.industry) {
+    err.textContent = 'Fill name, company, role, and industry to save a profile.';
+    err.style.display = 'block';
+    return;
+  }
+  saveProfileObject(p);
+  err.style.display = 'none';
+  document.getElementById('api-status').textContent = 'Profile saved locally for reuse.';
+}
+
+function loadSavedProfile() {
+  var select = document.getElementById('saved-profile-select');
+  var err = document.getElementById('form-err');
+  var idx = parseInt(select.value, 10);
+  if(isNaN(idx)) {
+    err.textContent = 'Select a saved profile first.';
+    err.style.display = 'block';
+    return;
+  }
+
+  var profiles = readSavedProfiles();
+  var p = profiles[idx];
+  if(!p) return;
+
+  applyProfileToForm(p);
+  err.style.display = 'none';
+  renderSavedHistoryForProfile(p);
+  if(p.latest_output) {
+    renderOutput(p.latest_output, 'saved');
+    document.getElementById('api-status').textContent = 'Loaded saved profile and last generated emails.';
+  }
+}
+
+function applyProfileToForm(p) {
+  if(!p) return;
+
+  document.getElementById('f-name').value = p.name || '';
+  document.getElementById('f-company').value = p.company || '';
+  document.getElementById('f-role').value = p.role || '';
+  document.getElementById('f-industry').value = p.industry || '';
+  populateSubfieldOptions(p.segment || 'tech', p.subfield || '');
+  document.getElementById('f-context').value = p.context_hint || '';
+  document.getElementById('f-profile-url').value = p.profile_url || '';
+  document.getElementById('f-word-limit').value = p.word_limit || '';
+
+  if(p.goal) setGoal(p.goal);
+  if(p.tone) {
+    document.querySelectorAll('.tone-pill').forEach(function(btn){
+      btn.classList.toggle('active', btn.dataset.tone === p.tone);
+    });
+    state.tone = p.tone;
+    updateToneDesc();
+  }
+
+  applySegmentTheme(p.segment || 'tech');
+}
+
+function findSavedProfileByUrl(url) {
+  var wanted = (url || '').trim().toLowerCase();
+  if(!wanted) return null;
+  var profiles = readSavedProfiles();
+  for(var i = 0; i < profiles.length; i++) {
+    var pUrl = ((profiles[i] && profiles[i].profile_url) || '').trim().toLowerCase();
+    if(pUrl && (pUrl === wanted || wanted.indexOf(pUrl) === 0 || pUrl.indexOf(wanted) === 0)) {
+      return profiles[i];
+    }
+  }
+  return null;
+}
+
+function clearSavedProfiles() {
+  if(!requireAuth('clearing saved profiles')) return;
+  localStorage.removeItem(currentProfilesKey());
+  renderSavedProfiles();
+  renderSavedHistoryForProfile(null);
+  document.getElementById('api-status').textContent = 'Saved profiles cleared.';
+}
+
+function parseGithubUsername(url) {
+  if(!url) return null;
+  try {
+    var clean = url.trim();
+    if(clean.indexOf('http') !== 0) clean = 'https://' + clean;
+    var parsed = new URL(clean);
+    if(parsed.hostname.toLowerCase().indexOf('github.com') === -1) return null;
+    var parts = parsed.pathname.split('/').filter(Boolean);
+    if(!parts.length) return null;
+    var reserved = {
+      settings: 1, notifications: 1, orgs: 1, organizations: 1,
+      site: 1, topics: 1, explore: 1, marketplace: 1,
+      apps: 1, features: 1, enterprise: 1, login: 1, join: 1,
+    };
+    var username = parts[0];
+    if(reserved[username.toLowerCase()]) return null;
+    return username;
+  } catch (_) {
+    return null;
+  }
+}
+
+function parseLinkedInProfile(url) {
+  if(!url) return null;
+  try {
+    var clean = url.trim();
+    if(clean.indexOf('http') !== 0) clean = 'https://' + clean;
+    var parsed = new URL(clean);
+    if(parsed.hostname.toLowerCase().indexOf('linkedin.com') === -1) return null;
+    var parts = parsed.pathname.split('/').filter(Boolean);
+    if(parts.length < 2 || parts[0].toLowerCase() !== 'in') return null;
+
+    var slug = decodeURIComponent(parts[1] || '').trim();
+    if(!slug) return null;
+    var words = slug.replace(/[^A-Za-z\-\s]/g, ' ').replace(/-/g, ' ').trim();
+    words = words.replace(/\s+/g, ' ');
+    var name = words ? words.replace(/\b\w/g, function(c){ return c.toUpperCase(); }) : slug;
+
+    return {
+      name: name,
+      company: 'Independent',
+      role: 'Professional',
+      industry: 'Business',
+      source: 'linkedin',
+      bio: ''
+    };
+  } catch (_) {
+    return null;
+  }
+}
+
+function extractGithubProfileClient(url) {
+  var username = parseGithubUsername(url);
+  if(!username) {
+    return Promise.reject(new Error('Invalid GitHub profile URL.'));
+  }
+
+  return fetch('https://api.github.com/users/' + encodeURIComponent(username), {
+    headers: { 'Accept': 'application/vnd.github+json' },
+    signal: AbortSignal.timeout(8000)
+  })
+  .then(function(r){
+    if(!r.ok) throw new Error('GitHub profile not found.');
+    return r.json();
+  })
+  .then(function(profile){
+    return {
+      name: profile.name || username,
+      company: ((profile.company || '').replace(/^@/, '').trim()) || 'Independent',
+      role: 'Software Engineer',
+      industry: 'Technology',
+      source: 'github',
+      bio: profile.bio || ''
+    };
+  });
+}
+
+function extractLinkedInProfileClient(url) {
+  var profile = parseLinkedInProfile(url);
+  if(!profile) {
+    return Promise.reject(new Error('Invalid LinkedIn profile URL.'));
+  }
+  return Promise.resolve(profile);
+}
+
+function renderSavedHistoryForProfile(profile) {
+  var sel = document.getElementById('saved-history-select');
+  var list = document.getElementById('saved-history-list');
+  if(!sel || !list) return;
+
+  var history = profile && Array.isArray(profile.output_history) ? profile.output_history : [];
+  if(!history.length) {
+    sel.innerHTML = '<option value="">No saved email history yet</option>';
+    list.textContent = 'No saved email history yet.';
+    return;
+  }
+
+  sel.innerHTML = '<option value="">Select a saved draft</option>' + history.map(function(item, idx){
+    var when = item.saved_at ? new Date(item.saved_at).toLocaleString() : 'Saved draft';
+    var subj = (item.subject || 'No subject').slice(0, 48);
+    return '<option value="' + idx + '">' + (idx + 1) + '. ' + subj + ' · ' + when + '</option>';
+  }).join('');
+
+  list.innerHTML = history.map(function(item, idx){
+    var when = item.saved_at ? new Date(item.saved_at).toLocaleString() : 'Saved draft';
+    var subj = item.subject || 'No subject';
+    return '<div class="history-item">' + (idx + 1) + '. ' + subj + '<br/>' + when + '</div>';
+  }).join('');
+}
+
+function loadSelectedHistoryEmail() {
+  var profileSel = document.getElementById('saved-profile-select');
+  var histSel = document.getElementById('saved-history-select');
+  var err = document.getElementById('form-err');
+
+  var pIdx = parseInt(profileSel.value, 10);
+  var hIdx = parseInt(histSel.value, 10);
+  if(isNaN(pIdx) || isNaN(hIdx)) {
+    err.textContent = 'Select both a profile and a saved draft.';
+    err.style.display = 'block';
+    return;
+  }
+
+  var profiles = readSavedProfiles();
+  var p = profiles[pIdx];
+  var history = p && Array.isArray(p.output_history) ? p.output_history : [];
+  if(!p || !history[hIdx]) {
+    err.textContent = 'Saved draft not found.';
+    err.style.display = 'block';
+    return;
+  }
+
+  err.style.display = 'none';
+  renderOutput(history[hIdx], 'saved');
+  document.getElementById('api-status').textContent = 'Loaded saved draft from profile history.';
+}
+
+function extractProfileFromUrl(silentMode) {
+  var url = v('f-profile-url');
+  var err = document.getElementById('form-err');
+  if(!url) {
+    if(!silentMode) {
+      err.textContent = 'Enter a GitHub or LinkedIn profile URL.';
+      err.style.display = 'block';
+    }
+    return Promise.reject(new Error('Missing URL'));
+  }
+
+  var wordLimit = validateWordLimit();
+  if(wordLimit === null && v('f-word-limit')) return Promise.reject(new Error('Invalid word limit'));
+
+  var btn = document.getElementById('extract-url-btn');
+  if(btn) {
+    btn.disabled = true;
+    btn.textContent = 'Extracting...';
+  }
+
+  var payload = {
+    url: url,
+    goal: state.goal,
+    tone: state.tone,
+    word_limit: wordLimit || undefined
+  };
+
+  return fetch(API_BASE + '/extract-profile-from-url', {
+    method: 'POST',
+    headers: { 'Content-Type': 'application/json' },
+    body: JSON.stringify(payload),
+    signal: AbortSignal.timeout(9000)
+  })
+  .then(function(r){
+    if(r.ok) return r.json();
+    return r.json().then(function(e){ throw new Error((e && e.detail) || ('API error ' + r.status)); });
+  })
+  .then(function(profile){
+    var extractedContext = (profile.context_hint || profile.bio || '').trim();
+    var existingContext = v('f-context');
+    var merged = {
+      name: profile.name || v('f-name'),
+      company: profile.company || v('f-company'),
+      role: profile.role || v('f-role'),
+      industry: profile.industry || v('f-industry'),
+      context_hint: existingContext || extractedContext,
+      profile_url: url,
+      word_limit: wordLimit,
+      goal: state.goal,
+      tone: state.tone,
+      segment: state.segment
+    };
+    applyProfileToForm(merged);
+    saveProfileObject(merged);
+    err.style.display = 'none';
+    document.getElementById('api-status').textContent = 'Profile extracted and auto-filled from URL.';
+    return profile;
+  })
+  .catch(function(e){
+    // Fallback for GitHub/LinkedIn when backend extraction endpoint is unavailable.
+    return extractGithubProfileClient(url)
+      .catch(function(){ return extractLinkedInProfileClient(url); })
+      .then(function(profile){
+        var merged = {
+          name: profile.name || v('f-name'),
+          company: profile.company || v('f-company'),
+          role: profile.role || v('f-role'),
+          industry: profile.industry || v('f-industry'),
+          subfield: state.subfield || v('f-subfield') || '',
+          subfield: state.subfield || v('f-subfield') || '',
+          context_hint: v('f-context'),
+          profile_url: url,
+          word_limit: wordLimit,
+          goal: state.goal,
+          tone: state.tone,
+          segment: state.segment
+        };
+        applyProfileToForm(merged);
+        if(profile.source === 'linkedin') {
+          applySegmentTheme('finance');
+        }
+        saveProfileObject(merged);
+        err.style.display = 'none';
+        document.getElementById('api-status').textContent =
+          (profile.source === 'linkedin'
+            ? 'LinkedIn profile inferred in browser and auto-filled.'
+            : 'GitHub profile extracted in browser and auto-filled.');
+        return profile;
+      })
+      .catch(function(){
+        if(!silentMode) {
+          err.textContent = e.message || 'Could not extract profile from URL.';
+          err.style.display = 'block';
+        }
+        throw e;
+      });
+  })
+  .finally(function(){
+    if(btn) {
+      btn.disabled = false;
+      btn.textContent = 'Extract profile fields';
+    }
+  });
+}
+
+function validateWordLimit() {
+  var err = document.getElementById('form-err');
+  var wordLimitRaw = v('f-word-limit');
+  var wordLimit = wordLimitRaw ? parseInt(wordLimitRaw, 10) : null;
+  if(wordLimitRaw && (isNaN(wordLimit) || wordLimit < 40 || wordLimit > 250)) {
+    err.textContent = 'Word limit must be a number between 40 and 250.';
+    err.style.display = 'block';
+    return null;
+  }
+  return wordLimit;
+}
+
+function generateFromProfileUrl() {
+  if(!ensureGenerationAccess()) return;
+  var url = v('f-profile-url');
+  var err = document.getElementById('form-err');
+  if(!url) {
+    err.textContent = 'Enter a GitHub or LinkedIn profile URL.';
+    err.style.display = 'block';
+    return;
+  }
+
+  var wordLimit = validateWordLimit();
+  if(wordLimit === null && v('f-word-limit')) return;
+  err.style.display = 'none';
+
+  var btn = document.getElementById('gen-url-btn');
+  btn.disabled = true;
+  btn.textContent = 'Generating...';
+
+  var payload = {
+    url: url,
+    goal: state.goal,
+    tone: state.tone,
+    word_limit: wordLimit || undefined
+  };
+
+  var isLinkedIn = /linkedin\.com/i.test(url);
+
+  if(isLinkedIn) {
+    extractProfileFromUrl(true)
+      .then(function(){
+        var name = v('f-name');
+        var company = v('f-company');
+        var role = v('f-role');
+        var industry = v('f-industry');
+        if(!name || !company || !role || !industry) {
+          throw new Error('Could not infer enough LinkedIn fields. Please complete missing details.');
+        }
+        document.getElementById('api-status').textContent = 'LinkedIn profile prepared. Generating from extracted details...';
+        generate();
+      })
+      .catch(function(e){
+        var normalizedUrl = url.toLowerCase();
+        var savedMatch = findSavedProfileByUrl(normalizedUrl);
+        if(savedMatch) {
+          applyProfileToForm(savedMatch);
+          err.style.display = 'none';
+          document.getElementById('api-status').textContent = 'Loaded saved profile for this LinkedIn URL. Generating from saved details...';
+          generate();
+          return;
+        }
+        err.textContent = e.message || 'Could not prepare profile from LinkedIn URL.';
+        err.style.display = 'block';
+      })
+      .finally(function(){
+        btn.disabled = false;
+        btn.textContent = 'Generate from URL';
+      });
+    return;
+  }
+
+  extractProfileFromUrl(true).catch(function(){ return null; }).then(function(){
+    return fetch(API_BASE + '/generate-from-url', {
+    method: 'POST',
+    headers: { 'Content-Type': 'application/json' },
+    body: JSON.stringify(payload),
+    signal: AbortSignal.timeout(10000)
+    });
+  })
+  .then(function(r){
+    if(r.ok) return r.json();
+    return r.json().then(function(e){ throw new Error((e && e.detail) || ('API error ' + r.status)); });
+  })
+  .then(function(data){
+    document.getElementById('api-status').textContent =
+      'Connected · ' + data.model_used + ' · ' + data.generation_time_ms + 'ms';
+    saveGeneratedEmailToProfile(data, 'api', url);
+    consumeGenerationCredit({
+      subject: data.subject || '',
+      name: v('f-name') || '',
+      company: v('f-company') || '',
+      source: 'url-api'
+    });
+    renderOutput(data, 'api');
+  })
+  .catch(function(e){
+    var normalizedUrl = url.toLowerCase();
+    var savedMatch = findSavedProfileByUrl(normalizedUrl);
+    if(savedMatch) {
+      applyProfileToForm(savedMatch);
+      err.style.display = 'none';
+      document.getElementById('api-status').textContent = 'Loaded saved profile for this URL. Generating from saved details...';
+      generate();
+      return;
+    }
+
+    err.textContent = e.message || 'Could not generate from profile URL.';
+    err.style.display = 'block';
+  })
+  .finally(function(){
+    btn.disabled = false;
+    btn.textContent = 'Generate from URL';
+  });
+}
+
+// ── Generate ────────────────────────────────────────────────────────────────
+function v(id){ return document.getElementById(id).value.trim(); }
+
+function generate() {
+  if(!ensureGenerationAccess()) return;
+  var name     = v('f-name');
+  var company  = v('f-company');
+  var role     = v('f-role');
+  var industry = v('f-industry');
+  var context  = v('f-context');
+  var subfield = v('f-subfield');
+  state.subfield = subfield;
+  var wordLimit = validateWordLimit();
+  var wordLimitRaw = v('f-word-limit');
+  if(wordLimit === null && wordLimitRaw) return;
+  var err      = document.getElementById('form-err');
+
+  if(!name || !company || !role || !industry) {
+    err.textContent = 'Please fill in name, company, role, and industry.';
+    err.style.display = 'block';
+    return;
+  }
+
+  err.style.display = 'none';
+
+  var btn = document.getElementById('gen-btn');
+  btn.disabled = true;
+  btn.innerHTML = '<span class="spinner"></span>Generating…';
+
+  var enhancedContext = context;
+  if(subfield) {
+    enhancedContext = enhancedContext
+      ? (enhancedContext + ' | Domain subfield: ' + subfield)
+      : ('Domain subfield: ' + subfield);
+  }
+
+  var payload = {
+    name: name, company: company,
+    role: role, industry: industry,
+    goal: state.goal, tone: state.tone,
+    context_hint: enhancedContext || undefined,
+    word_limit: wordLimit || undefined
+  };
+
+  // Try real API first — fall back to local generation on failure
+  fetch(API_BASE + '/generate-email', {
+    method: 'POST',
+    headers: { 'Content-Type': 'application/json' },
+    body: JSON.stringify(payload),
+    signal: AbortSignal.timeout(8000)
+  })
+  .then(function(r){
+    if(!r.ok) throw new Error('API error ' + r.status);
+    return r.json();
+  })
+  .then(function(data){
+    document.getElementById('api-status').textContent =
+      'Connected · ' + data.model_used + ' · ' + data.generation_time_ms + 'ms';
+    saveProfileObject(collectCurrentProfile());
+    saveGeneratedEmailToProfile(data, 'api');
+    consumeGenerationCredit({
+      subject: data.subject || '',
+      name: name,
+      company: company,
+      source: 'api'
+    });
+    renderOutput(data, 'api');
+  })
+  .catch(function(){
+    // API not running — use local rule-based generation
+    document.getElementById('api-status').textContent =
+      'Offline — using local generation (run: uvicorn api.inference:app)';
+    var local = localGenerate(payload);
+    saveProfileObject(collectCurrentProfile());
+    saveGeneratedEmailToProfile(local, 'local');
+    consumeGenerationCredit({
+      subject: local.subject || '',
+      name: name,
+      company: company,
+      source: 'local'
+    });
+    renderOutput(local, 'local');
+  })
+  .finally(function(){
+    btn.disabled = false;
+    btn.textContent = 'Regenerate →';
+  });
+}
+
+function countWords(text) {
+  return (text.match(/\b\w+\b/g) || []).length;
+}
+
+function trimToWords(text, maxWords) {
+  var words = (text || '').match(/\S+/g) || [];
+  if(words.length <= maxWords) return (text || '').trim();
+  var trimmed = words.slice(0, maxWords).join(' ').replace(/[ ,;:]+$/, '');
+  if(trimmed && !/[.!?]$/.test(trimmed)) trimmed += '.';
+  return trimmed;
+}
+
+function fitEmailLength(email, targetWords) {
+  var minWords = Math.max(40, targetWords - 5);
+  var maxWords = targetWords + 5;
+  var out = (email || '').trim();
+  var wc = countWords(out);
+
+  if(wc > maxWords) return trimToWords(out, maxWords);
+  if(wc >= minWords) return out;
+
+  var additions = [
+    'I care about practical outcomes, clear communication, and making sure any next step is genuinely useful for you.',
+    'If this is relevant, I would be glad to set up a short conversation next week.'
+  ];
+
+  for(var i = 0; i < additions.length; i++) {
+    if(countWords(out) >= minWords) break;
+    out = (out + '\n\n' + additions[i]).trim();
+  }
+
+  if(countWords(out) > maxWords) return trimToWords(out, maxWords);
+  return out;
+}
+
+function fitFollowupLength(text, targetWords, step) {
+  var ratio = step === 1 ? 0.72 : 0.6;
+  var followTarget = Math.max(24, Math.round(targetWords * ratio));
+  var minWords = Math.max(22, followTarget - 5);
+  var maxWords = Math.min(Math.max(28, targetWords - 2), followTarget + 6);
+  var out = (text || '').trim();
+
+  if(countWords(out) > maxWords) return trimToWords(out, maxWords);
+  if(countWords(out) >= minWords) return out;
+
+  var additions = step === 1
+    ? [
+        'If helpful, I can share a quick outline of scope, expected outcomes, and the best next step from here.',
+        'Happy to jump on a short call next week if that is easier.'
+      ]
+    : [
+        'I will close the loop for now, and I am glad to reconnect when timing is better on your side.',
+        'If useful, I can also send a short summary by email.'
+      ];
+
+  for(var i = 0; i < additions.length; i++) {
+    if(countWords(out) >= minWords) break;
+    out = (out + '\n\n' + additions[i]).trim();
+  }
+
+  if(countWords(out) > maxWords) return trimToWords(out, maxWords);
+  return out;
+}
+
+// ── Local generation fallback ────────────────────────────────────────────────
+function localGenerate(p) {
+  var name    = p.name.split(' ')[0];
+  var company = p.company;
+  var role    = p.role;
+  var industry= p.industry;
+  var subfield= p.subfield || state.subfield || '';
+  var tone    = p.tone;
+  var goal    = p.goal;
+  var ctx     = p.context_hint;
+
+  var openers = {
+    Friendly:   'Hope your week is off to a great start, ' + name + '!',
+    Formal:     'Dear ' + name + ',',
+    Persuasive: 'Hi ' + name + ' — I\'ll get straight to the point.',
+    Concise:    'Hi ' + name + ',',
+    Casual:     'Hey ' + name + ' —'
+  };
+
+  var subfieldNote = subfield ? (' in ' + subfield) : '';
+
+  var opener = ctx
+    ? 'I noticed ' + ctx + ' — that made me want to reach out specifically.'
+    : 'I came across your profile and was struck by your work as ' + role + ' at ' + company + ' — operating at that level in ' + industry + subfieldNote + ' takes real depth.';
+
+  var vps = {
+    Hiring:     'I\'m building out a ' + industry + ' team and looking for someone who\'s already solved the hard problems at scale — not just executing on a spec.',
+    Sales:      'We work with ' + industry + ' teams to solve the exact challenges that surface at your stage. The results are measurable and fast.',
+    Networking: 'I\'m working on something in the ' + industry + ' space and think there\'s genuine overlap with your experience at ' + company + '.'
+  };
+
+  var ctas = {
+    Friendly:   'Would a 20-minute call this week work for you?',
+    Formal:     'I would welcome the opportunity to connect at your earliest convenience.',
+    Persuasive: 'Worth 15 minutes? I\'ll bring specifics — no slides.',
+    Concise:    'Open to a quick call?',
+    Casual:     'Want to chat? No agenda — just a conversation.'
+  };
+
+  var subjects = {
+    Hiring:     'Opportunity for a ' + role + ' — worth a look',
+    Sales:      'A quick idea for ' + company + '\'s ' + industry + ' team',
+    Networking: role + ' at ' + company + ' — reaching out'
+  };
+
+  var fu1s = {
+    Friendly:   'Just bumping this up in case it got buried — I know things get busy. Genuinely think there\'s something worth exploring here.',
+    Formal:     'I am following up on my previous message. I remain interested in connecting at your earliest convenience.',
+    Persuasive: 'Wanted to follow up before things get busier — happy to share specifics on a short call.',
+    Concise:    'Following up. Still interested. Quick call?',
+    Casual:     'Just bubbling this back up — no pressure at all.'
+  };
+
+  var fu2s = {
+    Friendly:   'Last note from me, ' + name + ' — I don\'t want to crowd your inbox. If timing ever shifts, I\'d love to reconnect.',
+    Formal:     'I will close the loop on my end. The offer remains open should circumstances change.',
+    Persuasive: 'Closing the loop — if priorities shift, I\'m one message away.',
+    Concise:    'Last one. No pressure.',
+    Casual:     'Okay, last ping — you know where to find me.'
+  };
+
+  var subject = subjects[goal] || 'Reaching out';
+  var email   = openers[tone] + '\n\n' + opener + '\n\n' + vps[goal] + '\n\n' + ctas[tone];
+  var targetWords = p.word_limit || 85;
+  email = fitEmailLength(email, targetWords);
+  var followup1 = fitFollowupLength(fu1s[tone] || '', targetWords, 1);
+  var followup2 = fitFollowupLength(fu2s[tone] || '', targetWords, 2);
+
+  return {
+    subject:           subject,
+    cold_email:        email,
+    followup_1_subject:'Re: ' + subject,
+    followup_1:        followup1,
+    followup_2_subject:'One last note — ' + company,
+    followup_2:        followup2,
+    model_used:        'local-fallback',
+    generation_time_ms:0
+  };
+}
+
+// ── Render output ────────────────────────────────────────────────────────────
+function renderOutput(data, source) {
+  var panel = document.getElementById('out-panel');
+  var badgeLabel = source === 'api'
+    ? '✓ Generated · ' + data.model_used
+    : (source === 'saved' ? '✓ Loaded from saved profile emails' : '✓ Generated (local fallback)');
+
+  panel.innerHTML =
+    '<div class="out-success"><span class="out-success-dot"></span>' + badgeLabel + '</div>' +
+    outCard('Cold email', data.subject, data.cold_email) +
+    outCard('Follow-up — day 3', data.followup_1_subject, data.followup_1) +
+    outCard('Follow-up — day 7', data.followup_2_subject, data.followup_2) +
+    '<div class="tip-box">💡 Add a context hint (GitHub repo, recent news, job posting) to make the opener more specific — that\'s where the model shines.</div>';
+}
+
+document.getElementById('saved-profile-select').addEventListener('change', function(e){
+  var idx = parseInt(e.target.value, 10);
+  var profiles = readSavedProfiles();
+  renderSavedHistoryForProfile(isNaN(idx) ? null : profiles[idx]);
+});
+
+document.addEventListener('keydown', function(e){
+  if(e.key === 'Escape') {
+    closeAuthModal();
+    closeUpgradeModal(true);
+    closeUserMenu();
+  }
+});
+
+document.addEventListener('click', function(e){
+  var wrap = document.getElementById('user-menu-wrap');
+  if(!wrap) return;
+  if(!wrap.contains(e.target)) closeUserMenu();
+});
+
+function outCard(label, subject, body) {
+  var id = 'card-' + Math.random().toString(36).slice(2,8);
+  var full = 'Subject: ' + subject + '\n\n' + body;
+  return '<div class="out-card">' +
+    '<div class="out-card-head">' +
+      '<span class="out-card-label">' + label + '</span>' +
+      '<button class="copy-btn" id="cp-' + id + '" onclick="copyText(' + JSON.stringify(full) + ', this)">Copy</button>' +
+    '</div>' +
+    '<div class="out-card-body">' +
+      '<div class="out-subj-label">Subject</div>' +
+      '<div class="out-subj">' + subject + '</div>' +
+      '<div class="out-msg-label">Message</div>' +
+      '<div class="out-msg">' + body + '</div>' +
+    '</div>' +
+  '</div>';
+}
+
+function copyText(text, btn) {
+  navigator.clipboard.writeText(text).then(function(){
+    btn.textContent = '✓ Copied';
+    btn.classList.add('copied');
+    setTimeout(function(){ btn.textContent = 'Copy'; btn.classList.remove('copied'); }, 2200);
+  });
+}
+
+function initVisualEnhancements() {
+  var revealTargets = document.querySelectorAll('.feature-card, .price-card, .team-card, .glass-panel, .out-card, .form-card, .billing-card, .seg-info, .email-preview');
+  revealTargets.forEach(function(el){ el.classList.add('reveal-ready'); });
+
+  if('IntersectionObserver' in window) {
+    var observer = new IntersectionObserver(function(entries){
+      entries.forEach(function(entry){
+        if(entry.isIntersecting) {
+          entry.target.classList.add('reveal-visible');
+          observer.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.15 });
+    revealTargets.forEach(function(el){ observer.observe(el); });
+  } else {
+    revealTargets.forEach(function(el){ el.classList.add('reveal-visible'); });
+  }
+
+  var glow = document.getElementById('mouse-glow');
+  document.addEventListener('mousemove', function(e){
+    if(!glow) return;
+    glow.style.opacity = '1';
+    glow.style.left = e.clientX + 'px';
+    glow.style.top = e.clientY + 'px';
+  });
+
+  document.addEventListener('mouseleave', function(){
+    if(glow) glow.style.opacity = '0';
+  });
+
+  var navLinks = Array.prototype.slice.call(document.querySelectorAll('.nav-link[href^="#"]'));
+  var map = {};
+  navLinks.forEach(function(link){
+    var id = (link.getAttribute('href') || '').replace('#', '');
+    if(id) map[id] = link;
+  });
+
+  function setActiveNav() {
+    var bestId = null;
+    var bestTop = Infinity;
+    Object.keys(map).forEach(function(id){
+      var sec = document.getElementById(id);
+      if(!sec) return;
+      var top = Math.abs(sec.getBoundingClientRect().top - 90);
+      if(top < bestTop) {
+        bestTop = top;
+        bestId = id;
+      }
+    });
+    navLinks.forEach(function(link){
+      link.style.background = 'transparent';
+      link.style.color = 'var(--muted)';
+    });
+    if(bestId && map[bestId]) {
+      map[bestId].style.background = 'rgba(255,122,89,0.14)';
+      map[bestId].style.color = 'var(--ink)';
+    }
+  }
+
+  window.addEventListener('scroll', setActiveNav, { passive: true });
+  setActiveNav();
+}
+
+// ── Init ────────────────────────────────────────────────────────────────────
+applySegmentTheme('tech');
+var existingSession = loadSession();
+if(existingSession && existingSession.user && existingSession.user.email) {
+  authState.user = existingSession.user;
+}
+updateAuthUI();
+setAuthMode('signin');
+if(existingSession) {
+  document.getElementById('auth-remember').checked = !!existingSession.remember;
+}
+renderPlanSummary();
+renderBillingSummary();
+renderSavedProfiles();
+renderSeg('tech');
+populateSubfieldOptions('tech');
+initVisualEnhancements();
+if(!(authState.user && authState.user.email)) {
+  setTimeout(openLoginChoiceModal, 180);
+}
+</script>
+</body>
+</html>

@@ -1,0 +1,66 @@
+{
+  "source": "github",
+  "username": "sindresorhus",
+  "name": "Sindre Sorhus",
+  "bio": "Full-Time Open-Sourcerer. Focused on Swift & JavaScript. Makes macOS apps, CLI tools, npm packages.",
+  "company": "",
+  "location": "",
+  "blog": "https://sindresorhus.com/apps",
+  "followers": 77952,
+  "public_repos": 1133,
+  "top_language": "JavaScript",
+  "domain": "Frontend/Fullstack",
+  "seniority": "principal/staff",
+  "top_repos": [
+    {
+      "name": "DSStore",
+      "description": "Parse and write macOS .DS_Store files from Swift",
+      "language": "Swift",
+      "stars": 36,
+      "topics": [
+        "macos",
+        "parser",
+        "swift",
+        "swift-package",
+        "swift-package-manager"
+      ],
+      "updated_at": "2026-03-13T21:09:34Z"
+    },
+    {
+      "name": "is-safe-filename",
+      "description": "Check if a filename is safe to use in a path join operation",
+      "language": "JavaScript",
+      "stars": 13,
+      "topics": [],
+      "updated_at": "2026-02-15T06:06:24Z"
+    },
+    {
+      "name": "terminal-query",
+      "description": "Send escape sequences to the terminal and read back responses",
+      "language": "JavaScript",
+      "stars": 14,
+      "topics": [],
+      "updated_at": "2026-01-25T02:39:52Z"
+    }
+  ],
+  "total_stars": 271,
+  "activity": {
+    "recent_pushes": 10,
+    "recent_prs": 5,
+    "recent_issues": 5,
+    "repos_recently_active": [
+      "type-fest",
+      "ink",
+      "electron-context-menu",
+      "ky",
+      "xo"
+    ]
+  },
+  "topics": [
+    "macos",
+    "swift",
+    "parser",
+    "swift-package-manager",
+    "swift-package"
+  ]
+}

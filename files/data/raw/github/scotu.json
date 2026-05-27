@@ -1,0 +1,48 @@
+{
+  "source": "github",
+  "username": "scotu",
+  "name": "Matteo Scotuzzi",
+  "bio": "",
+  "company": "",
+  "location": "Brescia (Italy)",
+  "blog": "http://matteoscotuzzi.com/",
+  "followers": 93,
+  "public_repos": 45,
+  "top_language": "Lua",
+  "domain": "Software Engineering",
+  "seniority": "junior/unknown",
+  "top_repos": [
+    {
+      "name": "zmk-config",
+      "description": null,
+      "language": null,
+      "stars": 0,
+      "topics": [],
+      "updated_at": "2025-12-28T10:06:19Z"
+    },
+    {
+      "name": "nvim-config",
+      "description": "nvim, uses lazygit as I get up to date with what happened in vim in the last 10 years...",
+      "language": "Lua",
+      "stars": 0,
+      "topics": [],
+      "updated_at": "2025-09-28T20:35:20Z"
+    },
+    {
+      "name": "local-domains-proxy",
+      "description": "A docker compose starting point useful to run multiple webservices in local, all with https, on their own local domain instead of juggling ports",
+      "language": null,
+      "stars": 0,
+      "topics": [],
+      "updated_at": "2025-03-10T21:54:46Z"
+    }
+  ],
+  "total_stars": 0,
+  "activity": {
+    "recent_pushes": 0,
+    "recent_prs": 0,
+    "recent_issues": 0,
+    "repos_recently_active": []
+  },
+  "topics": []
+}

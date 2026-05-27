@@ -1,0 +1,54 @@
+{
+  "source": "github",
+  "username": "codeslinger",
+  "name": "Toby DiPasquale",
+  "bio": "",
+  "company": "",
+  "location": "",
+  "blog": "http://cbcg.net/",
+  "followers": 101,
+  "public_repos": 58,
+  "top_language": "HTML",
+  "domain": "Software Engineering",
+  "seniority": "mid",
+  "top_repos": [
+    {
+      "name": "cbcg.net",
+      "description": null,
+      "language": "HTML",
+      "stars": 0,
+      "topics": [],
+      "updated_at": "2025-01-18T20:00:41Z"
+    },
+    {
+      "name": "byodb",
+      "description": null,
+      "language": null,
+      "stars": 0,
+      "topics": [],
+      "updated_at": "2024-11-29T17:13:50Z"
+    },
+    {
+      "name": "suffrage",
+      "description": "Simple and good voting for small groups",
+      "language": null,
+      "stars": 0,
+      "topics": [],
+      "updated_at": "2022-08-06T16:50:05Z"
+    }
+  ],
+  "total_stars": 0,
+  "activity": {
+    "recent_pushes": 1,
+    "recent_prs": 0,
+    "recent_issues": 0,
+    "repos_recently_active": [
+      "Win11Debloat",
+      "teslamate",
+      "Pongo",
+      "AV-Chaos-Monkey",
+      "v2"
+    ]
+  },
+  "topics": []
+}

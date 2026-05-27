@@ -1,0 +1,48 @@
+{
+  "source": "github",
+  "username": "pjb3",
+  "name": "Paul Barry",
+  "bio": "CTO @ Spark Golf",
+  "company": "Spark Golf",
+  "location": "Severna Park, MD",
+  "blog": "http://paulbarry.com",
+  "followers": 86,
+  "public_repos": 115,
+  "top_language": "Ruby",
+  "domain": "Software Engineering",
+  "seniority": "junior/unknown",
+  "top_repos": [
+    {
+      "name": "eager-load-inverse-bug",
+      "description": "Reproduce a bug with how active record loads associated records",
+      "language": "Ruby",
+      "stars": 0,
+      "topics": [],
+      "updated_at": "2023-12-03T19:07:36Z"
+    },
+    {
+      "name": "my-game",
+      "description": null,
+      "language": "CSS",
+      "stars": 0,
+      "topics": [],
+      "updated_at": "2023-06-04T18:15:27Z"
+    },
+    {
+      "name": "11ty-sass-example",
+      "description": "An 11ty/Sass empty project",
+      "language": "JavaScript",
+      "stars": 0,
+      "topics": [],
+      "updated_at": "2023-01-13T21:54:16Z"
+    }
+  ],
+  "total_stars": 0,
+  "activity": {
+    "recent_pushes": 0,
+    "recent_prs": 0,
+    "recent_issues": 0,
+    "repos_recently_active": []
+  },
+  "topics": []
+}

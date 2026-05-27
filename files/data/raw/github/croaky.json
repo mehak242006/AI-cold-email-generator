@@ -1,0 +1,50 @@
+{
+  "source": "github",
+  "username": "croaky",
+  "name": "Dan Croak",
+  "bio": "",
+  "company": "",
+  "location": "",
+  "blog": "https://dancroak.com",
+  "followers": 435,
+  "public_repos": 14,
+  "top_language": "Go",
+  "domain": "Software Engineering",
+  "seniority": "mid",
+  "top_repos": [
+    {
+      "name": "procman",
+      "description": "A process manager for local development on macOS",
+      "language": "Go",
+      "stars": 1,
+      "topics": [],
+      "updated_at": "2026-02-13T17:53:47Z"
+    },
+    {
+      "name": "tun",
+      "description": "Tunnel local services to the public internet",
+      "language": "Go",
+      "stars": 0,
+      "topics": [],
+      "updated_at": "2026-02-13T17:54:37Z"
+    },
+    {
+      "name": "mdembed",
+      "description": "CLI to embed file contents in Markdown",
+      "language": "Go",
+      "stars": 1,
+      "topics": [],
+      "updated_at": "2026-02-13T17:53:18Z"
+    }
+  ],
+  "total_stars": 60,
+  "activity": {
+    "recent_pushes": 1,
+    "recent_prs": 0,
+    "recent_issues": 0,
+    "repos_recently_active": [
+      "laptop"
+    ]
+  },
+  "topics": []
+}

@@ -1,0 +1,52 @@
+{
+  "source": "github",
+  "username": "minter",
+  "name": "Wade Minter",
+  "bio": "PA Announcer for the NHL's Carolina Hurricanes. Founder/COO at @Suggestion-Ox. Ruby dev.",
+  "company": "Suggestion Ox",
+  "location": "Raleigh, NC",
+  "blog": "https://wademinter.com/",
+  "followers": 79,
+  "public_repos": 12,
+  "top_language": "SCSS",
+  "domain": "Software Engineering",
+  "seniority": "junior/unknown",
+  "top_repos": [
+    {
+      "name": "rod_the_bot",
+      "description": "A Bluesky bot to post game updates for NHL teams",
+      "language": "Ruby",
+      "stars": 5,
+      "topics": [],
+      "updated_at": "2026-03-18T15:40:58Z"
+    },
+    {
+      "name": "minter",
+      "description": "My personal repository",
+      "language": null,
+      "stars": 0,
+      "topics": [],
+      "updated_at": "2026-01-02T17:16:43Z"
+    },
+    {
+      "name": "wademinter-com",
+      "description": "Website for wademinter.com",
+      "language": "SCSS",
+      "stars": 0,
+      "topics": [],
+      "updated_at": "2026-02-12T22:46:00Z"
+    }
+  ],
+  "total_stars": 8,
+  "activity": {
+    "recent_pushes": 17,
+    "recent_prs": 0,
+    "recent_issues": 0,
+    "repos_recently_active": [
+      "rod_the_bot",
+      "mxvoice-website",
+      "mxvoice-electron"
+    ]
+  },
+  "topics": []
+}

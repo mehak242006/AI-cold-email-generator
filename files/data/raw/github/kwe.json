@@ -1,0 +1,50 @@
+{
+  "source": "github",
+  "username": "kwe",
+  "name": "Kevin Evans",
+  "bio": "Let's build stuff.",
+  "company": "",
+  "location": "Wales, UK",
+  "blog": "www.linkedin.com/in/kwevanscto",
+  "followers": 31,
+  "public_repos": 120,
+  "top_language": "TypeScript",
+  "domain": "Software Engineering",
+  "seniority": "junior/unknown",
+  "top_repos": [
+    {
+      "name": "ag1",
+      "description": "A vibe angular todo app",
+      "language": "TypeScript",
+      "stars": 0,
+      "topics": [],
+      "updated_at": "2025-07-14T15:27:24Z"
+    },
+    {
+      "name": "copilot_agent_test",
+      "description": "A sample of an application created by the beta of copilot agent",
+      "language": "TypeScript",
+      "stars": 0,
+      "topics": [],
+      "updated_at": "2025-03-11T15:37:54Z"
+    },
+    {
+      "name": "docker-for-laravel-11",
+      "description": "An attempt at a Docker prod setup for Laravel 11",
+      "language": "PHP",
+      "stars": 0,
+      "topics": [],
+      "updated_at": "2024-10-02T19:56:19Z"
+    }
+  ],
+  "total_stars": 0,
+  "activity": {
+    "recent_pushes": 0,
+    "recent_prs": 0,
+    "recent_issues": 0,
+    "repos_recently_active": [
+      "nanoclaw"
+    ]
+  },
+  "topics": []
+}

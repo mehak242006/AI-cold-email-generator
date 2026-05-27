@@ -1,0 +1,54 @@
+{
+  "source": "github",
+  "username": "coty",
+  "name": "Coty Rosenblath",
+  "bio": "CTO at Katalon",
+  "company": "Katalon",
+  "location": "Atlanta, GA",
+  "blog": "",
+  "followers": 136,
+  "public_repos": 92,
+  "top_language": "Python",
+  "domain": "Software Engineering",
+  "seniority": "mid",
+  "top_repos": [
+    {
+      "name": "entire-demo",
+      "description": null,
+      "language": "Python",
+      "stars": 0,
+      "topics": [],
+      "updated_at": "2026-02-11T03:44:10Z"
+    },
+    {
+      "name": "agenthub-demo",
+      "description": null,
+      "language": null,
+      "stars": 0,
+      "topics": [],
+      "updated_at": "2026-01-27T21:50:55Z"
+    },
+    {
+      "name": "strava-equipment-manager",
+      "description": "Web app to manage Strava equipment assignments via configurable rules",
+      "language": "Vue",
+      "stars": 0,
+      "topics": [],
+      "updated_at": "2026-01-20T10:10:19Z"
+    }
+  ],
+  "total_stars": 0,
+  "activity": {
+    "recent_pushes": 6,
+    "recent_prs": 4,
+    "recent_issues": 0,
+    "repos_recently_active": [
+      "attractor",
+      "chrome-devtools-mcp",
+      "chainlink",
+      "awesome-studio-agents",
+      "promptfoo"
+    ]
+  },
+  "topics": []
+}

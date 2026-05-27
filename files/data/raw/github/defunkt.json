@@ -1,0 +1,40 @@
+{
+  "source": "github",
+  "username": "defunkt",
+  "name": "Chris Wanstrath",
+  "bio": "\ud83c\udf54",
+  "company": "",
+  "location": "",
+  "blog": "http://chriswanstrath.com/",
+  "followers": 22653,
+  "public_repos": 107,
+  "top_language": "CoffeeScript",
+  "domain": "Software Engineering",
+  "seniority": "principal/staff",
+  "top_repos": [
+    {
+      "name": "Zen",
+      "description": "Distraction free writing for Atom.",
+      "language": "CoffeeScript",
+      "stars": 192,
+      "topics": [],
+      "updated_at": "2026-02-03T08:00:53Z"
+    },
+    {
+      "name": "redis-namespace",
+      "description": "Moved to resque/redis-namespace",
+      "language": null,
+      "stars": 5,
+      "topics": [],
+      "updated_at": "2025-07-16T04:15:35Z"
+    }
+  ],
+  "total_stars": 197,
+  "activity": {
+    "recent_pushes": 0,
+    "recent_prs": 0,
+    "recent_issues": 0,
+    "repos_recently_active": []
+  },
+  "topics": []
+}

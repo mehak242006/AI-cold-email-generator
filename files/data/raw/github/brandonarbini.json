@@ -1,0 +1,50 @@
+{
+  "source": "github",
+  "username": "brandonarbini",
+  "name": "Brandon Arbini",
+  "bio": "",
+  "company": "",
+  "location": "Costa Mesa, CA",
+  "blog": "",
+  "followers": 37,
+  "public_repos": 7,
+  "top_language": "TypeScript",
+  "domain": "Software Engineering",
+  "seniority": "junior/unknown",
+  "top_repos": [
+    {
+      "name": "arbini.family",
+      "description": null,
+      "language": "Shell",
+      "stars": 0,
+      "topics": [],
+      "updated_at": "2026-02-06T19:38:25Z"
+    },
+    {
+      "name": "sound-playground",
+      "description": null,
+      "language": "TypeScript",
+      "stars": 0,
+      "topics": [],
+      "updated_at": "2024-03-10T20:28:59Z"
+    },
+    {
+      "name": "scheduling-link",
+      "description": null,
+      "language": "TypeScript",
+      "stars": 0,
+      "topics": [],
+      "updated_at": "2023-06-16T17:05:15Z"
+    }
+  ],
+  "total_stars": 15,
+  "activity": {
+    "recent_pushes": 0,
+    "recent_prs": 0,
+    "recent_issues": 18,
+    "repos_recently_active": [
+      "forgery"
+    ]
+  },
+  "topics": []
+}

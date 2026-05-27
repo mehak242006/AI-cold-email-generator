@@ -1,0 +1,50 @@
+{
+  "source": "github",
+  "username": "atmos",
+  "name": "Corey Donohoe",
+  "bio": "",
+  "company": "",
+  "location": "GMT +/- 8",
+  "blog": "https://atmos.org",
+  "followers": 1401,
+  "public_repos": 3,
+  "top_language": "JavaScript",
+  "domain": "Frontend/Fullstack",
+  "seniority": "senior",
+  "top_repos": [
+    {
+      "name": "atmos.org",
+      "description": "redirect shit from heroku to github pages",
+      "language": "JavaScript",
+      "stars": 1,
+      "topics": [],
+      "updated_at": "2023-03-10T11:51:00Z"
+    },
+    {
+      "name": "camo",
+      "description": ":lock: an http proxy to route images through SSL",
+      "language": "CoffeeScript",
+      "stars": 1855,
+      "topics": [],
+      "updated_at": "2026-03-17T17:57:37Z"
+    },
+    {
+      "name": "atmos.github.io",
+      "description": null,
+      "language": "HTML",
+      "stars": 34,
+      "topics": [],
+      "updated_at": "2026-02-17T14:49:45Z"
+    }
+  ],
+  "total_stars": 1890,
+  "activity": {
+    "recent_pushes": 2,
+    "recent_prs": 1,
+    "recent_issues": 0,
+    "repos_recently_active": [
+      "atmos.github.io"
+    ]
+  },
+  "topics": []
+}

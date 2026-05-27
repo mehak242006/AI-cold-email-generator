@@ -1,0 +1,54 @@
+{
+  "source": "github",
+  "username": "antirez",
+  "name": "Salvatore Sanfilippo",
+  "bio": "Computer programmer based in Sicily, Italy. I mostly write OSS software. Born 1977. Not a puritan.",
+  "company": "Redis Labs",
+  "location": "Catania, Sicily, Italy",
+  "blog": "http://invece.org",
+  "followers": 26145,
+  "public_repos": 105,
+  "top_language": "C",
+  "domain": "Software Engineering",
+  "seniority": "principal/staff",
+  "top_repos": [
+    {
+      "name": "ZOT",
+      "description": "ZOT is a Z80, ZX Spectrum 48k and CP/M emulator",
+      "language": "C",
+      "stars": 51,
+      "topics": [],
+      "updated_at": "2026-03-16T00:50:50Z"
+    },
+    {
+      "name": "qwen-asr",
+      "description": "C inference for Qwen3-ASR 0.6b and 1.7b transcriptions models",
+      "language": "C",
+      "stars": 475,
+      "topics": [],
+      "updated_at": "2026-03-18T01:46:56Z"
+    },
+    {
+      "name": "voxtral.c",
+      "description": "Pure C inference of Mistral Voxtral Realtime 4B speech to text model",
+      "language": "C",
+      "stars": 1532,
+      "topics": [],
+      "updated_at": "2026-03-19T09:38:21Z"
+    }
+  ],
+  "total_stars": 4448,
+  "activity": {
+    "recent_pushes": 9,
+    "recent_prs": 2,
+    "recent_issues": 1,
+    "repos_recently_active": [
+      "picol",
+      "ZOT",
+      "redis",
+      "qwen-asr",
+      "PixelWall"
+    ]
+  },
+  "topics": []
+}

@@ -1,0 +1,48 @@
+{
+  "source": "github",
+  "username": "pius",
+  "name": "Pius Uzamere",
+  "bio": "\ud83e\uddff",
+  "company": "",
+  "location": "San Francisco, CA",
+  "blog": "",
+  "followers": 99,
+  "public_repos": 86,
+  "top_language": "Lean",
+  "domain": "Software Engineering",
+  "seniority": "junior/unknown",
+  "top_repos": [
+    {
+      "name": "solana-features-test",
+      "description": null,
+      "language": null,
+      "stars": 0,
+      "topics": [],
+      "updated_at": "2022-04-05T19:50:31Z"
+    },
+    {
+      "name": "lean4-codespaces-template",
+      "description": "A simple template for a Lean 4 project in Github Codespaces",
+      "language": "Lean",
+      "stars": 1,
+      "topics": [],
+      "updated_at": "2025-05-13T20:44:10Z"
+    },
+    {
+      "name": "ringo",
+      "description": "Putting the Social back in Social Networking",
+      "language": "HTML",
+      "stars": 0,
+      "topics": [],
+      "updated_at": "2017-01-20T17:41:35Z"
+    }
+  ],
+  "total_stars": 1,
+  "activity": {
+    "recent_pushes": 0,
+    "recent_prs": 0,
+    "recent_issues": 0,
+    "repos_recently_active": []
+  },
+  "topics": []
+}

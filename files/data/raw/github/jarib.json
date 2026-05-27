@@ -1,0 +1,46 @@
+{
+  "source": "github",
+  "username": "jarib",
+  "name": "Jari Bakken",
+  "bio": "Journalism, code, music ",
+  "company": "jarib",
+  "location": "Oslo, Norway",
+  "blog": "",
+  "followers": 366,
+  "public_repos": 135,
+  "top_language": "JavaScript",
+  "domain": "Frontend/Fullstack",
+  "seniority": "mid",
+  "top_repos": [
+    {
+      "name": "pxweb-mcp",
+      "description": null,
+      "language": "JavaScript",
+      "stars": 0,
+      "topics": [],
+      "updated_at": "2026-01-31T19:15:35Z"
+    },
+    {
+      "name": "fhi-nextstrain-downloader",
+      "description": null,
+      "language": "JavaScript",
+      "stars": 0,
+      "topics": [],
+      "updated_at": "2021-12-21T14:41:59Z"
+    }
+  ],
+  "total_stars": 0,
+  "activity": {
+    "recent_pushes": 1,
+    "recent_prs": 0,
+    "recent_issues": 0,
+    "repos_recently_active": [
+      "csvlens",
+      "langextract",
+      "defuddle",
+      "OpenPlanter",
+      "google-drive-sync"
+    ]
+  },
+  "topics": []
+}

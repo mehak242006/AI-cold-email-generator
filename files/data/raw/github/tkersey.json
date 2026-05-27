@@ -1,0 +1,54 @@
+{
+  "source": "github",
+  "username": "tkersey",
+  "name": "Tim Kersey",
+  "bio": "If you'd have asked me when I was 3 what I wanted to be when I grew up I would have said a bologna sandwich \r\n",
+  "company": "thisisartium",
+  "location": "Los Angeles, CA",
+  "blog": "http://k-t.im",
+  "followers": 757,
+  "public_repos": 63,
+  "top_language": "Zig",
+  "domain": "Software Engineering",
+  "seniority": "senior",
+  "top_repos": [
+    {
+      "name": "skills-zig",
+      "description": null,
+      "language": "Zig",
+      "stars": 3,
+      "topics": [],
+      "updated_at": "2026-03-17T21:38:16Z"
+    },
+    {
+      "name": "cas",
+      "description": null,
+      "language": "Zig",
+      "stars": 1,
+      "topics": [],
+      "updated_at": "2026-02-20T13:34:15Z"
+    },
+    {
+      "name": "lift",
+      "description": null,
+      "language": "Zig",
+      "stars": 1,
+      "topics": [],
+      "updated_at": "2026-02-20T13:41:22Z"
+    }
+  ],
+  "total_stars": 9,
+  "activity": {
+    "recent_pushes": 1,
+    "recent_prs": 0,
+    "recent_issues": 0,
+    "repos_recently_active": [
+      "sashiko",
+      "pertmux",
+      "picasso",
+      "Trepan",
+      "claude-agent-sdk-go"
+    ]
+  },
+  "topics": []
+}

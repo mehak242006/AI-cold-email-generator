@@ -1,0 +1,51 @@
+{
+  "source": "github",
+  "username": "melo",
+  "name": "Pedro Melo",
+  "bio": "Early 70's born, long time Perl programmer. Founder of EVOLUI.COM, mail.pt and a couple of others. Married, kids, dogs, the works.",
+  "company": "Ca\u00e7\u00e3o e Melo, Lda",
+  "location": "Figueira da Foz, Portugal",
+  "blog": "http://www.simplicidade.org/",
+  "followers": 299,
+  "public_repos": 219,
+  "top_language": "Dockerfile",
+  "domain": "Software Engineering",
+  "seniority": "mid",
+  "top_repos": [
+    {
+      "name": "session-mgmt-skill",
+      "description": "My personal workflow for multiple parallel coding sessions",
+      "language": "Python",
+      "stars": 0,
+      "topics": [],
+      "updated_at": "2026-03-16T11:49:49Z"
+    },
+    {
+      "name": "vscode-text-xslate",
+      "description": "VSCode Language Extension for the Text::Xslate Kolon language",
+      "language": "TypeScript",
+      "stars": 0,
+      "topics": [],
+      "updated_at": "2025-12-01T07:20:54Z"
+    },
+    {
+      "name": "chat-example",
+      "description": "A peer to peer, WebSocket-based, chat. This is for educational purposes, WIP",
+      "language": "Perl",
+      "stars": 0,
+      "topics": [],
+      "updated_at": "2025-11-23T13:32:43Z"
+    }
+  ],
+  "total_stars": 1,
+  "activity": {
+    "recent_pushes": 8,
+    "recent_prs": 2,
+    "recent_issues": 0,
+    "repos_recently_active": [
+      "session-mgmt-skill",
+      "mojo-redis"
+    ]
+  },
+  "topics": []
+}

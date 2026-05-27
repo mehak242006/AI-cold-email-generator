@@ -1,0 +1,52 @@
+{
+  "source": "github",
+  "username": "sprsquish",
+  "name": "Jeff Smick",
+  "bio": "",
+  "company": "supabase",
+  "location": "California",
+  "blog": "",
+  "followers": 208,
+  "public_repos": 8,
+  "top_language": "Go",
+  "domain": "Software Engineering",
+  "seniority": "mid",
+  "top_repos": [
+    {
+      "name": "yt-dl",
+      "description": null,
+      "language": "Go",
+      "stars": 0,
+      "topics": [],
+      "updated_at": "2024-07-11T03:58:36Z"
+    },
+    {
+      "name": "house-metrics",
+      "description": "A metrics bridge between home IoT and InfluxDB",
+      "language": "Go",
+      "stars": 3,
+      "topics": [],
+      "updated_at": "2025-12-19T15:41:11Z"
+    },
+    {
+      "name": "crypt--xxtea",
+      "description": "Tiny Encryption Algorithm in pure Ruby",
+      "language": "Ruby",
+      "stars": 10,
+      "topics": [],
+      "updated_at": "2024-05-25T21:23:10Z"
+    }
+  ],
+  "total_stars": 13,
+  "activity": {
+    "recent_pushes": 2,
+    "recent_prs": 1,
+    "recent_issues": 1,
+    "repos_recently_active": [
+      "docs",
+      "pulumi",
+      "pulumi-kubernetes-operator"
+    ]
+  },
+  "topics": []
+}

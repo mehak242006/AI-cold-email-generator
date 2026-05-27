@@ -1,0 +1,51 @@
+{
+  "source": "github",
+  "username": "sco",
+  "name": "Scott Raymond",
+  "bio": "Say what you mean. Bear witness. Iterate.\r\nFormerly: @airbnb, @facebook, @Gowalla co-founder, @oreilly author.",
+  "company": "",
+  "location": "San Francisco, California",
+  "blog": "https://scottraymond.com/",
+  "followers": 584,
+  "public_repos": 34,
+  "top_language": "JavaScript",
+  "domain": "Frontend/Fullstack",
+  "seniority": "senior",
+  "top_repos": [
+    {
+      "name": "fallible.com",
+      "description": null,
+      "language": "HTML",
+      "stars": 0,
+      "topics": [],
+      "updated_at": "2025-12-31T00:36:03Z"
+    },
+    {
+      "name": "forestry-test",
+      "description": null,
+      "language": "JavaScript",
+      "stars": 3,
+      "topics": [],
+      "updated_at": "2023-11-30T02:05:31Z"
+    },
+    {
+      "name": "raymond.fyi",
+      "description": "Created with CodeSandbox",
+      "language": "JavaScript",
+      "stars": 2,
+      "topics": [],
+      "updated_at": "2023-11-30T02:05:31Z"
+    }
+  ],
+  "total_stars": 5,
+  "activity": {
+    "recent_pushes": 0,
+    "recent_prs": 0,
+    "recent_issues": 0,
+    "repos_recently_active": [
+      "nullclaw",
+      "moonshine"
+    ]
+  },
+  "topics": []
+}

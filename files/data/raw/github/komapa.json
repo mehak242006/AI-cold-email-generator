@@ -1,0 +1,29 @@
+{
+  "source": "github",
+  "username": "komapa",
+  "name": "Kiril Angov",
+  "bio": "",
+  "company": "SeatGeek, Inc.",
+  "location": "New York, NY",
+  "blog": "http://komapa.com",
+  "followers": 85,
+  "public_repos": 31,
+  "top_language": "Unknown",
+  "domain": "Software Engineering",
+  "seniority": "junior/unknown",
+  "top_repos": [],
+  "total_stars": 0,
+  "activity": {
+    "recent_pushes": 0,
+    "recent_prs": 0,
+    "recent_issues": 11,
+    "repos_recently_active": [
+      "deadline-cloud-worker-agent",
+      "soci-snapshotter",
+      "goose",
+      "gitcache",
+      "bottlerocket"
+    ]
+  },
+  "topics": []
+}

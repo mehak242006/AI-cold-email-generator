@@ -1,0 +1,58 @@
+{
+  "source": "github",
+  "username": "huggingface",
+  "name": "Hugging Face",
+  "bio": "The AI community building the future.",
+  "company": "",
+  "location": "NYC + Paris",
+  "blog": "https://huggingface.co/",
+  "followers": 60578,
+  "public_repos": 397,
+  "top_language": "Python",
+  "domain": "Software Engineering",
+  "seniority": "principal/staff",
+  "top_repos": [
+    {
+      "name": "hf-agents",
+      "description": "HF CLI extension to run local coding agent powered by llmfit and llama.cpp",
+      "language": "Shell",
+      "stars": 238,
+      "topics": [
+        "hf-extension"
+      ],
+      "updated_at": "2026-03-19T10:45:28Z"
+    },
+    {
+      "name": "huggingface_hub_rust",
+      "description": "Comprehensive Hugging Face Hub Library for rust",
+      "language": "Rust",
+      "stars": 5,
+      "topics": [],
+      "updated_at": "2026-03-19T06:04:11Z"
+    },
+    {
+      "name": "hf-skills",
+      "description": "Simple CLI Skill Installer/Updater for Hugging Face Skills",
+      "language": "Python",
+      "stars": 0,
+      "topics": [],
+      "updated_at": "2026-03-13T12:09:42Z"
+    }
+  ],
+  "total_stars": 251,
+  "activity": {
+    "recent_pushes": 0,
+    "recent_prs": 0,
+    "recent_issues": 0,
+    "repos_recently_active": [
+      "labbench2",
+      "AReaL",
+      "prime-rl",
+      "inspect_evals",
+      "gym-hil"
+    ]
+  },
+  "topics": [
+    "hf-extension"
+  ]
+}

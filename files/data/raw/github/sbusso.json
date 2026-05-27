@@ -1,0 +1,29 @@
+{
+  "source": "github",
+  "username": "sbusso",
+  "name": "St\u00e9phane Busso",
+  "bio": "Software Builder",
+  "company": "gtm-innovation",
+  "location": "France / Chiang Mai (Thailand)",
+  "blog": "https://htdocs.dev",
+  "followers": 244,
+  "public_repos": 998,
+  "top_language": "Unknown",
+  "domain": "Software Engineering",
+  "seniority": "mid",
+  "top_repos": [],
+  "total_stars": 0,
+  "activity": {
+    "recent_pushes": 1,
+    "recent_prs": 12,
+    "recent_issues": 1,
+    "repos_recently_active": [
+      "AutoResearchClaw",
+      "m-courtyard",
+      "hermes-agent",
+      "awesome-agents",
+      "awesome-langchain"
+    ]
+  },
+  "topics": []
+}

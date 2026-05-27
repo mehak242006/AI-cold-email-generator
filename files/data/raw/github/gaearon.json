@@ -1,0 +1,58 @@
+{
+  "source": "github",
+  "username": "gaearon",
+  "name": "dan",
+  "bio": "",
+  "company": "",
+  "location": "",
+  "blog": "https://tangled.org/@danabra.mov",
+  "followers": 90487,
+  "public_repos": 296,
+  "top_language": "TypeScript",
+  "domain": "Software Engineering",
+  "seniority": "principal/staff",
+  "top_repos": [
+    {
+      "name": "react-udv-bug",
+      "description": null,
+      "language": "TypeScript",
+      "stars": 1,
+      "topics": [],
+      "updated_at": "2026-02-19T01:43:23Z"
+    },
+    {
+      "name": "woodshed",
+      "description": "Create, run, rate, and iterate on your Claude Skills",
+      "language": "TypeScript",
+      "stars": 63,
+      "topics": [
+        "claude-skills"
+      ],
+      "updated_at": "2026-02-28T09:49:25Z"
+    },
+    {
+      "name": "rscexplorer",
+      "description": "A tool for people curious about the React Server Components protocol",
+      "language": "TypeScript",
+      "stars": 1079,
+      "topics": [],
+      "updated_at": "2026-03-16T00:09:49Z"
+    }
+  ],
+  "total_stars": 1146,
+  "activity": {
+    "recent_pushes": 2,
+    "recent_prs": 6,
+    "recent_issues": 3,
+    "repos_recently_active": [
+      "node-server",
+      "new-streams",
+      "chainlink",
+      "atproto-website",
+      "react"
+    ]
+  },
+  "topics": [
+    "claude-skills"
+  ]
+}

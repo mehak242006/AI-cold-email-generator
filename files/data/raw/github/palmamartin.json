@@ -1,0 +1,38 @@
+{
+  "source": "github",
+  "username": "palmamartin",
+  "name": "Martin Palma",
+  "bio": "if nothing goes right, go left\r\n\r\n",
+  "company": "",
+  "location": "",
+  "blog": "https://der.computer",
+  "followers": 43,
+  "public_repos": 47,
+  "top_language": "TypeScript",
+  "domain": "Software Engineering",
+  "seniority": "junior/unknown",
+  "top_repos": [
+    {
+      "name": "agent-stuff",
+      "description": "Agent stuff for various agents",
+      "language": "TypeScript",
+      "stars": 0,
+      "topics": [],
+      "updated_at": "2026-03-05T09:09:47Z"
+    }
+  ],
+  "total_stars": 0,
+  "activity": {
+    "recent_pushes": 5,
+    "recent_prs": 0,
+    "recent_issues": 0,
+    "repos_recently_active": [
+      "product",
+      "winemap",
+      "ADO",
+      "sidequest",
+      "agent-stuff"
+    ]
+  },
+  "topics": []
+}

@@ -1,0 +1,51 @@
+{
+  "source": "github",
+  "username": "sr",
+  "name": "Simon Rozet",
+  "bio": "",
+  "company": "salesforce",
+  "location": "Europe",
+  "blog": "http://atonie.org",
+  "followers": 629,
+  "public_repos": 135,
+  "top_language": "Go",
+  "domain": "Software Engineering",
+  "seniority": "senior",
+  "top_repos": [
+    {
+      "name": "tsproxy",
+      "description": null,
+      "language": "Go",
+      "stars": 4,
+      "topics": [
+        "tailscale"
+      ],
+      "updated_at": "2025-04-28T11:54:02Z"
+    },
+    {
+      "name": "cert-manager-webhook-dnsimple",
+      "description": "DNSimple provider for cert-manager",
+      "language": "Go",
+      "stars": 5,
+      "topics": [
+        "cert-manager",
+        "cert-manager-webhook"
+      ],
+      "updated_at": "2024-09-25T13:53:39Z"
+    }
+  ],
+  "total_stars": 9,
+  "activity": {
+    "recent_pushes": 0,
+    "recent_prs": 0,
+    "recent_issues": 0,
+    "repos_recently_active": [
+      "crosspoint-reader"
+    ]
+  },
+  "topics": [
+    "tailscale",
+    "cert-manager",
+    "cert-manager-webhook"
+  ]
+}

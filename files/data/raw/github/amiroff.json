@@ -1,0 +1,73 @@
+{
+  "source": "github",
+  "username": "amiroff",
+  "name": "Metin Emiro\u011flu",
+  "bio": "Software craftsman enjoying developing webapps, riding a bike and playing retro games. Lead solution architect @akinon",
+  "company": "Akinon",
+  "location": "Istanbul",
+  "blog": "www.amiroff.dev",
+  "followers": 124,
+  "public_repos": 23,
+  "top_language": "JavaScript",
+  "domain": "Frontend/Fullstack",
+  "seniority": "mid",
+  "top_repos": [
+    {
+      "name": "NextBook",
+      "description": "NextBook is quick and easy way to build technical books or documentation with markdown that run blazingly fast.",
+      "language": "JavaScript",
+      "stars": 242,
+      "topics": [
+        "buid-technical-books",
+        "documentation-generator",
+        "documentation-tool",
+        "gitbook",
+        "lighthouse-score",
+        "mdx",
+        "nextbook",
+        "nextjs",
+        "react",
+        "seo"
+      ],
+      "updated_at": "2025-10-31T20:58:23Z"
+    },
+    {
+      "name": "ReactSyntaxHighlighterExample",
+      "description": "Created with CodeSandbox",
+      "language": "JavaScript",
+      "stars": 2,
+      "topics": [],
+      "updated_at": "2023-11-30T02:17:00Z"
+    },
+    {
+      "name": "minimal-django-example",
+      "description": "A minimal Hello World example using Django, in my opinion, the most productive, intuitive and developer-friendly web framework.",
+      "language": "Python",
+      "stars": 3,
+      "topics": [
+        "django",
+        "minimal"
+      ],
+      "updated_at": "2024-08-31T01:13:22Z"
+    }
+  ],
+  "total_stars": 247,
+  "activity": {
+    "recent_pushes": 0,
+    "recent_prs": 0,
+    "recent_issues": 0,
+    "repos_recently_active": []
+  },
+  "topics": [
+    "minimal",
+    "mdx",
+    "lighthouse-score",
+    "documentation-tool",
+    "gitbook",
+    "django",
+    "nextjs",
+    "documentation-generator",
+    "react",
+    "buid-technical-books"
+  ]
+}

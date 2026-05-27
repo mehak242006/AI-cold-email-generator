@@ -1,0 +1,53 @@
+{
+  "source": "github",
+  "username": "ambethia",
+  "name": "Jason L Perry",
+  "bio": "Serial dabbler",
+  "company": "Suncoast Developers Guild",
+  "location": "St Petersburg, FL",
+  "blog": "https://suncoast.io",
+  "followers": 292,
+  "public_repos": 228,
+  "top_language": "TypeScript",
+  "domain": "Software Engineering",
+  "seniority": "mid",
+  "top_repos": [
+    {
+      "name": "weather-agent",
+      "description": "Get weather information of any city.",
+      "language": "TypeScript",
+      "stars": 0,
+      "topics": [],
+      "updated_at": "2026-02-24T05:12:51Z"
+    },
+    {
+      "name": "convex-start-issue",
+      "description": null,
+      "language": "TypeScript",
+      "stars": 0,
+      "topics": [],
+      "updated_at": "2025-02-12T00:42:58Z"
+    },
+    {
+      "name": "dotfiles",
+      "description": "for Codespaces",
+      "language": "Shell",
+      "stars": 1,
+      "topics": [],
+      "updated_at": "2023-11-10T15:26:38Z"
+    }
+  ],
+  "total_stars": 1,
+  "activity": {
+    "recent_pushes": 0,
+    "recent_prs": 0,
+    "recent_issues": 0,
+    "repos_recently_active": [
+      "naksha-studio",
+      "static-hosting",
+      "pocket-id",
+      "railway-pg-vectorscale-textsearch"
+    ]
+  },
+  "topics": []
+}

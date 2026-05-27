@@ -1,0 +1,60 @@
+{
+  "source": "github",
+  "username": "auser",
+  "name": "Ari",
+  "bio": "technologist, bitmover, cybersecurity, ai/ml",
+  "company": "",
+  "location": "Mountain View, CA",
+  "blog": "https://ari.io",
+  "followers": 1064,
+  "public_repos": 425,
+  "top_language": "Rust",
+  "domain": "Infrastructure/DevOps",
+  "seniority": "senior",
+  "top_repos": [
+    {
+      "name": "workflow-graph",
+      "description": null,
+      "language": "Rust",
+      "stars": 0,
+      "topics": [
+        "ui",
+        "workflow"
+      ],
+      "updated_at": "2026-03-17T20:04:14Z"
+    },
+    {
+      "name": "lexicon-rs",
+      "description": null,
+      "language": "Rust",
+      "stars": 0,
+      "topics": [],
+      "updated_at": "2026-03-16T17:06:55Z"
+    },
+    {
+      "name": "archon",
+      "description": null,
+      "language": "Rust",
+      "stars": 0,
+      "topics": [],
+      "updated_at": "2026-03-09T23:45:21Z"
+    }
+  ],
+  "total_stars": 3,
+  "activity": {
+    "recent_pushes": 25,
+    "recent_prs": 0,
+    "recent_issues": 0,
+    "repos_recently_active": [
+      "modly",
+      "agentzero",
+      "OpenOats",
+      "skills",
+      "workflow-graph"
+    ]
+  },
+  "topics": [
+    "workflow",
+    "ui"
+  ]
+}

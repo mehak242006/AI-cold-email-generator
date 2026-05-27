@@ -1,0 +1,59 @@
+{
+  "source": "github",
+  "username": "mountain",
+  "name": "Mingli Yuan",
+  "bio": "Independent Researcher",
+  "company": "",
+  "location": "Earth",
+  "blog": "https://onecorner.org",
+  "followers": 389,
+  "public_repos": 107,
+  "top_language": "Python",
+  "domain": "Software Engineering",
+  "seniority": "mid",
+  "top_repos": [
+    {
+      "name": "aeg-ad",
+      "description": "AEG-based AD and neural network framework",
+      "language": "Python",
+      "stars": 0,
+      "topics": [],
+      "updated_at": "2026-03-02T01:36:41Z"
+    },
+    {
+      "name": "chinese-calligraphy",
+      "description": "Chinese calligraphy",
+      "language": "Python",
+      "stars": 2,
+      "topics": [],
+      "updated_at": "2026-03-05T08:57:29Z"
+    },
+    {
+      "name": "yedu",
+      "description": "\u591c\u8bfb",
+      "language": "TeX",
+      "stars": 0,
+      "topics": [],
+      "updated_at": "2025-12-21T04:07:22Z"
+    }
+  ],
+  "total_stars": 10,
+  "activity": {
+    "recent_pushes": 15,
+    "recent_prs": 2,
+    "recent_issues": 0,
+    "repos_recently_active": [
+      "autoresearch-macos-hrm",
+      "aeg-paper",
+      "rossby-vis",
+      "notesnirp",
+      "rossby"
+    ]
+  },
+  "topics": [
+    "climate-model",
+    "climate",
+    "scifi",
+    "gcm"
+  ]
+}

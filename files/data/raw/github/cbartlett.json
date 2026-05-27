@@ -1,0 +1,54 @@
+{
+  "source": "github",
+  "username": "cbartlett",
+  "name": "Colin Bartlett",
+  "bio": "Entrepreneur, nerd herder, and bit pusher. ",
+  "company": "Co-Founder, @statusgator",
+  "location": "New York, NY, USA",
+  "blog": "https://colinabartlett.com",
+  "followers": 134,
+  "public_repos": 180,
+  "top_language": "Ruby",
+  "domain": "Software Engineering",
+  "seniority": "mid",
+  "top_repos": [
+    {
+      "name": "bugsnag-extract",
+      "description": "Extracts error data from Bugsnag to a CSV",
+      "language": "Ruby",
+      "stars": 3,
+      "topics": [],
+      "updated_at": "2024-01-11T15:02:58Z"
+    },
+    {
+      "name": "dotfiles",
+      "description": null,
+      "language": "Shell",
+      "stars": 1,
+      "topics": [],
+      "updated_at": "2023-03-08T04:47:16Z"
+    },
+    {
+      "name": "cbartlett",
+      "description": "My profile README",
+      "language": null,
+      "stars": 1,
+      "topics": [],
+      "updated_at": "2023-03-08T04:47:17Z"
+    }
+  ],
+  "total_stars": 5,
+  "activity": {
+    "recent_pushes": 1,
+    "recent_prs": 0,
+    "recent_issues": 0,
+    "repos_recently_active": [
+      "claude-pilot",
+      "pilot-shell",
+      "colinabartlett.com",
+      "cli",
+      "synode-council-of-ai-agents"
+    ]
+  },
+  "topics": []
+}

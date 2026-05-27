@@ -1,0 +1,54 @@
+{
+  "source": "github",
+  "username": "mrmrs",
+  "name": "Adam Morse",
+  "bio": "Generative artist. Computational designer. Exploring what can and can't be computed within design.",
+  "company": "",
+  "location": "",
+  "blog": "https://mrmrs.cc",
+  "followers": 2904,
+  "public_repos": 267,
+  "top_language": "JavaScript",
+  "domain": "Frontend/Fullstack",
+  "seniority": "senior",
+  "top_repos": [
+    {
+      "name": "color-contrast-rust",
+      "description": null,
+      "language": "Makefile",
+      "stars": 0,
+      "topics": [],
+      "updated_at": "2026-03-19T01:30:57Z"
+    },
+    {
+      "name": "css-animation-composition",
+      "description": null,
+      "language": "JavaScript",
+      "stars": 0,
+      "topics": [],
+      "updated_at": "2026-02-16T17:44:35Z"
+    },
+    {
+      "name": "css-filter-drop-shadow",
+      "description": "Drop shadow options ",
+      "language": "CSS",
+      "stars": 0,
+      "topics": [],
+      "updated_at": "2026-02-16T17:45:51Z"
+    }
+  ],
+  "total_stars": 4,
+  "activity": {
+    "recent_pushes": 9,
+    "recent_prs": 2,
+    "recent_issues": 1,
+    "repos_recently_active": [
+      "color-contrast-rust",
+      "random-display-p3-color",
+      "html",
+      "css.gui",
+      "autoresearch"
+    ]
+  },
+  "topics": []
+}

@@ -1,0 +1,62 @@
+{
+  "source": "github",
+  "username": "jdp",
+  "name": "Justin Poliey",
+  "bio": "",
+  "company": "LiveLike",
+  "location": "NYC",
+  "blog": "http://justinpoliey.com",
+  "followers": 108,
+  "public_repos": 45,
+  "top_language": "Python",
+  "domain": "Software Engineering",
+  "seniority": "mid",
+  "top_repos": [
+    {
+      "name": "cabin-datalog",
+      "description": "what if I had to make a datalog in a cabin with no internet",
+      "language": "Python",
+      "stars": 0,
+      "topics": [
+        "datalog",
+        "logic-programming",
+        "parser-combinators",
+        "query-processing",
+        "unification"
+      ],
+      "updated_at": "2025-08-17T02:58:20Z"
+    },
+    {
+      "name": "mdlisten",
+      "description": "Like mdfind -live, but useful",
+      "language": "Objective-C",
+      "stars": 4,
+      "topics": [],
+      "updated_at": "2022-10-14T21:13:48Z"
+    },
+    {
+      "name": "justinpoliey.com",
+      "description": "my personal website",
+      "language": "CSS",
+      "stars": 3,
+      "topics": [],
+      "updated_at": "2021-02-18T18:24:31Z"
+    }
+  ],
+  "total_stars": 92,
+  "activity": {
+    "recent_pushes": 0,
+    "recent_prs": 0,
+    "recent_issues": 0,
+    "repos_recently_active": [
+      "loon"
+    ]
+  },
+  "topics": [
+    "datalog",
+    "parser-combinators",
+    "query-processing",
+    "unification",
+    "logic-programming"
+  ]
+}

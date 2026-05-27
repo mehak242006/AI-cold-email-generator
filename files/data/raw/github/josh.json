@@ -1,0 +1,74 @@
+{
+  "source": "github",
+  "username": "josh",
+  "name": "Joshua Peek",
+  "bio": "",
+  "company": "",
+  "location": "San Francisco, CA",
+  "blog": "",
+  "followers": 2566,
+  "public_repos": 63,
+  "top_language": "Go",
+  "domain": "Infrastructure/DevOps",
+  "seniority": "senior",
+  "top_repos": [
+    {
+      "name": "restic-exporter",
+      "description": "Prometheus exporter for Restic metrics",
+      "language": "Go",
+      "stars": 3,
+      "topics": [
+        "prometheus",
+        "prometheus-exporter",
+        "restic"
+      ],
+      "updated_at": "2026-03-13T15:21:44Z"
+    },
+    {
+      "name": "ceph-mgr-endpoint-controller",
+      "description": "A Kube controller that keeps a service endpoint pointed to the active Ceph manager",
+      "language": "Go",
+      "stars": 0,
+      "topics": [
+        "ceph",
+        "kubernetes"
+      ],
+      "updated_at": "2026-03-16T17:11:45Z"
+    },
+    {
+      "name": "terraform-provider-sops",
+      "description": "Terraform SOPS provider",
+      "language": "Go",
+      "stars": 0,
+      "topics": [
+        "sops",
+        "terraform",
+        "terraform-provider"
+      ],
+      "updated_at": "2026-03-19T02:23:06Z"
+    }
+  ],
+  "total_stars": 13,
+  "activity": {
+    "recent_pushes": 15,
+    "recent_prs": 6,
+    "recent_issues": 1,
+    "repos_recently_active": [
+      "nurpkgs",
+      "tofu-age-encryption",
+      "wait4tailscale"
+    ]
+  },
+  "topics": [
+    "bonjour",
+    "opentofu",
+    "nix",
+    "mqtt",
+    "restic",
+    "mdns",
+    "tsnet",
+    "age-encryption",
+    "ceph",
+    "helm-charts"
+  ]
+}

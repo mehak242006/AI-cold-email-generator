@@ -1,0 +1,66 @@
+{
+  "source": "github",
+  "username": "haguro",
+  "name": "Ali A.",
+  "bio": "Father + Engineer + Gopher + Runner.",
+  "company": "",
+  "location": "Melbourne, Australia",
+  "blog": "haguro.io",
+  "followers": 53,
+  "public_repos": 17,
+  "top_language": "Go",
+  "domain": "Software Engineering",
+  "seniority": "junior/unknown",
+  "top_repos": [
+    {
+      "name": "go-dxl",
+      "description": "A go library for the ROBOTIS Dynamixel\u00ae servos",
+      "language": "Go",
+      "stars": 0,
+      "topics": [],
+      "updated_at": "2024-01-09T07:41:16Z"
+    },
+    {
+      "name": "elevenlabs-go",
+      "description": "A Go API client library for the ElevenLabs speech synthesis platform",
+      "language": "Go",
+      "stars": 31,
+      "topics": [
+        "artificial-inteligence",
+        "generative-ai",
+        "generative-audio",
+        "go",
+        "speech-synthesis",
+        "text-to-speech"
+      ],
+      "updated_at": "2025-12-02T20:39:19Z"
+    },
+    {
+      "name": "go-battlesnake-server",
+      "description": "A Battlesnake HTTP server written in Go ",
+      "language": "Go",
+      "stars": 0,
+      "topics": [
+        "battlesnake",
+        "go"
+      ],
+      "updated_at": "2023-06-25T06:24:53Z"
+    }
+  ],
+  "total_stars": 33,
+  "activity": {
+    "recent_pushes": 0,
+    "recent_prs": 0,
+    "recent_issues": 0,
+    "repos_recently_active": []
+  },
+  "topics": [
+    "go",
+    "artificial-inteligence",
+    "text-to-speech",
+    "speech-synthesis",
+    "battlesnake",
+    "generative-audio",
+    "generative-ai"
+  ]
+}

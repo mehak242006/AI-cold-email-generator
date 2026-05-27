@@ -1,0 +1,114 @@
+[
+  {
+    "source": "greenhouse",
+    "company": "planetscale",
+    "company_industry": "Technology",
+    "company_stage": "Unknown",
+    "company_market": "B2B",
+    "role_title": "Brand Designer",
+    "location": "Remote, US",
+    "skills_required": [
+      "Rust",
+      "SQL",
+      "growth",
+      "Figma",
+      "design systems",
+      "brand identity"
+    ],
+    "seniority": "mid",
+    "department": "Design",
+    "jd_snippet": "<p>PlanetScale is growing rapidly and reinventing the database space. The PlanetScale platform offers both Postgres and Vitess databases. Vitess, an open-source database clustering system for horizontal scaling of MySQL, enables businesses to efficiently handle large-scale data workloads \u2014 without sacrificing developer experience.</p>\n<p>PlanetScale is backed with over $100M in venture financing f"
+  },
+  {
+    "source": "greenhouse",
+    "company": "planetscale",
+    "company_industry": "Technology",
+    "company_stage": "Unknown",
+    "company_market": "B2B",
+    "role_title": "Enterprise Support Engineer",
+    "location": "Remote - NA, APAC, EMEA",
+    "skills_required": [
+      "Python",
+      "Go",
+      "Rust",
+      "Kubernetes",
+      "AWS",
+      "GCP",
+      "PostgreSQL",
+      "SQL",
+      "growth"
+    ],
+    "seniority": "mid",
+    "department": "Engineering",
+    "jd_snippet": "<p>PlanetScale is growing rapidly and reinventing the database space. The PlanetScale platform offers both Postgres and Vitess clusters. Vitess, an open-source database clustering system for horizontal scaling of MySQL, enables businesses to efficiently handle large-scale data workloads \u2014 without sacrificing developer experience.</p>\n<p>Our customers entrust us with what is often their most precio"
+  },
+  {
+    "source": "greenhouse",
+    "company": "planetscale",
+    "company_industry": "Technology",
+    "company_stage": "Unknown",
+    "company_market": "B2B",
+    "role_title": "Software Engineer - Infrastructure",
+    "location": "San Francisco Bay Area or Remote",
+    "skills_required": [
+      "Python",
+      "Go",
+      "Rust",
+      "Java",
+      "C++",
+      "Kubernetes",
+      "AWS",
+      "GCP",
+      "SQL",
+      "distributed systems",
+      "growth"
+    ],
+    "seniority": "mid",
+    "department": "Engineering",
+    "jd_snippet": "<p>PlanetScale is growing rapidly and reinventing the database space. The PlanetScale platform offers both Postgres and Vitess clusters. Vitess, an open-source database clustering system for horizontal scaling of MySQL, enables businesses to efficiently handle large-scale data workloads \u2014 without sacrificing developer experience.</p>\n<p>Our customers entrust us with what is often their most precio"
+  },
+  {
+    "source": "greenhouse",
+    "company": "planetscale",
+    "company_industry": "Technology",
+    "company_stage": "Unknown",
+    "company_market": "B2B",
+    "role_title": "Solutions Engineer",
+    "location": "Remote - EMEA, Remote - NA",
+    "skills_required": [
+      "Python",
+      "Go",
+      "Rust",
+      "JavaScript",
+      "Java",
+      "Kubernetes",
+      "Terraform",
+      "AWS",
+      "GCP",
+      "PostgreSQL",
+      "SQL",
+      "growth"
+    ],
+    "seniority": "mid",
+    "department": "Engineering",
+    "jd_snippet": "<p>PlanetScale is growing rapidly and reinventing the transactional database market. The PlanetScale platform offers both Postgres and Vitess clusters. Vitess, an open-source database clustering system for horizontal scaling of MySQL, enables businesses to efficiently handle large-scale data workloads \u2014 without sacrificing developer experience.</p>\n<p>PlanetScale is backed with over $100M in ventu"
+  },
+  {
+    "source": "greenhouse",
+    "company": "planetscale",
+    "company_industry": "Technology",
+    "company_stage": "Unknown",
+    "company_market": "B2B",
+    "role_title": "Technical Account Manager",
+    "location": "Remote - North America",
+    "skills_required": [
+      "Go",
+      "Rust",
+      "SQL",
+      "growth"
+    ],
+    "seniority": "manager",
+    "department": "Sales/Marketing",
+    "jd_snippet": "<p>PlanetScale is growing rapidly and reinventing the database space. The PlanetScale platform offers both Postgres and Vitess clusters. Vitess, an open-source database clustering system for horizontal scaling of MySQL, enables businesses to efficiently handle large-scale data workloads \u2014 without sacrificing developer experience.</p>\n<p>Our customers entrust us with what is often their most precio"
+  }
+]

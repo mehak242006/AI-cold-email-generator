@@ -1,0 +1,50 @@
+{
+  "source": "github",
+  "username": "rapind",
+  "name": "Dave Rapin",
+  "bio": "",
+  "company": "Founder at Curling I/O",
+  "location": "Ayr, ON, Canada",
+  "blog": "http://curling.io",
+  "followers": 62,
+  "public_repos": 60,
+  "top_language": "Elm",
+  "domain": "Software Engineering",
+  "seniority": "junior/unknown",
+  "top_repos": [
+    {
+      "name": "elm-datalists-playground",
+      "description": "This is a playground to compare the performance of large numbers of inputs backed by datalist versus selects with embedded options lazily rendered in Elm.",
+      "language": "Elm",
+      "stars": 0,
+      "topics": [],
+      "updated_at": "2019-09-07T12:03:13Z"
+    },
+    {
+      "name": "elm-guide-playthru",
+      "description": "Playing through the Elm Guide Exercises",
+      "language": "Elm",
+      "stars": 0,
+      "topics": [],
+      "updated_at": "2018-12-20T16:41:39Z"
+    },
+    {
+      "name": "tab-test",
+      "description": null,
+      "language": "JavaScript",
+      "stars": 0,
+      "topics": [],
+      "updated_at": "2018-09-18T03:01:33Z"
+    }
+  ],
+  "total_stars": 0,
+  "activity": {
+    "recent_pushes": 23,
+    "recent_prs": 0,
+    "recent_issues": 4,
+    "repos_recently_active": [
+      "glinter"
+    ]
+  },
+  "topics": []
+}

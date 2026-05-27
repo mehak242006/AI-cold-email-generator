@@ -1,0 +1,35 @@
+{
+  "source": "github",
+  "username": "endersonmaia",
+  "name": "Enderson Maia",
+  "bio": "sysadmin, humble programmer, triathlete, coffee lover, drummer\r\n\r\nEBFD\u00a0DBB6\u00a073E9\u00a0985D\u00a0D047\u00a0\u00a0AF94\u00a05EBC\u00a0ECB6\u00a05B91\u00a0A2CA",
+  "company": "sunodo",
+  "location": "Arapiraca, Alagoas, Brazil",
+  "blog": "http://endersonmaia.github.io",
+  "followers": 128,
+  "public_repos": 77,
+  "top_language": "Dockerfile",
+  "domain": "Software Engineering",
+  "seniority": "mid",
+  "top_repos": [
+    {
+      "name": "cartesi-cruntime",
+      "description": null,
+      "language": "Dockerfile",
+      "stars": 1,
+      "topics": [],
+      "updated_at": "2026-03-06T16:28:24Z"
+    }
+  ],
+  "total_stars": 1,
+  "activity": {
+    "recent_pushes": 9,
+    "recent_prs": 1,
+    "recent_issues": 0,
+    "repos_recently_active": [
+      "helm-charts",
+      "cli"
+    ]
+  },
+  "topics": []
+}

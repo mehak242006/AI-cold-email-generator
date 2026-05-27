@@ -1,0 +1,79 @@
+{
+  "source": "github",
+  "username": "njonsson",
+  "name": "Nils Jonsson",
+  "bio": "\ud83e\uddf7 \ud83c\uddfa\ud83c\udde6 \u2721\ufe0f \ud83c\uddf5\ud83c\uddf8 \u2022 #BlackLivesMatter \u2022 #antifascist software maker and mentor \u00b6\r\n\r\nI thrive where the business domain is complex and high availability matters.",
+  "company": "oracle",
+  "location": "Houston",
+  "blog": "nilsjonsson.com",
+  "followers": 82,
+  "public_repos": 27,
+  "top_language": "Elixir",
+  "domain": "Software Engineering",
+  "seniority": "junior/unknown",
+  "top_repos": [
+    {
+      "name": "structured_io",
+      "description": "An Elixir API for consuming structured input streams",
+      "language": "Elixir",
+      "stars": 11,
+      "topics": [
+        "binary",
+        "data",
+        "elixir",
+        "io",
+        "parser",
+        "stream"
+      ],
+      "updated_at": "2024-04-14T04:46:26Z"
+    },
+    {
+      "name": "speed",
+      "description": "The card game Speed \u2014 a first programming project with my 11-year-old son",
+      "language": "Elixir",
+      "stars": 0,
+      "topics": [
+        "command-line",
+        "game",
+        "learning-by-doing"
+      ],
+      "updated_at": "2017-06-22T19:08:21Z"
+    },
+    {
+      "name": "harmonex",
+      "description": "A collection of tools for music theory \u2014 pronounced \u201charmonics\u201d",
+      "language": "Elixir",
+      "stars": 8,
+      "topics": [
+        "elixir",
+        "elixir-library",
+        "music",
+        "music-composition",
+        "music-theory"
+      ],
+      "updated_at": "2024-04-07T21:13:40Z"
+    }
+  ],
+  "total_stars": 26,
+  "activity": {
+    "recent_pushes": 6,
+    "recent_prs": 2,
+    "recent_issues": 0,
+    "repos_recently_active": [
+      "dotfiles",
+      "Transfer"
+    ]
+  },
+  "topics": [
+    "configuration",
+    "stream",
+    "mix-tasks",
+    "bash",
+    "filesystem",
+    "nuget-packages",
+    "windows",
+    "hex-package",
+    "parser",
+    "music-theory"
+  ]
+}

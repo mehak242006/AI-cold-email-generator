@@ -1,0 +1,50 @@
+{
+  "source": "github",
+  "username": "hotsyk",
+  "name": "Volodymyr Hotsyk",
+  "bio": "",
+  "company": "",
+  "location": "PDX",
+  "blog": "https://hotsyk.com",
+  "followers": 132,
+  "public_repos": 72,
+  "top_language": "Rust",
+  "domain": "Infrastructure/DevOps",
+  "seniority": "mid",
+  "top_repos": [
+    {
+      "name": "myshenyatko",
+      "description": "Terminal UI for managing macOS mouse, trackpad, cursor, and keyboard settings.",
+      "language": "Rust",
+      "stars": 0,
+      "topics": [],
+      "updated_at": "2026-02-09T00:44:44Z"
+    },
+    {
+      "name": "zachyn",
+      "description": "Simple environment bootstrapper",
+      "language": "Shell",
+      "stars": 0,
+      "topics": [],
+      "updated_at": "2026-02-03T04:44:30Z"
+    },
+    {
+      "name": "kliamka",
+      "description": "A small Python CLI library using pydantic-based class to define input args",
+      "language": "Python",
+      "stars": 0,
+      "topics": [],
+      "updated_at": "2026-03-08T06:42:06Z"
+    }
+  ],
+  "total_stars": 0,
+  "activity": {
+    "recent_pushes": 3,
+    "recent_prs": 0,
+    "recent_issues": 0,
+    "repos_recently_active": [
+      "kliamka"
+    ]
+  },
+  "topics": []
+}

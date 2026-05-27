@@ -1,0 +1,54 @@
+{
+  "source": "github",
+  "username": "therealadam",
+  "name": "Adam Keys",
+  "bio": "",
+  "company": "",
+  "location": "Portland, OR",
+  "blog": "http://therealadam.com",
+  "followers": 255,
+  "public_repos": 67,
+  "top_language": "HTML",
+  "domain": "Software Engineering",
+  "seniority": "mid",
+  "top_repos": [
+    {
+      "name": "research",
+      "description": "This here's a re-search lab. That means they found it, lost it, and now they have to find it again.",
+      "language": "Swift",
+      "stars": 0,
+      "topics": [],
+      "updated_at": "2026-02-09T00:38:22Z"
+    },
+    {
+      "name": "LilDoc",
+      "description": "A prototype exploring little document editors and personal notations",
+      "language": "Swift",
+      "stars": 0,
+      "topics": [],
+      "updated_at": "2026-03-02T01:58:33Z"
+    },
+    {
+      "name": "llm-templates",
+      "description": null,
+      "language": null,
+      "stars": 0,
+      "topics": [],
+      "updated_at": "2025-10-14T10:41:50Z"
+    }
+  ],
+  "total_stars": 0,
+  "activity": {
+    "recent_pushes": 15,
+    "recent_prs": 0,
+    "recent_issues": 0,
+    "repos_recently_active": [
+      "glimpse",
+      "dotpowers",
+      "macos-agent-ballpits",
+      "gstack",
+      "dotfiles"
+    ]
+  },
+  "topics": []
+}

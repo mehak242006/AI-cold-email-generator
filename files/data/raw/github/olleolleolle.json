@@ -1,0 +1,29 @@
+{
+  "source": "github",
+  "username": "olleolleolle",
+  "name": "Olle Jonsson",
+  "bio": "",
+  "company": "Auctionet \u2728 ",
+  "location": "sunny Malm\u00f6 in Sweden",
+  "blog": "http://ollehost.dk/",
+  "followers": 405,
+  "public_repos": 1596,
+  "top_language": "Unknown",
+  "domain": "Software Engineering",
+  "seniority": "mid",
+  "top_repos": [],
+  "total_stars": 0,
+  "activity": {
+    "recent_pushes": 10,
+    "recent_prs": 3,
+    "recent_issues": 1,
+    "repos_recently_active": [
+      "ex-remit",
+      "net-http",
+      "test-prof",
+      "faraday-http",
+      "simple_xlsx_reader"
+    ]
+  },
+  "topics": []
+}

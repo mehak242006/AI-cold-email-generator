@@ -1,0 +1,53 @@
+{
+  "source": "github",
+  "username": "karpathy",
+  "name": "Andrej",
+  "bio": "I like to train Deep Neural Nets on large datasets.",
+  "company": "",
+  "location": "Stanford",
+  "blog": "https://twitter.com/karpathy",
+  "followers": 148931,
+  "public_repos": 63,
+  "top_language": "Python",
+  "domain": "Software Engineering",
+  "seniority": "principal/staff",
+  "top_repos": [
+    {
+      "name": "jobs",
+      "description": "A research tool for visually exploring Bureau of Labor Statistics Occupational Outlook Handbook data. This is not a report, a paper, or a serious economic publication \u2014 it is a development tool for exploring BLS data visually.",
+      "language": "HTML",
+      "stars": 879,
+      "topics": [],
+      "updated_at": "2026-03-19T10:32:57Z"
+    },
+    {
+      "name": "autoresearch",
+      "description": "AI agents running research on single-GPU nanochat training automatically",
+      "language": "Python",
+      "stars": 42901,
+      "topics": [],
+      "updated_at": "2026-03-19T11:35:53Z"
+    },
+    {
+      "name": "rustbpe",
+      "description": "The missing tiktoken training code",
+      "language": "Rust",
+      "stars": 398,
+      "topics": [],
+      "updated_at": "2026-03-18T17:09:54Z"
+    }
+  ],
+  "total_stars": 120488,
+  "activity": {
+    "recent_pushes": 15,
+    "recent_prs": 3,
+    "recent_issues": 3,
+    "repos_recently_active": [
+      "nanochat",
+      "jobs",
+      "autoresearch",
+      "pi-multi-pass"
+    ]
+  },
+  "topics": []
+}

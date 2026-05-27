@@ -1,0 +1,51 @@
+{
+  "source": "github",
+  "username": "ph",
+  "name": "Pier-Hugues Pellerin",
+  "bio": "",
+  "company": "",
+  "location": "Montreal",
+  "blog": "http://stove.io",
+  "followers": 172,
+  "public_repos": 74,
+  "top_language": "Scheme",
+  "domain": "Software Engineering",
+  "seniority": "mid",
+  "top_repos": [
+    {
+      "name": "heyklab",
+      "description": null,
+      "language": "Nix",
+      "stars": 0,
+      "topics": [],
+      "updated_at": "2026-03-13T15:19:18Z"
+    },
+    {
+      "name": "heyk",
+      "description": "Guix channel of wonders",
+      "language": "Scheme",
+      "stars": 0,
+      "topics": [],
+      "updated_at": "2026-03-05T22:24:48Z"
+    },
+    {
+      "name": "myrkul",
+      "description": "play around scheme",
+      "language": "Rust",
+      "stars": 0,
+      "topics": [],
+      "updated_at": "2025-06-26T16:18:17Z"
+    }
+  ],
+  "total_stars": 0,
+  "activity": {
+    "recent_pushes": 28,
+    "recent_prs": 0,
+    "recent_issues": 0,
+    "repos_recently_active": [
+      "heyk",
+      "heyklab"
+    ]
+  },
+  "topics": []
+}

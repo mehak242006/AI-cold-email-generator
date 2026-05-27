@@ -1,0 +1,48 @@
+{
+  "source": "github",
+  "username": "hunter",
+  "name": "Hunter Nield",
+  "bio": "Eclectic Technologist\r\n\r\n\ud83d\udcbc Distinguished Engineer at Govtech Singapore",
+  "company": "",
+  "location": "Singapore",
+  "blog": "http://interfacelounge.net",
+  "followers": 108,
+  "public_repos": 9,
+  "top_language": "HTML",
+  "domain": "Software Engineering",
+  "seniority": "mid",
+  "top_repos": [
+    {
+      "name": "innersource",
+      "description": null,
+      "language": null,
+      "stars": 1,
+      "topics": [],
+      "updated_at": "2026-01-05T01:36:02Z"
+    },
+    {
+      "name": "hunter.github.io",
+      "description": null,
+      "language": "HTML",
+      "stars": 0,
+      "topics": [],
+      "updated_at": "2026-01-05T01:36:00Z"
+    },
+    {
+      "name": "typography-helper",
+      "description": "Set of small filters to facilitate better typography in Rails views. Based of typogrify and includes widon't and quotes. (svn import)",
+      "language": null,
+      "stars": 9,
+      "topics": [],
+      "updated_at": "2026-01-05T01:35:55Z"
+    }
+  ],
+  "total_stars": 10,
+  "activity": {
+    "recent_pushes": 0,
+    "recent_prs": 0,
+    "recent_issues": 0,
+    "repos_recently_active": []
+  },
+  "topics": []
+}

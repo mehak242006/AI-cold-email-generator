@@ -1,0 +1,50 @@
+{
+  "source": "github",
+  "username": "mrdoob",
+  "name": "mrdoob",
+  "bio": "",
+  "company": "",
+  "location": "",
+  "blog": "https://mrdoob.com",
+  "followers": 24897,
+  "public_repos": 52,
+  "top_language": "JavaScript",
+  "domain": "Frontend/Fullstack",
+  "seniority": "principal/staff",
+  "top_repos": [
+    {
+      "name": "three-descent",
+      "description": "A WIP port of Descent to Three.js.",
+      "language": "JavaScript",
+      "stars": 69,
+      "topics": [],
+      "updated_at": "2026-03-11T06:37:13Z"
+    },
+    {
+      "name": "three-quake",
+      "description": "A port of Quake to Three.js.",
+      "language": "JavaScript",
+      "stars": 302,
+      "topics": [],
+      "updated_at": "2026-03-12T13:16:58Z"
+    },
+    {
+      "name": "webxr-webcam-emulator",
+      "description": "Chrome extension that emulates WebXR head and hand tracking using MediaPipe and your webcam.",
+      "language": "JavaScript",
+      "stars": 22,
+      "topics": [],
+      "updated_at": "2026-03-05T00:42:18Z"
+    }
+  ],
+  "total_stars": 421,
+  "activity": {
+    "recent_pushes": 15,
+    "recent_prs": 1,
+    "recent_issues": 0,
+    "repos_recently_active": [
+      "three.js"
+    ]
+  },
+  "topics": []
+}

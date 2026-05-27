@@ -1,0 +1,50 @@
+{
+  "source": "github",
+  "username": "torvalds",
+  "name": "Linus Torvalds",
+  "bio": "",
+  "company": "Linux Foundation",
+  "location": "Portland, OR",
+  "blog": "",
+  "followers": 291497,
+  "public_repos": 11,
+  "top_language": "C",
+  "domain": "Software Engineering",
+  "seniority": "principal/staff",
+  "top_repos": [
+    {
+      "name": "HunspellColorize",
+      "description": "Wrapper around 'less' to colorize spelling mistakes using Hunspell",
+      "language": "C",
+      "stars": 315,
+      "topics": [],
+      "updated_at": "2026-03-18T14:39:26Z"
+    },
+    {
+      "name": "AudioNoise",
+      "description": "Random digital audio effects",
+      "language": "C",
+      "stars": 4291,
+      "topics": [],
+      "updated_at": "2026-03-18T06:50:17Z"
+    },
+    {
+      "name": "GuitarPedal",
+      "description": "Linus learns analog circuits",
+      "language": "C",
+      "stars": 1824,
+      "topics": [],
+      "updated_at": "2026-03-18T00:25:12Z"
+    }
+  ],
+  "total_stars": 10422,
+  "activity": {
+    "recent_pushes": 30,
+    "recent_prs": 0,
+    "recent_issues": 0,
+    "repos_recently_active": [
+      "linux"
+    ]
+  },
+  "topics": []
+}

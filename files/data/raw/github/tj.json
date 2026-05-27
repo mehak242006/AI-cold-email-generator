@@ -1,0 +1,63 @@
+{
+  "source": "github",
+  "username": "tj",
+  "name": "TJ",
+  "bio": "",
+  "company": "Apex",
+  "location": "",
+  "blog": "",
+  "followers": 51612,
+  "public_repos": 296,
+  "top_language": "Go",
+  "domain": "Infrastructure/DevOps",
+  "seniority": "principal/staff",
+  "top_repos": [
+    {
+      "name": "tj",
+      "description": null,
+      "language": null,
+      "stars": 51,
+      "topics": [],
+      "updated_at": "2026-02-02T15:41:49Z"
+    },
+    {
+      "name": "go-fixture",
+      "description": "Go assertions against test fixtures with nice line diffs, and an -update flag for updating fixture or \"golden\" files.",
+      "language": "Go",
+      "stars": 26,
+      "topics": [
+        "golang",
+        "golang-package",
+        "golang-testing"
+      ],
+      "updated_at": "2022-08-28T13:36:14Z"
+    },
+    {
+      "name": "go-buffer",
+      "description": "Generic buffer for batching entries, such as log events.",
+      "language": "Go",
+      "stars": 68,
+      "topics": [],
+      "updated_at": "2025-09-20T06:05:14Z"
+    }
+  ],
+  "total_stars": 1650,
+  "activity": {
+    "recent_pushes": 0,
+    "recent_prs": 0,
+    "recent_issues": 0,
+    "repos_recently_active": []
+  },
+  "topics": [
+    "sponsors",
+    "date",
+    "github",
+    "semver",
+    "golang-tools",
+    "cross-compilation",
+    "golang-testing",
+    "github-sponsors",
+    "datetime",
+    "natural"
+  ]
+}

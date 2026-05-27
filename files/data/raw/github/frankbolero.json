@@ -1,0 +1,70 @@
+{
+  "source": "github",
+  "username": "frankbolero",
+  "name": "Frank Bolero",
+  "bio": "",
+  "company": "",
+  "location": "Sweden",
+  "blog": "www.frankbolero.com",
+  "followers": 49,
+  "public_repos": 7,
+  "top_language": "C#",
+  "domain": "Software Engineering",
+  "seniority": "junior/unknown",
+  "top_repos": [
+    {
+      "name": "dotnet-dump-mcp",
+      "description": "\ud83e\udd16 An AI-native MCP server for .NET memory dump investigations. Leverage LLMs (Claude/Gemini) to analyze heaps, threads, and exceptions using natural language. Built with ClrMD, token-efficient paging, and Docker support for cross-architecture (.NET/AMD64/ARM64) post-mortem analysis.",
+      "language": "C#",
+      "stars": 7,
+      "topics": [
+        "ai-debugging",
+        "clrmd",
+        "csharp",
+        "debugging",
+        "diagnostics",
+        "dotnet",
+        "llm-tools",
+        "mcp-server",
+        "memory-dump",
+        "model-context-protocol",
+        "post-mortem-analysis",
+        "troubleshooting"
+      ],
+      "updated_at": "2026-03-10T08:56:26Z"
+    },
+    {
+      "name": "frankbolero",
+      "description": "Config files for my GitHub profile.",
+      "language": null,
+      "stars": 0,
+      "topics": [
+        "config",
+        "github-config"
+      ],
+      "updated_at": "2022-10-22T15:58:10Z"
+    }
+  ],
+  "total_stars": 7,
+  "activity": {
+    "recent_pushes": 1,
+    "recent_prs": 0,
+    "recent_issues": 0,
+    "repos_recently_active": [
+      "contextflow",
+      "dotnet-dump-mcp"
+    ]
+  },
+  "topics": [
+    "memory-dump",
+    "dotnet",
+    "clrmd",
+    "mcp-server",
+    "model-context-protocol",
+    "csharp",
+    "troubleshooting",
+    "debugging",
+    "config",
+    "post-mortem-analysis"
+  ]
+}

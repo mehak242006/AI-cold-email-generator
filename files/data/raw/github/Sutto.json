@@ -1,0 +1,38 @@
+{
+  "source": "github",
+  "username": "Sutto",
+  "name": "Darcy Laycock",
+  "bio": "",
+  "company": "Tidy HQ",
+  "location": "Melbourne, Australia",
+  "blog": "sutto.net",
+  "followers": 372,
+  "public_repos": 123,
+  "top_language": "Unknown",
+  "domain": "Software Engineering",
+  "seniority": "mid",
+  "top_repos": [
+    {
+      "name": "open-pricing-api",
+      "description": "An open source price detection / scraping API",
+      "language": null,
+      "stars": 0,
+      "topics": [],
+      "updated_at": "2018-05-08T11:14:23Z"
+    }
+  ],
+  "total_stars": 0,
+  "activity": {
+    "recent_pushes": 0,
+    "recent_prs": 0,
+    "recent_issues": 0,
+    "repos_recently_active": [
+      "modly",
+      "anchor-engine-node",
+      "AMD-Strix-Halo-AI-Guide",
+      "StreamCore32",
+      "tinyuf2"
+    ]
+  },
+  "topics": []
+}

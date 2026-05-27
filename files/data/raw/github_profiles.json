@@ -1,0 +1,5114 @@
+[
+  {
+    "source": "github",
+    "username": "gaearon",
+    "name": "dan",
+    "bio": "",
+    "company": "",
+    "location": "",
+    "blog": "https://tangled.org/@danabra.mov",
+    "followers": 90487,
+    "public_repos": 296,
+    "top_language": "TypeScript",
+    "domain": "Software Engineering",
+    "seniority": "principal/staff",
+    "top_repos": [
+      {
+        "name": "react-udv-bug",
+        "description": null,
+        "language": "TypeScript",
+        "stars": 1,
+        "topics": [],
+        "updated_at": "2026-02-19T01:43:23Z"
+      },
+      {
+        "name": "woodshed",
+        "description": "Create, run, rate, and iterate on your Claude Skills",
+        "language": "TypeScript",
+        "stars": 63,
+        "topics": [
+          "claude-skills"
+        ],
+        "updated_at": "2026-02-28T09:49:25Z"
+      },
+      {
+        "name": "rscexplorer",
+        "description": "A tool for people curious about the React Server Components protocol",
+        "language": "TypeScript",
+        "stars": 1079,
+        "topics": [],
+        "updated_at": "2026-03-16T00:09:49Z"
+      }
+    ],
+    "total_stars": 1146,
+    "activity": {
+      "recent_pushes": 2,
+      "recent_prs": 6,
+      "recent_issues": 3,
+      "repos_recently_active": [
+        "node-server",
+        "new-streams",
+        "chainlink",
+        "atproto-website",
+        "react"
+      ]
+    },
+    "topics": [
+      "claude-skills"
+    ]
+  },
+  {
+    "source": "github",
+    "username": "torvalds",
+    "name": "Linus Torvalds",
+    "bio": "",
+    "company": "Linux Foundation",
+    "location": "Portland, OR",
+    "blog": "",
+    "followers": 291497,
+    "public_repos": 11,
+    "top_language": "C",
+    "domain": "Software Engineering",
+    "seniority": "principal/staff",
+    "top_repos": [
+      {
+        "name": "HunspellColorize",
+        "description": "Wrapper around 'less' to colorize spelling mistakes using Hunspell",
+        "language": "C",
+        "stars": 315,
+        "topics": [],
+        "updated_at": "2026-03-18T14:39:26Z"
+      },
+      {
+        "name": "AudioNoise",
+        "description": "Random digital audio effects",
+        "language": "C",
+        "stars": 4291,
+        "topics": [],
+        "updated_at": "2026-03-18T06:50:17Z"
+      },
+      {
+        "name": "GuitarPedal",
+        "description": "Linus learns analog circuits",
+        "language": "C",
+        "stars": 1824,
+        "topics": [],
+        "updated_at": "2026-03-18T00:25:12Z"
+      }
+    ],
+    "total_stars": 10422,
+    "activity": {
+      "recent_pushes": 30,
+      "recent_prs": 0,
+      "recent_issues": 0,
+      "repos_recently_active": [
+        "linux"
+      ]
+    },
+    "topics": []
+  },
+  {
+    "source": "github",
+    "username": "antirez",
+    "name": "Salvatore Sanfilippo",
+    "bio": "Computer programmer based in Sicily, Italy. I mostly write OSS software. Born 1977. Not a puritan.",
+    "company": "Redis Labs",
+    "location": "Catania, Sicily, Italy",
+    "blog": "http://invece.org",
+    "followers": 26145,
+    "public_repos": 105,
+    "top_language": "C",
+    "domain": "Software Engineering",
+    "seniority": "principal/staff",
+    "top_repos": [
+      {
+        "name": "ZOT",
+        "description": "ZOT is a Z80, ZX Spectrum 48k and CP/M emulator",
+        "language": "C",
+        "stars": 51,
+        "topics": [],
+        "updated_at": "2026-03-16T00:50:50Z"
+      },
+      {
+        "name": "qwen-asr",
+        "description": "C inference for Qwen3-ASR 0.6b and 1.7b transcriptions models",
+        "language": "C",
+        "stars": 475,
+        "topics": [],
+        "updated_at": "2026-03-18T01:46:56Z"
+      },
+      {
+        "name": "voxtral.c",
+        "description": "Pure C inference of Mistral Voxtral Realtime 4B speech to text model",
+        "language": "C",
+        "stars": 1532,
+        "topics": [],
+        "updated_at": "2026-03-19T09:38:21Z"
+      }
+    ],
+    "total_stars": 4448,
+    "activity": {
+      "recent_pushes": 9,
+      "recent_prs": 2,
+      "recent_issues": 1,
+      "repos_recently_active": [
+        "picol",
+        "ZOT",
+        "redis",
+        "qwen-asr",
+        "PixelWall"
+      ]
+    },
+    "topics": []
+  },
+  {
+    "source": "github",
+    "username": "kelseyhightower",
+    "name": "Kelsey Hightower",
+    "bio": "",
+    "company": "",
+    "location": "Washington",
+    "blog": "",
+    "followers": 23893,
+    "public_repos": 196,
+    "top_language": "Go",
+    "domain": "Software Engineering",
+    "seniority": "principal/staff",
+    "top_repos": [
+      {
+        "name": "cue-labs-example",
+        "description": null,
+        "language": "HCL",
+        "stars": 4,
+        "topics": [],
+        "updated_at": "2025-11-03T17:59:14Z"
+      },
+      {
+        "name": "go-version-action",
+        "description": "Simple Github Action that prints the go version.",
+        "language": "Dockerfile",
+        "stars": 15,
+        "topics": [],
+        "updated_at": "2024-03-03T04:49:55Z"
+      },
+      {
+        "name": "buildinfo",
+        "description": null,
+        "language": "Go",
+        "stars": 29,
+        "topics": [],
+        "updated_at": "2025-11-05T11:50:28Z"
+      }
+    ],
+    "total_stars": 146,
+    "activity": {
+      "recent_pushes": 0,
+      "recent_prs": 0,
+      "recent_issues": 0,
+      "repos_recently_active": [
+        "helix"
+      ]
+    },
+    "topics": []
+  },
+  {
+    "source": "github",
+    "username": "mitchellh",
+    "name": "Mitchell Hashimoto",
+    "bio": "",
+    "company": "",
+    "location": "Los Angeles, CA",
+    "blog": "https://mitchellh.com",
+    "followers": 21179,
+    "public_repos": 116,
+    "top_language": "Zig",
+    "domain": "Software Engineering",
+    "seniority": "principal/staff",
+    "top_repos": [
+      {
+        "name": "vouch",
+        "description": "A community trust management system based on explicit vouches to participate.",
+        "language": "Nushell",
+        "stars": 3972,
+        "topics": [],
+        "updated_at": "2026-03-19T11:34:41Z"
+      },
+      {
+        "name": "zig-quickjs-ng",
+        "description": "Zig build and bindings for quickjs-ng",
+        "language": "Zig",
+        "stars": 103,
+        "topics": [],
+        "updated_at": "2026-03-15T14:56:20Z"
+      },
+      {
+        "name": "zig-mquickjs",
+        "description": "Zig build and bindings for Micro QuickJS",
+        "language": "Zig",
+        "stars": 84,
+        "topics": [],
+        "updated_at": "2026-03-14T07:41:34Z"
+      }
+    ],
+    "total_stars": 4159,
+    "activity": {
+      "recent_pushes": 11,
+      "recent_prs": 5,
+      "recent_issues": 1,
+      "repos_recently_active": [
+        "ghostty"
+      ]
+    },
+    "topics": []
+  },
+  {
+    "source": "github",
+    "username": "sindresorhus",
+    "name": "Sindre Sorhus",
+    "bio": "Full-Time Open-Sourcerer. Focused on Swift & JavaScript. Makes macOS apps, CLI tools, npm packages.",
+    "company": "",
+    "location": "",
+    "blog": "https://sindresorhus.com/apps",
+    "followers": 77952,
+    "public_repos": 1133,
+    "top_language": "JavaScript",
+    "domain": "Frontend/Fullstack",
+    "seniority": "principal/staff",
+    "top_repos": [
+      {
+        "name": "DSStore",
+        "description": "Parse and write macOS .DS_Store files from Swift",
+        "language": "Swift",
+        "stars": 36,
+        "topics": [
+          "macos",
+          "parser",
+          "swift",
+          "swift-package",
+          "swift-package-manager"
+        ],
+        "updated_at": "2026-03-13T21:09:34Z"
+      },
+      {
+        "name": "is-safe-filename",
+        "description": "Check if a filename is safe to use in a path join operation",
+        "language": "JavaScript",
+        "stars": 13,
+        "topics": [],
+        "updated_at": "2026-02-15T06:06:24Z"
+      },
+      {
+        "name": "terminal-query",
+        "description": "Send escape sequences to the terminal and read back responses",
+        "language": "JavaScript",
+        "stars": 14,
+        "topics": [],
+        "updated_at": "2026-01-25T02:39:52Z"
+      }
+    ],
+    "total_stars": 271,
+    "activity": {
+      "recent_pushes": 10,
+      "recent_prs": 5,
+      "recent_issues": 5,
+      "repos_recently_active": [
+        "type-fest",
+        "ink",
+        "electron-context-menu",
+        "ky",
+        "xo"
+      ]
+    },
+    "topics": [
+      "macos",
+      "swift",
+      "parser",
+      "swift-package-manager",
+      "swift-package"
+    ]
+  },
+  {
+    "source": "github",
+    "username": "tj",
+    "name": "TJ",
+    "bio": "",
+    "company": "Apex",
+    "location": "",
+    "blog": "",
+    "followers": 51612,
+    "public_repos": 296,
+    "top_language": "Go",
+    "domain": "Infrastructure/DevOps",
+    "seniority": "principal/staff",
+    "top_repos": [
+      {
+        "name": "tj",
+        "description": null,
+        "language": null,
+        "stars": 51,
+        "topics": [],
+        "updated_at": "2026-02-02T15:41:49Z"
+      },
+      {
+        "name": "go-fixture",
+        "description": "Go assertions against test fixtures with nice line diffs, and an -update flag for updating fixture or \"golden\" files.",
+        "language": "Go",
+        "stars": 26,
+        "topics": [
+          "golang",
+          "golang-package",
+          "golang-testing"
+        ],
+        "updated_at": "2022-08-28T13:36:14Z"
+      },
+      {
+        "name": "go-buffer",
+        "description": "Generic buffer for batching entries, such as log events.",
+        "language": "Go",
+        "stars": 68,
+        "topics": [],
+        "updated_at": "2025-09-20T06:05:14Z"
+      }
+    ],
+    "total_stars": 1650,
+    "activity": {
+      "recent_pushes": 0,
+      "recent_prs": 0,
+      "recent_issues": 0,
+      "repos_recently_active": []
+    },
+    "topics": [
+      "sponsors",
+      "date",
+      "github",
+      "semver",
+      "golang-tools",
+      "cross-compilation",
+      "golang-testing",
+      "github-sponsors",
+      "datetime",
+      "natural"
+    ]
+  },
+  {
+    "source": "github",
+    "username": "nicowillis",
+    "name": "nicowillis",
+    "bio": "",
+    "company": "",
+    "location": "",
+    "blog": "",
+    "followers": 1,
+    "public_repos": 0,
+    "top_language": "Unknown",
+    "domain": "Software Engineering",
+    "seniority": "junior/unknown",
+    "top_repos": [],
+    "total_stars": 0,
+    "activity": {
+      "recent_pushes": 0,
+      "recent_prs": 0,
+      "recent_issues": 0,
+      "repos_recently_active": []
+    },
+    "topics": []
+  },
+  {
+    "source": "github",
+    "username": "mrdoob",
+    "name": "mrdoob",
+    "bio": "",
+    "company": "",
+    "location": "",
+    "blog": "https://mrdoob.com",
+    "followers": 24897,
+    "public_repos": 52,
+    "top_language": "JavaScript",
+    "domain": "Frontend/Fullstack",
+    "seniority": "principal/staff",
+    "top_repos": [
+      {
+        "name": "three-descent",
+        "description": "A WIP port of Descent to Three.js.",
+        "language": "JavaScript",
+        "stars": 69,
+        "topics": [],
+        "updated_at": "2026-03-11T06:37:13Z"
+      },
+      {
+        "name": "three-quake",
+        "description": "A port of Quake to Three.js.",
+        "language": "JavaScript",
+        "stars": 302,
+        "topics": [],
+        "updated_at": "2026-03-12T13:16:58Z"
+      },
+      {
+        "name": "webxr-webcam-emulator",
+        "description": "Chrome extension that emulates WebXR head and hand tracking using MediaPipe and your webcam.",
+        "language": "JavaScript",
+        "stars": 22,
+        "topics": [],
+        "updated_at": "2026-03-05T00:42:18Z"
+      }
+    ],
+    "total_stars": 421,
+    "activity": {
+      "recent_pushes": 15,
+      "recent_prs": 1,
+      "recent_issues": 0,
+      "repos_recently_active": [
+        "three.js"
+      ]
+    },
+    "topics": []
+  },
+  {
+    "source": "github",
+    "username": "yyx990803",
+    "name": "Evan You",
+    "bio": "Founder @voidzero-dev, author of @vuejs and @vitejs. Connoisseur of sushi.",
+    "company": "VoidZero",
+    "location": "Singapore",
+    "blog": "http://evanyou.me",
+    "followers": 107423,
+    "public_repos": 199,
+    "top_language": "JavaScript",
+    "domain": "Frontend/Fullstack",
+    "seniority": "principal/staff",
+    "top_repos": [
+      {
+        "name": "bun-vs-node-sea-startup",
+        "description": null,
+        "language": "JavaScript",
+        "stars": 39,
+        "topics": [],
+        "updated_at": "2026-03-07T09:00:32Z"
+      },
+      {
+        "name": "bundle-vs-unbundle",
+        "description": null,
+        "language": "JavaScript",
+        "stars": 20,
+        "topics": [],
+        "updated_at": "2025-11-26T14:35:27Z"
+      },
+      {
+        "name": "oxc-node-loader",
+        "description": null,
+        "language": "JavaScript",
+        "stars": 27,
+        "topics": [],
+        "updated_at": "2025-11-28T01:08:09Z"
+      }
+    ],
+    "total_stars": 86,
+    "activity": {
+      "recent_pushes": 3,
+      "recent_prs": 0,
+      "recent_issues": 0,
+      "repos_recently_active": [
+        "docs-ru",
+        "bun-vs-node-sea-startup",
+        "vite",
+        "rolldown"
+      ]
+    },
+    "topics": []
+  },
+  {
+    "source": "github",
+    "username": "AndrewNg",
+    "name": "Andrew Ng",
+    "bio": ":D",
+    "company": "",
+    "location": "",
+    "blog": "",
+    "followers": 98,
+    "public_repos": 20,
+    "top_language": "TypeScript",
+    "domain": "Software Engineering",
+    "seniority": "junior/unknown",
+    "top_repos": [
+      {
+        "name": "starter-gatsby-typescript",
+        "description": null,
+        "language": "TypeScript",
+        "stars": 0,
+        "topics": [],
+        "updated_at": "2019-07-25T22:38:44Z"
+      }
+    ],
+    "total_stars": 0,
+    "activity": {
+      "recent_pushes": 0,
+      "recent_prs": 0,
+      "recent_issues": 0,
+      "repos_recently_active": [
+        "symphony"
+      ]
+    },
+    "topics": []
+  },
+  {
+    "source": "github",
+    "username": "karpathy",
+    "name": "Andrej",
+    "bio": "I like to train Deep Neural Nets on large datasets.",
+    "company": "",
+    "location": "Stanford",
+    "blog": "https://twitter.com/karpathy",
+    "followers": 148931,
+    "public_repos": 63,
+    "top_language": "Python",
+    "domain": "Software Engineering",
+    "seniority": "principal/staff",
+    "top_repos": [
+      {
+        "name": "jobs",
+        "description": "A research tool for visually exploring Bureau of Labor Statistics Occupational Outlook Handbook data. This is not a report, a paper, or a serious economic publication \u2014 it is a development tool for exploring BLS data visually.",
+        "language": "HTML",
+        "stars": 879,
+        "topics": [],
+        "updated_at": "2026-03-19T10:32:57Z"
+      },
+      {
+        "name": "autoresearch",
+        "description": "AI agents running research on single-GPU nanochat training automatically",
+        "language": "Python",
+        "stars": 42901,
+        "topics": [],
+        "updated_at": "2026-03-19T11:35:53Z"
+      },
+      {
+        "name": "rustbpe",
+        "description": "The missing tiktoken training code",
+        "language": "Rust",
+        "stars": 398,
+        "topics": [],
+        "updated_at": "2026-03-18T17:09:54Z"
+      }
+    ],
+    "total_stars": 120488,
+    "activity": {
+      "recent_pushes": 15,
+      "recent_prs": 3,
+      "recent_issues": 3,
+      "repos_recently_active": [
+        "nanochat",
+        "jobs",
+        "autoresearch",
+        "pi-multi-pass"
+      ]
+    },
+    "topics": []
+  },
+  {
+    "source": "github",
+    "username": "fchollet",
+    "name": "Fran\u00e7ois Chollet",
+    "bio": "",
+    "company": "",
+    "location": "",
+    "blog": "https://twitter.com/fchollet",
+    "followers": 17866,
+    "public_repos": 16,
+    "top_language": "Python",
+    "domain": "Software Engineering",
+    "seniority": "principal/staff",
+    "top_repos": [
+      {
+        "name": "namex",
+        "description": "Clean up the public namespace of your package!",
+        "language": "Python",
+        "stars": 59,
+        "topics": [],
+        "updated_at": "2026-02-16T14:10:36Z"
+      },
+      {
+        "name": "ARC-AGI",
+        "description": "The Abstraction and Reasoning Corpus",
+        "language": "JavaScript",
+        "stars": 4734,
+        "topics": [
+          "artificial-intelligence",
+          "intelligence-testing",
+          "program-synthesis",
+          "psychometrics"
+        ],
+        "updated_at": "2026-03-19T06:43:42Z"
+      }
+    ],
+    "total_stars": 4793,
+    "activity": {
+      "recent_pushes": 0,
+      "recent_prs": 0,
+      "recent_issues": 0,
+      "repos_recently_active": []
+    },
+    "topics": [
+      "artificial-intelligence",
+      "psychometrics",
+      "intelligence-testing",
+      "program-synthesis"
+    ]
+  },
+  {
+    "source": "github",
+    "username": "peterroelants",
+    "name": "Peter Roelants",
+    "bio": "",
+    "company": "Anam.ai",
+    "location": "Belgium",
+    "blog": "http://peterroelants.github.io/",
+    "followers": 267,
+    "public_repos": 37,
+    "top_language": "Python",
+    "domain": "Software Engineering",
+    "seniority": "mid",
+    "top_repos": [
+      {
+        "name": "annotated-docs",
+        "description": "Convert annotated functions into JSON Schema for OpenAI function calling",
+        "language": "Python",
+        "stars": 2,
+        "topics": [],
+        "updated_at": "2024-06-18T09:09:21Z"
+      }
+    ],
+    "total_stars": 2,
+    "activity": {
+      "recent_pushes": 0,
+      "recent_prs": 0,
+      "recent_issues": 0,
+      "repos_recently_active": [
+        "Aperant",
+        "notes-on-writing",
+        "BettaFish",
+        "gstack",
+        "nanoclaw"
+      ]
+    },
+    "topics": []
+  },
+  {
+    "source": "github",
+    "username": "jakevdp",
+    "name": "Jake Vanderplas",
+    "bio": "Python ML & Data Science",
+    "company": "Google",
+    "location": "Oakland CA",
+    "blog": "http://www.vanderplas.com",
+    "followers": 19050,
+    "public_repos": 239,
+    "top_language": "Unknown",
+    "domain": "Software Engineering",
+    "seniority": "principal/staff",
+    "top_repos": [],
+    "total_stars": 0,
+    "activity": {
+      "recent_pushes": 7,
+      "recent_prs": 2,
+      "recent_issues": 11,
+      "repos_recently_active": [
+        "stablehlo",
+        "jax"
+      ]
+    },
+    "topics": []
+  },
+  {
+    "source": "github",
+    "username": "huggingface",
+    "name": "Hugging Face",
+    "bio": "The AI community building the future.",
+    "company": "",
+    "location": "NYC + Paris",
+    "blog": "https://huggingface.co/",
+    "followers": 60578,
+    "public_repos": 397,
+    "top_language": "Python",
+    "domain": "Software Engineering",
+    "seniority": "principal/staff",
+    "top_repos": [
+      {
+        "name": "hf-agents",
+        "description": "HF CLI extension to run local coding agent powered by llmfit and llama.cpp",
+        "language": "Shell",
+        "stars": 238,
+        "topics": [
+          "hf-extension"
+        ],
+        "updated_at": "2026-03-19T10:45:28Z"
+      },
+      {
+        "name": "huggingface_hub_rust",
+        "description": "Comprehensive Hugging Face Hub Library for rust",
+        "language": "Rust",
+        "stars": 5,
+        "topics": [],
+        "updated_at": "2026-03-19T06:04:11Z"
+      },
+      {
+        "name": "hf-skills",
+        "description": "Simple CLI Skill Installer/Updater for Hugging Face Skills",
+        "language": "Python",
+        "stars": 0,
+        "topics": [],
+        "updated_at": "2026-03-13T12:09:42Z"
+      }
+    ],
+    "total_stars": 251,
+    "activity": {
+      "recent_pushes": 0,
+      "recent_prs": 0,
+      "recent_issues": 0,
+      "repos_recently_active": [
+        "labbench2",
+        "AReaL",
+        "prime-rl",
+        "inspect_evals",
+        "gym-hil"
+      ]
+    },
+    "topics": [
+      "hf-extension"
+    ]
+  },
+  {
+    "source": "github",
+    "username": "dhh",
+    "name": "David Heinemeier Hansson",
+    "bio": "",
+    "company": "37signals",
+    "location": "",
+    "blog": "https://dhh.dk",
+    "followers": 24542,
+    "public_repos": 4,
+    "top_language": "Ruby",
+    "domain": "Software Engineering",
+    "seniority": "principal/staff",
+    "top_repos": [
+      {
+        "name": "textmate-rails-bundle",
+        "description": "My stripped down Rails bundle for TextMate 2",
+        "language": null,
+        "stars": 51,
+        "topics": [],
+        "updated_at": "2026-03-12T06:50:57Z"
+      },
+      {
+        "name": "asset-hosting-with-minimum-ssl",
+        "description": "Rails plugin for picking a non-ssl asset host as often as possible",
+        "language": "Ruby",
+        "stars": 88,
+        "topics": [],
+        "updated_at": "2026-03-12T06:50:39Z"
+      },
+      {
+        "name": "conductor",
+        "description": null,
+        "language": "Ruby",
+        "stars": 73,
+        "topics": [],
+        "updated_at": "2026-03-12T06:50:42Z"
+      }
+    ],
+    "total_stars": 212,
+    "activity": {
+      "recent_pushes": 28,
+      "recent_prs": 0,
+      "recent_issues": 0,
+      "repos_recently_active": [
+        "omarchy",
+        "omarchy-pkgs",
+        "rails",
+        "omadots",
+        "omarchy-iso"
+      ]
+    },
+    "topics": []
+  },
+  {
+    "source": "github",
+    "username": "jasonfried",
+    "name": "jasonfried",
+    "bio": "",
+    "company": "",
+    "location": "",
+    "blog": "",
+    "followers": 191,
+    "public_repos": 0,
+    "top_language": "Unknown",
+    "domain": "Software Engineering",
+    "seniority": "mid",
+    "top_repos": [],
+    "total_stars": 0,
+    "activity": {
+      "recent_pushes": 0,
+      "recent_prs": 0,
+      "recent_issues": 0,
+      "repos_recently_active": []
+    },
+    "topics": []
+  },
+  {
+    "source": "github",
+    "username": "paulg",
+    "name": "Paul",
+    "bio": "",
+    "company": "Listn FM",
+    "location": "Boulder",
+    "blog": "",
+    "followers": 8,
+    "public_repos": 0,
+    "top_language": "Unknown",
+    "domain": "Software Engineering",
+    "seniority": "junior/unknown",
+    "top_repos": [],
+    "total_stars": 0,
+    "activity": {
+      "recent_pushes": 0,
+      "recent_prs": 0,
+      "recent_issues": 0,
+      "repos_recently_active": []
+    },
+    "topics": []
+  },
+  {
+    "source": "github",
+    "username": "rauchg",
+    "name": "Guillermo Rauch",
+    "bio": "",
+    "company": "https://vercel.com",
+    "location": "SF",
+    "blog": "http://twitter.com/rauchg",
+    "followers": 16574,
+    "public_repos": 140,
+    "top_language": "TypeScript",
+    "domain": "Software Engineering",
+    "seniority": "principal/staff",
+    "top_repos": [
+      {
+        "name": "ai-say",
+        "description": null,
+        "language": "JavaScript",
+        "stars": 7,
+        "topics": [],
+        "updated_at": "2026-02-10T17:33:29Z"
+      },
+      {
+        "name": "typing-stats",
+        "description": null,
+        "language": "Swift",
+        "stars": 13,
+        "topics": [],
+        "updated_at": "2026-02-02T08:02:19Z"
+      },
+      {
+        "name": "doom-captcha",
+        "description": null,
+        "language": "C++",
+        "stars": 711,
+        "topics": [],
+        "updated_at": "2026-03-09T12:30:37Z"
+      }
+    ],
+    "total_stars": 1223,
+    "activity": {
+      "recent_pushes": 1,
+      "recent_prs": 3,
+      "recent_issues": 0,
+      "repos_recently_active": [
+        "blog",
+        "sso-wall-of-shame"
+      ]
+    },
+    "topics": []
+  },
+  {
+    "source": "github",
+    "username": "mrmrs",
+    "name": "Adam Morse",
+    "bio": "Generative artist. Computational designer. Exploring what can and can't be computed within design.",
+    "company": "",
+    "location": "",
+    "blog": "https://mrmrs.cc",
+    "followers": 2904,
+    "public_repos": 267,
+    "top_language": "JavaScript",
+    "domain": "Frontend/Fullstack",
+    "seniority": "senior",
+    "top_repos": [
+      {
+        "name": "color-contrast-rust",
+        "description": null,
+        "language": "Makefile",
+        "stars": 0,
+        "topics": [],
+        "updated_at": "2026-03-19T01:30:57Z"
+      },
+      {
+        "name": "css-animation-composition",
+        "description": null,
+        "language": "JavaScript",
+        "stars": 0,
+        "topics": [],
+        "updated_at": "2026-02-16T17:44:35Z"
+      },
+      {
+        "name": "css-filter-drop-shadow",
+        "description": "Drop shadow options ",
+        "language": "CSS",
+        "stars": 0,
+        "topics": [],
+        "updated_at": "2026-02-16T17:45:51Z"
+      }
+    ],
+    "total_stars": 4,
+    "activity": {
+      "recent_pushes": 9,
+      "recent_prs": 2,
+      "recent_issues": 1,
+      "repos_recently_active": [
+        "color-contrast-rust",
+        "random-display-p3-color",
+        "html",
+        "css.gui",
+        "autoresearch"
+      ]
+    },
+    "topics": []
+  },
+  {
+    "source": "github",
+    "username": "jxnblk",
+    "name": "Brent Jackson",
+    "bio": "Building @system-ui @styled-system, @rebassjs, MDX Deck",
+    "company": "",
+    "location": "New York City",
+    "blog": "https://jxnblk.com",
+    "followers": 6094,
+    "public_repos": 265,
+    "top_language": "JavaScript",
+    "domain": "Frontend/Fullstack",
+    "seniority": "principal/staff",
+    "top_repos": [
+      {
+        "name": "valtown-github-sync-v2",
+        "description": "Sync files from Val Town to GitHub and back",
+        "language": "TypeScript",
+        "stars": 1,
+        "topics": [],
+        "updated_at": "2025-02-17T13:07:42Z"
+      },
+      {
+        "name": "valtown-github-sync",
+        "description": "Demo repo for https://val.town/v/jxnblk/gitHubSync",
+        "language": "TypeScript",
+        "stars": 1,
+        "topics": [],
+        "updated_at": "2024-12-15T20:21:05Z"
+      },
+      {
+        "name": "layouts",
+        "description": "Grab-and-go layouts for React",
+        "language": "JavaScript",
+        "stars": 215,
+        "topics": [
+          "css",
+          "emotion",
+          "layout",
+          "react",
+          "rebass",
+          "styled-components",
+          "styles",
+          "theme-ui",
+          "ui"
+        ],
+        "updated_at": "2025-03-27T21:37:42Z"
+      }
+    ],
+    "total_stars": 475,
+    "activity": {
+      "recent_pushes": 0,
+      "recent_prs": 0,
+      "recent_issues": 0,
+      "repos_recently_active": []
+    },
+    "topics": [
+      "styles",
+      "layout",
+      "css",
+      "badge",
+      "rebass",
+      "styled-components",
+      "theme-ui",
+      "image",
+      "react",
+      "color"
+    ]
+  },
+  {
+    "source": "github",
+    "username": "rbazinet",
+    "name": "Rob Bazinet",
+    "bio": "Entrepreneur, Ruby on Rails specialist, Go, long-time .NET and bootstrapping at http://stillriversoftware.com . Community editor at InfoQ. Runner and Dad.",
+    "company": "https://stillriversoftware.com",
+    "location": "Woodstock, CT",
+    "blog": "https://accidentaltechnologist.com",
+    "followers": 62,
+    "public_repos": 50,
+    "top_language": "Ruby",
+    "domain": "Software Engineering",
+    "seniority": "junior/unknown",
+    "top_repos": [
+      {
+        "name": "accidentaltechnologist.github.io",
+        "description": null,
+        "language": null,
+        "stars": 0,
+        "topics": [],
+        "updated_at": "2025-08-08T02:22:42Z"
+      },
+      {
+        "name": "stillriversoftware.github.io",
+        "description": "Still River Software Company",
+        "language": null,
+        "stars": 0,
+        "topics": [],
+        "updated_at": "2025-08-08T02:21:52Z"
+      },
+      {
+        "name": "stillrivergunworks.github.io",
+        "description": "Still River Gun Works Landing Page",
+        "language": "CSS",
+        "stars": 0,
+        "topics": [],
+        "updated_at": "2025-08-08T01:59:22Z"
+      }
+    ],
+    "total_stars": 0,
+    "activity": {
+      "recent_pushes": 1,
+      "recent_prs": 3,
+      "recent_issues": 0,
+      "repos_recently_active": [
+        "compound-engineering-plugin",
+        "claude-code",
+        "reissue",
+        "openclaw",
+        "discharger"
+      ]
+    },
+    "topics": []
+  },
+  {
+    "source": "github",
+    "username": "tkersey",
+    "name": "Tim Kersey",
+    "bio": "If you'd have asked me when I was 3 what I wanted to be when I grew up I would have said a bologna sandwich \r\n",
+    "company": "thisisartium",
+    "location": "Los Angeles, CA",
+    "blog": "http://k-t.im",
+    "followers": 757,
+    "public_repos": 63,
+    "top_language": "Zig",
+    "domain": "Software Engineering",
+    "seniority": "senior",
+    "top_repos": [
+      {
+        "name": "skills-zig",
+        "description": null,
+        "language": "Zig",
+        "stars": 3,
+        "topics": [],
+        "updated_at": "2026-03-17T21:38:16Z"
+      },
+      {
+        "name": "cas",
+        "description": null,
+        "language": "Zig",
+        "stars": 1,
+        "topics": [],
+        "updated_at": "2026-02-20T13:34:15Z"
+      },
+      {
+        "name": "lift",
+        "description": null,
+        "language": "Zig",
+        "stars": 1,
+        "topics": [],
+        "updated_at": "2026-02-20T13:41:22Z"
+      }
+    ],
+    "total_stars": 9,
+    "activity": {
+      "recent_pushes": 1,
+      "recent_prs": 0,
+      "recent_issues": 0,
+      "repos_recently_active": [
+        "sashiko",
+        "pertmux",
+        "picasso",
+        "Trepan",
+        "claude-agent-sdk-go"
+      ]
+    },
+    "topics": []
+  },
+  {
+    "source": "github",
+    "username": "ambethia",
+    "name": "Jason L Perry",
+    "bio": "Serial dabbler",
+    "company": "Suncoast Developers Guild",
+    "location": "St Petersburg, FL",
+    "blog": "https://suncoast.io",
+    "followers": 292,
+    "public_repos": 228,
+    "top_language": "TypeScript",
+    "domain": "Software Engineering",
+    "seniority": "mid",
+    "top_repos": [
+      {
+        "name": "weather-agent",
+        "description": "Get weather information of any city.",
+        "language": "TypeScript",
+        "stars": 0,
+        "topics": [],
+        "updated_at": "2026-02-24T05:12:51Z"
+      },
+      {
+        "name": "convex-start-issue",
+        "description": null,
+        "language": "TypeScript",
+        "stars": 0,
+        "topics": [],
+        "updated_at": "2025-02-12T00:42:58Z"
+      },
+      {
+        "name": "dotfiles",
+        "description": "for Codespaces",
+        "language": "Shell",
+        "stars": 1,
+        "topics": [],
+        "updated_at": "2023-11-10T15:26:38Z"
+      }
+    ],
+    "total_stars": 1,
+    "activity": {
+      "recent_pushes": 0,
+      "recent_prs": 0,
+      "recent_issues": 0,
+      "repos_recently_active": [
+        "naksha-studio",
+        "static-hosting",
+        "pocket-id",
+        "railway-pg-vectorscale-textsearch"
+      ]
+    },
+    "topics": []
+  },
+  {
+    "source": "github",
+    "username": "sco",
+    "name": "Scott Raymond",
+    "bio": "Say what you mean. Bear witness. Iterate.\r\nFormerly: @airbnb, @facebook, @Gowalla co-founder, @oreilly author.",
+    "company": "",
+    "location": "San Francisco, California",
+    "blog": "https://scottraymond.com/",
+    "followers": 584,
+    "public_repos": 34,
+    "top_language": "JavaScript",
+    "domain": "Frontend/Fullstack",
+    "seniority": "senior",
+    "top_repos": [
+      {
+        "name": "fallible.com",
+        "description": null,
+        "language": "HTML",
+        "stars": 0,
+        "topics": [],
+        "updated_at": "2025-12-31T00:36:03Z"
+      },
+      {
+        "name": "forestry-test",
+        "description": null,
+        "language": "JavaScript",
+        "stars": 3,
+        "topics": [],
+        "updated_at": "2023-11-30T02:05:31Z"
+      },
+      {
+        "name": "raymond.fyi",
+        "description": "Created with CodeSandbox",
+        "language": "JavaScript",
+        "stars": 2,
+        "topics": [],
+        "updated_at": "2023-11-30T02:05:31Z"
+      }
+    ],
+    "total_stars": 5,
+    "activity": {
+      "recent_pushes": 0,
+      "recent_prs": 0,
+      "recent_issues": 0,
+      "repos_recently_active": [
+        "nullclaw",
+        "moonshine"
+      ]
+    },
+    "topics": []
+  },
+  {
+    "source": "github",
+    "username": "vic",
+    "name": "Victor Borja",
+    "bio": "Code Suprematism.\r\n\r\n\r\n",
+    "company": "Life with a mission, a life with purpose.",
+    "location": "Mexico City",
+    "blog": "https://oeiuwq.com",
+    "followers": 604,
+    "public_repos": 401,
+    "top_language": "Nix",
+    "domain": "Software Engineering",
+    "seniority": "senior",
+    "top_repos": [
+      {
+        "name": "with-inputs",
+        "description": "A flake-inputs adapter for Nix projects that don't use `flake.nix`.",
+        "language": "Nix",
+        "stars": 6,
+        "topics": [
+          "dendritic",
+          "flake",
+          "flake-inputs",
+          "nix",
+          "no-flakes",
+          "npins",
+          "stable-nix",
+          "unflake"
+        ],
+        "updated_at": "2026-03-19T01:00:02Z"
+      },
+      {
+        "name": "nfx",
+        "description": "Nix Algebraic Effects System with Handlers",
+        "language": "Nix",
+        "stars": 14,
+        "topics": [
+          "algebraic-effect-handlers",
+          "effect-system",
+          "handlers",
+          "nix"
+        ],
+        "updated_at": "2026-03-17T18:02:29Z"
+      },
+      {
+        "name": "dendritic-flakes",
+        "description": "Dendritic Nix configuration examples with several flake libraries",
+        "language": null,
+        "stars": 0,
+        "topics": [],
+        "updated_at": "2025-12-16T07:08:13Z"
+      }
+    ],
+    "total_stars": 34,
+    "activity": {
+      "recent_pushes": 14,
+      "recent_prs": 10,
+      "recent_issues": 0,
+      "repos_recently_active": [
+        "den",
+        "vix"
+      ]
+    },
+    "topics": [
+      "nix",
+      "repository-search",
+      "starred",
+      "dendritic",
+      "starred-search",
+      "stable-nix",
+      "handlers",
+      "site-generator",
+      "algebraic-effect-handlers",
+      "github-repository-search"
+    ]
+  },
+  {
+    "source": "github",
+    "username": "palmamartin",
+    "name": "Martin Palma",
+    "bio": "if nothing goes right, go left\r\n\r\n",
+    "company": "",
+    "location": "",
+    "blog": "https://der.computer",
+    "followers": 43,
+    "public_repos": 47,
+    "top_language": "TypeScript",
+    "domain": "Software Engineering",
+    "seniority": "junior/unknown",
+    "top_repos": [
+      {
+        "name": "agent-stuff",
+        "description": "Agent stuff for various agents",
+        "language": "TypeScript",
+        "stars": 0,
+        "topics": [],
+        "updated_at": "2026-03-05T09:09:47Z"
+      }
+    ],
+    "total_stars": 0,
+    "activity": {
+      "recent_pushes": 5,
+      "recent_prs": 0,
+      "recent_issues": 0,
+      "repos_recently_active": [
+        "product",
+        "winemap",
+        "ADO",
+        "sidequest",
+        "agent-stuff"
+      ]
+    },
+    "topics": []
+  },
+  {
+    "source": "github",
+    "username": "choonkeat",
+    "name": "Chew Choon Keat",
+    "bio": "",
+    "company": "",
+    "location": "Singapore",
+    "blog": "https://blog.choonkeat.com",
+    "followers": 195,
+    "public_repos": 170,
+    "top_language": "HTML",
+    "domain": "Software Engineering",
+    "seniority": "mid",
+    "top_repos": [
+      {
+        "name": "purets",
+        "description": "Typescript minus minus",
+        "language": "JavaScript",
+        "stars": 0,
+        "topics": [],
+        "updated_at": "2026-03-14T05:19:27Z"
+      },
+      {
+        "name": "agent-reverse-proxy",
+        "description": null,
+        "language": "Go",
+        "stars": 0,
+        "topics": [],
+        "updated_at": "2026-03-14T05:44:19Z"
+      },
+      {
+        "name": "agent-chat",
+        "description": "A \"less intimidating\" chat UI for any agent",
+        "language": "JavaScript",
+        "stars": 0,
+        "topics": [],
+        "updated_at": "2026-03-13T00:43:47Z"
+      }
+    ],
+    "total_stars": 0,
+    "activity": {
+      "recent_pushes": 22,
+      "recent_prs": 3,
+      "recent_issues": 0,
+      "repos_recently_active": [
+        "purets",
+        "tiny-form-fields",
+        "agent-reverse-proxy",
+        "swe-swe",
+        "agent-chat"
+      ]
+    },
+    "topics": [
+      "whiteboard",
+      "turtle-graphics",
+      "mcp"
+    ]
+  },
+  {
+    "source": "github",
+    "username": "kjf",
+    "name": "Kevin Fagan",
+    "bio": "",
+    "company": "",
+    "location": "Dublin, Ireland",
+    "blog": "",
+    "followers": 44,
+    "public_repos": 3,
+    "top_language": "Ruby",
+    "domain": "Software Engineering",
+    "seniority": "junior/unknown",
+    "top_repos": [
+      {
+        "name": "tu-dublin-deep-learning",
+        "description": null,
+        "language": null,
+        "stars": 0,
+        "topics": [],
+        "updated_at": "2024-12-15T10:21:17Z"
+      },
+      {
+        "name": "firecamp",
+        "description": null,
+        "language": null,
+        "stars": 0,
+        "topics": [],
+        "updated_at": "2024-02-29T20:33:53Z"
+      },
+      {
+        "name": "dublin_bikes",
+        "description": null,
+        "language": "Ruby",
+        "stars": 11,
+        "topics": [],
+        "updated_at": "2014-05-12T22:58:53Z"
+      }
+    ],
+    "total_stars": 11,
+    "activity": {
+      "recent_pushes": 0,
+      "recent_prs": 0,
+      "recent_issues": 0,
+      "repos_recently_active": [
+        "better-bear-cli",
+        "starter"
+      ]
+    },
+    "topics": []
+  },
+  {
+    "source": "github",
+    "username": "kad3nce",
+    "name": "Jedidiah Hurt",
+    "bio": "Long-time full stack developer. Jack of many trades. Fan of functional style. Started on Rails 1.0. Currently enjoying managing a product team practicing CD.",
+    "company": "Idealism Inc",
+    "location": "Eugene, OR",
+    "blog": "jedidiahhurt.com",
+    "followers": 25,
+    "public_repos": 55,
+    "top_language": "Dockerfile",
+    "domain": "Software Engineering",
+    "seniority": "junior/unknown",
+    "top_repos": [
+      {
+        "name": "FlowiseAI-Railway",
+        "description": null,
+        "language": "Dockerfile",
+        "stars": 0,
+        "topics": [],
+        "updated_at": "2023-07-21T23:25:50Z"
+      }
+    ],
+    "total_stars": 0,
+    "activity": {
+      "recent_pushes": 0,
+      "recent_prs": 0,
+      "recent_issues": 0,
+      "repos_recently_active": [
+        "prose",
+        "temporal",
+        "mcporter",
+        "RuView",
+        "open-mercato"
+      ]
+    },
+    "topics": []
+  },
+  {
+    "source": "github",
+    "username": "pjb3",
+    "name": "Paul Barry",
+    "bio": "CTO @ Spark Golf",
+    "company": "Spark Golf",
+    "location": "Severna Park, MD",
+    "blog": "http://paulbarry.com",
+    "followers": 86,
+    "public_repos": 115,
+    "top_language": "Ruby",
+    "domain": "Software Engineering",
+    "seniority": "junior/unknown",
+    "top_repos": [
+      {
+        "name": "eager-load-inverse-bug",
+        "description": "Reproduce a bug with how active record loads associated records",
+        "language": "Ruby",
+        "stars": 0,
+        "topics": [],
+        "updated_at": "2023-12-03T19:07:36Z"
+      },
+      {
+        "name": "my-game",
+        "description": null,
+        "language": "CSS",
+        "stars": 0,
+        "topics": [],
+        "updated_at": "2023-06-04T18:15:27Z"
+      },
+      {
+        "name": "11ty-sass-example",
+        "description": "An 11ty/Sass empty project",
+        "language": "JavaScript",
+        "stars": 0,
+        "topics": [],
+        "updated_at": "2023-01-13T21:54:16Z"
+      }
+    ],
+    "total_stars": 0,
+    "activity": {
+      "recent_pushes": 0,
+      "recent_prs": 0,
+      "recent_issues": 0,
+      "repos_recently_active": []
+    },
+    "topics": []
+  },
+  {
+    "source": "github",
+    "username": "vigosan",
+    "name": "Vicent Gozalbes",
+    "bio": "",
+    "company": "Flywire",
+    "location": "X\u00e0tiva",
+    "blog": "",
+    "followers": 72,
+    "public_repos": 65,
+    "top_language": "Lua",
+    "domain": "Software Engineering",
+    "seniority": "junior/unknown",
+    "top_repos": [
+      {
+        "name": "dotfiles",
+        "description": null,
+        "language": "Lua",
+        "stars": 0,
+        "topics": [],
+        "updated_at": "2026-02-18T12:26:52Z"
+      },
+      {
+        "name": "hola-mundo",
+        "description": null,
+        "language": "HTML",
+        "stars": 0,
+        "topics": [],
+        "updated_at": "2025-09-26T16:27:36Z"
+      },
+      {
+        "name": "docker-java",
+        "description": "Java programming without installing anything on your Mac",
+        "language": "Makefile",
+        "stars": 0,
+        "topics": [],
+        "updated_at": "2025-09-10T09:52:44Z"
+      }
+    ],
+    "total_stars": 1,
+    "activity": {
+      "recent_pushes": 3,
+      "recent_prs": 0,
+      "recent_issues": 0,
+      "repos_recently_active": [
+        "dotfiles"
+      ]
+    },
+    "topics": []
+  },
+  {
+    "source": "github",
+    "username": "hotsyk",
+    "name": "Volodymyr Hotsyk",
+    "bio": "",
+    "company": "",
+    "location": "PDX",
+    "blog": "https://hotsyk.com",
+    "followers": 132,
+    "public_repos": 72,
+    "top_language": "Rust",
+    "domain": "Infrastructure/DevOps",
+    "seniority": "mid",
+    "top_repos": [
+      {
+        "name": "myshenyatko",
+        "description": "Terminal UI for managing macOS mouse, trackpad, cursor, and keyboard settings.",
+        "language": "Rust",
+        "stars": 0,
+        "topics": [],
+        "updated_at": "2026-02-09T00:44:44Z"
+      },
+      {
+        "name": "zachyn",
+        "description": "Simple environment bootstrapper",
+        "language": "Shell",
+        "stars": 0,
+        "topics": [],
+        "updated_at": "2026-02-03T04:44:30Z"
+      },
+      {
+        "name": "kliamka",
+        "description": "A small Python CLI library using pydantic-based class to define input args",
+        "language": "Python",
+        "stars": 0,
+        "topics": [],
+        "updated_at": "2026-03-08T06:42:06Z"
+      }
+    ],
+    "total_stars": 0,
+    "activity": {
+      "recent_pushes": 3,
+      "recent_prs": 0,
+      "recent_issues": 0,
+      "repos_recently_active": [
+        "kliamka"
+      ]
+    },
+    "topics": []
+  },
+  {
+    "source": "github",
+    "username": "andypearson",
+    "name": "Andy Pearson",
+    "bio": "Programmer. PC gamer. Comic reader. Model painter. Bike rider. Runner. Cat fan. Beard grower. Totally a nerd",
+    "company": "",
+    "location": "Buckinghamshire, UK",
+    "blog": "http://andypearson.co",
+    "followers": 59,
+    "public_repos": 12,
+    "top_language": "JavaScript",
+    "domain": "Frontend/Fullstack",
+    "seniority": "junior/unknown",
+    "top_repos": [
+      {
+        "name": "paint-pad-circles",
+        "description": "Randomly generated Paint Pad background images.",
+        "language": "JavaScript",
+        "stars": 3,
+        "topics": [
+          "art",
+          "canvas",
+          "javascript",
+          "random-generation",
+          "react"
+        ],
+        "updated_at": "2025-12-09T13:32:50Z"
+      },
+      {
+        "name": "trundle",
+        "description": "A gem for reading and writing TextBundle files.",
+        "language": "Ruby",
+        "stars": 2,
+        "topics": [
+          "gem",
+          "markdown",
+          "ruby",
+          "textbundle"
+        ],
+        "updated_at": "2018-11-16T11:20:41Z"
+      }
+    ],
+    "total_stars": 5,
+    "activity": {
+      "recent_pushes": 0,
+      "recent_prs": 0,
+      "recent_issues": 0,
+      "repos_recently_active": [
+        "refactorex",
+        "fellowship",
+        "x86CSS"
+      ]
+    },
+    "topics": [
+      "javascript",
+      "art",
+      "canvas",
+      "gem",
+      "markdown",
+      "react",
+      "ruby",
+      "random-generation",
+      "textbundle"
+    ]
+  },
+  {
+    "source": "github",
+    "username": "scotu",
+    "name": "Matteo Scotuzzi",
+    "bio": "",
+    "company": "",
+    "location": "Brescia (Italy)",
+    "blog": "http://matteoscotuzzi.com/",
+    "followers": 93,
+    "public_repos": 45,
+    "top_language": "Lua",
+    "domain": "Software Engineering",
+    "seniority": "junior/unknown",
+    "top_repos": [
+      {
+        "name": "zmk-config",
+        "description": null,
+        "language": null,
+        "stars": 0,
+        "topics": [],
+        "updated_at": "2025-12-28T10:06:19Z"
+      },
+      {
+        "name": "nvim-config",
+        "description": "nvim, uses lazygit as I get up to date with what happened in vim in the last 10 years...",
+        "language": "Lua",
+        "stars": 0,
+        "topics": [],
+        "updated_at": "2025-09-28T20:35:20Z"
+      },
+      {
+        "name": "local-domains-proxy",
+        "description": "A docker compose starting point useful to run multiple webservices in local, all with https, on their own local domain instead of juggling ports",
+        "language": null,
+        "stars": 0,
+        "topics": [],
+        "updated_at": "2025-03-10T21:54:46Z"
+      }
+    ],
+    "total_stars": 0,
+    "activity": {
+      "recent_pushes": 0,
+      "recent_prs": 0,
+      "recent_issues": 0,
+      "repos_recently_active": []
+    },
+    "topics": []
+  },
+  {
+    "source": "github",
+    "username": "shenoudab",
+    "name": "Shenouda Bertel",
+    "bio": "Passionate Product Mindset, Product Manager, Entrepreneur & Developer .. Thinking for Clarity of Thoughts ",
+    "company": "mobiThought",
+    "location": "Germany",
+    "blog": "shenoudabertel.net",
+    "followers": 66,
+    "public_repos": 30,
+    "top_language": "JavaScript",
+    "domain": "Frontend/Fullstack",
+    "seniority": "junior/unknown",
+    "top_repos": [
+      {
+        "name": "docs",
+        "description": null,
+        "language": "MDX",
+        "stars": 0,
+        "topics": [],
+        "updated_at": "2025-11-05T11:58:46Z"
+      },
+      {
+        "name": "reactnd-flashcards",
+        "description": "Flashcards Project - Udacity's React Nanodegree - 3rd Project using ReactNative",
+        "language": "JavaScript",
+        "stars": 0,
+        "topics": [],
+        "updated_at": "2018-05-27T18:39:37Z"
+      },
+      {
+        "name": "reactnd-readable",
+        "description": "My Readable Project - Udacity's React Nanodegree - 2nd Project using Redux and React",
+        "language": "JavaScript",
+        "stars": 0,
+        "topics": [],
+        "updated_at": "2018-03-13T16:19:57Z"
+      }
+    ],
+    "total_stars": 6,
+    "activity": {
+      "recent_pushes": 0,
+      "recent_prs": 0,
+      "recent_issues": 0,
+      "repos_recently_active": [
+        "pm-skills",
+        "testing-business-ideas-with-claude",
+        "skills"
+      ]
+    },
+    "topics": []
+  },
+  {
+    "source": "github",
+    "username": "cbartlett",
+    "name": "Colin Bartlett",
+    "bio": "Entrepreneur, nerd herder, and bit pusher. ",
+    "company": "Co-Founder, @statusgator",
+    "location": "New York, NY, USA",
+    "blog": "https://colinabartlett.com",
+    "followers": 134,
+    "public_repos": 180,
+    "top_language": "Ruby",
+    "domain": "Software Engineering",
+    "seniority": "mid",
+    "top_repos": [
+      {
+        "name": "bugsnag-extract",
+        "description": "Extracts error data from Bugsnag to a CSV",
+        "language": "Ruby",
+        "stars": 3,
+        "topics": [],
+        "updated_at": "2024-01-11T15:02:58Z"
+      },
+      {
+        "name": "dotfiles",
+        "description": null,
+        "language": "Shell",
+        "stars": 1,
+        "topics": [],
+        "updated_at": "2023-03-08T04:47:16Z"
+      },
+      {
+        "name": "cbartlett",
+        "description": "My profile README",
+        "language": null,
+        "stars": 1,
+        "topics": [],
+        "updated_at": "2023-03-08T04:47:17Z"
+      }
+    ],
+    "total_stars": 5,
+    "activity": {
+      "recent_pushes": 1,
+      "recent_prs": 0,
+      "recent_issues": 0,
+      "repos_recently_active": [
+        "claude-pilot",
+        "pilot-shell",
+        "colinabartlett.com",
+        "cli",
+        "synode-council-of-ai-agents"
+      ]
+    },
+    "topics": []
+  },
+  {
+    "source": "github",
+    "username": "brianleroux",
+    "name": "Brian LeRoux",
+    "bio": "helping build @sanity-io \u2728 ",
+    "company": "https://webdev.rip",
+    "location": "Canada",
+    "blog": "",
+    "followers": 1897,
+    "public_repos": 386,
+    "top_language": "JavaScript",
+    "domain": "Frontend/Fullstack",
+    "seniority": "senior",
+    "top_repos": [
+      {
+        "name": "arc-plugin-disco",
+        "description": "experiment/prototype for using S3 and/or DDB for runtime resource discovery",
+        "language": "JavaScript",
+        "stars": 0,
+        "topics": [],
+        "updated_at": "2026-02-27T01:06:37Z"
+      },
+      {
+        "name": "arc-plugin-workflow",
+        "description": "aws lambda durable function support for architect",
+        "language": "JavaScript",
+        "stars": 0,
+        "topics": [],
+        "updated_at": "2025-12-19T21:16:24Z"
+      },
+      {
+        "name": "arc-example-wss-w-ben",
+        "description": "wip!",
+        "language": "JavaScript",
+        "stars": 0,
+        "topics": [],
+        "updated_at": "2025-04-04T18:44:36Z"
+      }
+    ],
+    "total_stars": 8,
+    "activity": {
+      "recent_pushes": 3,
+      "recent_prs": 1,
+      "recent_issues": 0,
+      "repos_recently_active": [
+        "agent-toolkit",
+        "arc-plugin-disco"
+      ]
+    },
+    "topics": [
+      "serverless",
+      "blog",
+      "cloudfront",
+      "aws",
+      "webcomponents",
+      "lambda",
+      "websockets",
+      "route53",
+      "ssr",
+      "apigateway"
+    ]
+  },
+  {
+    "source": "github",
+    "username": "andrew",
+    "name": "Andrew Nesbitt",
+    "bio": "Working on mapping the world of open source software @ecosyste-ms  and empowering developers with @octobox ",
+    "company": "ecosyste-ms and @octobox ",
+    "location": "Bristol, UK",
+    "blog": "https://nesbitt.io",
+    "followers": 3492,
+    "public_repos": 166,
+    "top_language": "PLpgSQL",
+    "domain": "Software Engineering",
+    "seniority": "senior",
+    "top_repos": [
+      {
+        "name": "omni_git",
+        "description": "A PostgreSQL extension that stores git repositories in database tables and serves the git smart HTTP protocol, turning Postgres into a git remote.",
+        "language": "PLpgSQL",
+        "stars": 5,
+        "topics": [],
+        "updated_at": "2026-03-14T20:01:02Z"
+      },
+      {
+        "name": "foss-backstage",
+        "description": "Is InnerSource Commons good for open source?",
+        "language": "Ruby",
+        "stars": 2,
+        "topics": [],
+        "updated_at": "2026-03-18T15:53:09Z"
+      },
+      {
+        "name": "gitlocal",
+        "description": "A pre-commit hook for .gitlocal marked files",
+        "language": "Shell",
+        "stars": 3,
+        "topics": [
+          "git",
+          "gitlocal",
+          "pre-commit",
+          "pre-commit-hook"
+        ],
+        "updated_at": "2026-03-09T05:20:51Z"
+      }
+    ],
+    "total_stars": 91,
+    "activity": {
+      "recent_pushes": 20,
+      "recent_prs": 3,
+      "recent_issues": 1,
+      "repos_recently_active": [
+        "proxy",
+        "octobox",
+        "ost",
+        "radar",
+        "dependabot"
+      ]
+    },
+    "topics": [
+      "gitlocal",
+      "agent-skills",
+      "software-heritage",
+      "pre-commit",
+      "swhid",
+      "package-management",
+      "git",
+      "dependency-management",
+      "claude-code",
+      "skill"
+    ]
+  },
+  {
+    "source": "github",
+    "username": "rapind",
+    "name": "Dave Rapin",
+    "bio": "",
+    "company": "Founder at Curling I/O",
+    "location": "Ayr, ON, Canada",
+    "blog": "http://curling.io",
+    "followers": 62,
+    "public_repos": 60,
+    "top_language": "Elm",
+    "domain": "Software Engineering",
+    "seniority": "junior/unknown",
+    "top_repos": [
+      {
+        "name": "elm-datalists-playground",
+        "description": "This is a playground to compare the performance of large numbers of inputs backed by datalist versus selects with embedded options lazily rendered in Elm.",
+        "language": "Elm",
+        "stars": 0,
+        "topics": [],
+        "updated_at": "2019-09-07T12:03:13Z"
+      },
+      {
+        "name": "elm-guide-playthru",
+        "description": "Playing through the Elm Guide Exercises",
+        "language": "Elm",
+        "stars": 0,
+        "topics": [],
+        "updated_at": "2018-12-20T16:41:39Z"
+      },
+      {
+        "name": "tab-test",
+        "description": null,
+        "language": "JavaScript",
+        "stars": 0,
+        "topics": [],
+        "updated_at": "2018-09-18T03:01:33Z"
+      }
+    ],
+    "total_stars": 0,
+    "activity": {
+      "recent_pushes": 23,
+      "recent_prs": 0,
+      "recent_issues": 4,
+      "repos_recently_active": [
+        "glinter"
+      ]
+    },
+    "topics": []
+  },
+  {
+    "source": "github",
+    "username": "sverrejoh",
+    "name": "Sverre Johansen",
+    "bio": "",
+    "company": "Microsoft",
+    "location": "Oslo, Norway",
+    "blog": "http://sverrejoh.org",
+    "followers": 187,
+    "public_repos": 86,
+    "top_language": "Shell",
+    "domain": "Software Engineering",
+    "seniority": "mid",
+    "top_repos": [
+      {
+        "name": "ado-tui",
+        "description": "A world-class TUI for Azure DevOps, built with Rust and Ratatui",
+        "language": "Rust",
+        "stars": 0,
+        "topics": [],
+        "updated_at": "2026-02-09T13:45:02Z"
+      },
+      {
+        "name": "isolated-declarations-codefix",
+        "description": null,
+        "language": "TypeScript",
+        "stars": 0,
+        "topics": [],
+        "updated_at": "2026-03-06T19:08:19Z"
+      },
+      {
+        "name": "spillklokke",
+        "description": "Colorful countdown timer for children",
+        "language": "HTML",
+        "stars": 0,
+        "topics": [],
+        "updated_at": "2025-11-24T22:12:04Z"
+      }
+    ],
+    "total_stars": 0,
+    "activity": {
+      "recent_pushes": 10,
+      "recent_prs": 3,
+      "recent_issues": 1,
+      "repos_recently_active": [
+        "isolated-declarations-codefix",
+        "rootshell",
+        "rnx-kit",
+        "oxc"
+      ]
+    },
+    "topics": []
+  },
+  {
+    "source": "github",
+    "username": "sprsquish",
+    "name": "Jeff Smick",
+    "bio": "",
+    "company": "supabase",
+    "location": "California",
+    "blog": "",
+    "followers": 208,
+    "public_repos": 8,
+    "top_language": "Go",
+    "domain": "Software Engineering",
+    "seniority": "mid",
+    "top_repos": [
+      {
+        "name": "yt-dl",
+        "description": null,
+        "language": "Go",
+        "stars": 0,
+        "topics": [],
+        "updated_at": "2024-07-11T03:58:36Z"
+      },
+      {
+        "name": "house-metrics",
+        "description": "A metrics bridge between home IoT and InfluxDB",
+        "language": "Go",
+        "stars": 3,
+        "topics": [],
+        "updated_at": "2025-12-19T15:41:11Z"
+      },
+      {
+        "name": "crypt--xxtea",
+        "description": "Tiny Encryption Algorithm in pure Ruby",
+        "language": "Ruby",
+        "stars": 10,
+        "topics": [],
+        "updated_at": "2024-05-25T21:23:10Z"
+      }
+    ],
+    "total_stars": 13,
+    "activity": {
+      "recent_pushes": 2,
+      "recent_prs": 1,
+      "recent_issues": 1,
+      "repos_recently_active": [
+        "docs",
+        "pulumi",
+        "pulumi-kubernetes-operator"
+      ]
+    },
+    "topics": []
+  },
+  {
+    "source": "github",
+    "username": "pius",
+    "name": "Pius Uzamere",
+    "bio": "\ud83e\uddff",
+    "company": "",
+    "location": "San Francisco, CA",
+    "blog": "",
+    "followers": 99,
+    "public_repos": 86,
+    "top_language": "Lean",
+    "domain": "Software Engineering",
+    "seniority": "junior/unknown",
+    "top_repos": [
+      {
+        "name": "solana-features-test",
+        "description": null,
+        "language": null,
+        "stars": 0,
+        "topics": [],
+        "updated_at": "2022-04-05T19:50:31Z"
+      },
+      {
+        "name": "lean4-codespaces-template",
+        "description": "A simple template for a Lean 4 project in Github Codespaces",
+        "language": "Lean",
+        "stars": 1,
+        "topics": [],
+        "updated_at": "2025-05-13T20:44:10Z"
+      },
+      {
+        "name": "ringo",
+        "description": "Putting the Social back in Social Networking",
+        "language": "HTML",
+        "stars": 0,
+        "topics": [],
+        "updated_at": "2017-01-20T17:41:35Z"
+      }
+    ],
+    "total_stars": 1,
+    "activity": {
+      "recent_pushes": 0,
+      "recent_prs": 0,
+      "recent_issues": 0,
+      "repos_recently_active": []
+    },
+    "topics": []
+  },
+  {
+    "source": "github",
+    "username": "therubymug",
+    "name": "Rogelio J. Samour",
+    "bio": "Human. Programmer. Alumni: @hashrocket, @goldstar.",
+    "company": "",
+    "location": "Portland, Oregon",
+    "blog": "",
+    "followers": 138,
+    "public_repos": 22,
+    "top_language": "CSS",
+    "domain": "Frontend/Fullstack",
+    "seniority": "mid",
+    "top_repos": [
+      {
+        "name": "cromley",
+        "description": "A collection of Dockerfiles.",
+        "language": null,
+        "stars": 0,
+        "topics": [],
+        "updated_at": "2019-03-25T22:31:46Z"
+      },
+      {
+        "name": "therubymug.github.io",
+        "description": null,
+        "language": "CSS",
+        "stars": 0,
+        "topics": [],
+        "updated_at": "2015-09-05T00:27:36Z"
+      }
+    ],
+    "total_stars": 0,
+    "activity": {
+      "recent_pushes": 0,
+      "recent_prs": 0,
+      "recent_issues": 0,
+      "repos_recently_active": []
+    },
+    "topics": []
+  },
+  {
+    "source": "github",
+    "username": "crafterm",
+    "name": "Marcus Crafter",
+    "bio": "",
+    "company": "http://redartisan.com",
+    "location": "Melbourne, Australia",
+    "blog": "http://redartisan.com/blog",
+    "followers": 210,
+    "public_repos": 26,
+    "top_language": "Swift",
+    "domain": "Software Engineering",
+    "seniority": "mid",
+    "top_repos": [
+      {
+        "name": "swiftui-app-switcher",
+        "description": "Experimental SwiftUI build of the iOS app switcher",
+        "language": "Swift",
+        "stars": 67,
+        "topics": [],
+        "updated_at": "2025-04-22T08:50:59Z"
+      },
+      {
+        "name": "puppet-reveal",
+        "description": "Install Reveal via Boxen",
+        "language": "Ruby",
+        "stars": 0,
+        "topics": [],
+        "updated_at": "2013-12-22T11:04:12Z"
+      }
+    ],
+    "total_stars": 67,
+    "activity": {
+      "recent_pushes": 0,
+      "recent_prs": 0,
+      "recent_issues": 0,
+      "repos_recently_active": []
+    },
+    "topics": []
+  },
+  {
+    "source": "github",
+    "username": "auser",
+    "name": "Ari",
+    "bio": "technologist, bitmover, cybersecurity, ai/ml",
+    "company": "",
+    "location": "Mountain View, CA",
+    "blog": "https://ari.io",
+    "followers": 1064,
+    "public_repos": 425,
+    "top_language": "Rust",
+    "domain": "Infrastructure/DevOps",
+    "seniority": "senior",
+    "top_repos": [
+      {
+        "name": "workflow-graph",
+        "description": null,
+        "language": "Rust",
+        "stars": 0,
+        "topics": [
+          "ui",
+          "workflow"
+        ],
+        "updated_at": "2026-03-17T20:04:14Z"
+      },
+      {
+        "name": "lexicon-rs",
+        "description": null,
+        "language": "Rust",
+        "stars": 0,
+        "topics": [],
+        "updated_at": "2026-03-16T17:06:55Z"
+      },
+      {
+        "name": "archon",
+        "description": null,
+        "language": "Rust",
+        "stars": 0,
+        "topics": [],
+        "updated_at": "2026-03-09T23:45:21Z"
+      }
+    ],
+    "total_stars": 3,
+    "activity": {
+      "recent_pushes": 25,
+      "recent_prs": 0,
+      "recent_issues": 0,
+      "repos_recently_active": [
+        "modly",
+        "agentzero",
+        "OpenOats",
+        "skills",
+        "workflow-graph"
+      ]
+    },
+    "topics": [
+      "workflow",
+      "ui"
+    ]
+  },
+  {
+    "source": "github",
+    "username": "jarib",
+    "name": "Jari Bakken",
+    "bio": "Journalism, code, music ",
+    "company": "jarib",
+    "location": "Oslo, Norway",
+    "blog": "",
+    "followers": 366,
+    "public_repos": 135,
+    "top_language": "JavaScript",
+    "domain": "Frontend/Fullstack",
+    "seniority": "mid",
+    "top_repos": [
+      {
+        "name": "pxweb-mcp",
+        "description": null,
+        "language": "JavaScript",
+        "stars": 0,
+        "topics": [],
+        "updated_at": "2026-01-31T19:15:35Z"
+      },
+      {
+        "name": "fhi-nextstrain-downloader",
+        "description": null,
+        "language": "JavaScript",
+        "stars": 0,
+        "topics": [],
+        "updated_at": "2021-12-21T14:41:59Z"
+      }
+    ],
+    "total_stars": 0,
+    "activity": {
+      "recent_pushes": 1,
+      "recent_prs": 0,
+      "recent_issues": 0,
+      "repos_recently_active": [
+        "csvlens",
+        "langextract",
+        "defuddle",
+        "OpenPlanter",
+        "google-drive-sync"
+      ]
+    },
+    "topics": []
+  },
+  {
+    "source": "github",
+    "username": "komapa",
+    "name": "Kiril Angov",
+    "bio": "",
+    "company": "SeatGeek, Inc.",
+    "location": "New York, NY",
+    "blog": "http://komapa.com",
+    "followers": 85,
+    "public_repos": 31,
+    "top_language": "Unknown",
+    "domain": "Software Engineering",
+    "seniority": "junior/unknown",
+    "top_repos": [],
+    "total_stars": 0,
+    "activity": {
+      "recent_pushes": 0,
+      "recent_prs": 0,
+      "recent_issues": 11,
+      "repos_recently_active": [
+        "deadline-cloud-worker-agent",
+        "soci-snapshotter",
+        "goose",
+        "gitcache",
+        "bottlerocket"
+      ]
+    },
+    "topics": []
+  },
+  {
+    "source": "github",
+    "username": "gjnoonan",
+    "name": "Gavin-John Noonan",
+    "bio": "",
+    "company": "",
+    "location": "",
+    "blog": "https://gjnoonan.co.uk",
+    "followers": 0,
+    "public_repos": 31,
+    "top_language": "Unknown",
+    "domain": "Software Engineering",
+    "seniority": "junior/unknown",
+    "top_repos": [],
+    "total_stars": 0,
+    "activity": {
+      "recent_pushes": 0,
+      "recent_prs": 0,
+      "recent_issues": 0,
+      "repos_recently_active": []
+    },
+    "topics": []
+  },
+  {
+    "source": "github",
+    "username": "malkomalko",
+    "name": "Robert Malko",
+    "bio": "Innovation @ MGM Resorts International",
+    "company": "Doximity",
+    "location": "Atlanta, GA",
+    "blog": "",
+    "followers": 179,
+    "public_repos": 144,
+    "top_language": "Svelte",
+    "domain": "Software Engineering",
+    "seniority": "mid",
+    "top_repos": [
+      {
+        "name": "dotfiles",
+        "description": null,
+        "language": null,
+        "stars": 0,
+        "topics": [],
+        "updated_at": "2021-10-27T12:45:40Z"
+      },
+      {
+        "name": "pivotal-tracker-hub",
+        "description": null,
+        "language": "Svelte",
+        "stars": 0,
+        "topics": [],
+        "updated_at": "2021-10-07T17:32:51Z"
+      }
+    ],
+    "total_stars": 0,
+    "activity": {
+      "recent_pushes": 0,
+      "recent_prs": 0,
+      "recent_issues": 0,
+      "repos_recently_active": []
+    },
+    "topics": []
+  },
+  {
+    "source": "github",
+    "username": "peleteiro",
+    "name": "Jose Peleteiro",
+    "bio": "Someone who has worked long enough to stop giving himself fancy titles.",
+    "company": "",
+    "location": "Earth",
+    "blog": "https://peleteiro.net",
+    "followers": 235,
+    "public_repos": 4,
+    "top_language": "Go",
+    "domain": "Software Engineering",
+    "seniority": "mid",
+    "top_repos": [
+      {
+        "name": "redirect-server",
+        "description": "Redirects every request to https and to root or www subdomain.",
+        "language": "Go",
+        "stars": 1,
+        "topics": [],
+        "updated_at": "2019-05-14T09:06:56Z"
+      },
+      {
+        "name": "site",
+        "description": "Meu site",
+        "language": "Astro",
+        "stars": 0,
+        "topics": [],
+        "updated_at": "2026-02-21T03:01:28Z"
+      },
+      {
+        "name": "dotfiles",
+        "description": null,
+        "language": "Shell",
+        "stars": 4,
+        "topics": [],
+        "updated_at": "2026-03-08T19:53:42Z"
+      }
+    ],
+    "total_stars": 5,
+    "activity": {
+      "recent_pushes": 6,
+      "recent_prs": 0,
+      "recent_issues": 0,
+      "repos_recently_active": [
+        "site",
+        "dotfiles",
+        "gstack",
+        "xyflow",
+        "agency-agents"
+      ]
+    },
+    "topics": []
+  },
+  {
+    "source": "github",
+    "username": "mountain",
+    "name": "Mingli Yuan",
+    "bio": "Independent Researcher",
+    "company": "",
+    "location": "Earth",
+    "blog": "https://onecorner.org",
+    "followers": 389,
+    "public_repos": 107,
+    "top_language": "Python",
+    "domain": "Software Engineering",
+    "seniority": "mid",
+    "top_repos": [
+      {
+        "name": "aeg-ad",
+        "description": "AEG-based AD and neural network framework",
+        "language": "Python",
+        "stars": 0,
+        "topics": [],
+        "updated_at": "2026-03-02T01:36:41Z"
+      },
+      {
+        "name": "chinese-calligraphy",
+        "description": "Chinese calligraphy",
+        "language": "Python",
+        "stars": 2,
+        "topics": [],
+        "updated_at": "2026-03-05T08:57:29Z"
+      },
+      {
+        "name": "yedu",
+        "description": "\u591c\u8bfb",
+        "language": "TeX",
+        "stars": 0,
+        "topics": [],
+        "updated_at": "2025-12-21T04:07:22Z"
+      }
+    ],
+    "total_stars": 10,
+    "activity": {
+      "recent_pushes": 15,
+      "recent_prs": 2,
+      "recent_issues": 0,
+      "repos_recently_active": [
+        "autoresearch-macos-hrm",
+        "aeg-paper",
+        "rossby-vis",
+        "notesnirp",
+        "rossby"
+      ]
+    },
+    "topics": [
+      "climate-model",
+      "climate",
+      "scifi",
+      "gcm"
+    ]
+  },
+  {
+    "source": "github",
+    "username": "mmmurf",
+    "name": "Matt Murphy",
+    "bio": "",
+    "company": "",
+    "location": "San Francisco, CA",
+    "blog": "most of my new code is on bitbucket",
+    "followers": 84,
+    "public_repos": 33,
+    "top_language": "Unknown",
+    "domain": "Software Engineering",
+    "seniority": "junior/unknown",
+    "top_repos": [],
+    "total_stars": 0,
+    "activity": {
+      "recent_pushes": 0,
+      "recent_prs": 0,
+      "recent_issues": 0,
+      "repos_recently_active": [
+        "6cy",
+        "BarraCUDA",
+        "amradio",
+        "agent-swarm",
+        "dispatch"
+      ]
+    },
+    "topics": []
+  },
+  {
+    "source": "github",
+    "username": "codeslinger",
+    "name": "Toby DiPasquale",
+    "bio": "",
+    "company": "",
+    "location": "",
+    "blog": "http://cbcg.net/",
+    "followers": 101,
+    "public_repos": 58,
+    "top_language": "HTML",
+    "domain": "Software Engineering",
+    "seniority": "mid",
+    "top_repos": [
+      {
+        "name": "cbcg.net",
+        "description": null,
+        "language": "HTML",
+        "stars": 0,
+        "topics": [],
+        "updated_at": "2025-01-18T20:00:41Z"
+      },
+      {
+        "name": "byodb",
+        "description": null,
+        "language": null,
+        "stars": 0,
+        "topics": [],
+        "updated_at": "2024-11-29T17:13:50Z"
+      },
+      {
+        "name": "suffrage",
+        "description": "Simple and good voting for small groups",
+        "language": null,
+        "stars": 0,
+        "topics": [],
+        "updated_at": "2022-08-06T16:50:05Z"
+      }
+    ],
+    "total_stars": 0,
+    "activity": {
+      "recent_pushes": 1,
+      "recent_prs": 0,
+      "recent_issues": 0,
+      "repos_recently_active": [
+        "Win11Debloat",
+        "teslamate",
+        "Pongo",
+        "AV-Chaos-Monkey",
+        "v2"
+      ]
+    },
+    "topics": []
+  },
+  {
+    "source": "github",
+    "username": "amiroff",
+    "name": "Metin Emiro\u011flu",
+    "bio": "Software craftsman enjoying developing webapps, riding a bike and playing retro games. Lead solution architect @akinon",
+    "company": "Akinon",
+    "location": "Istanbul",
+    "blog": "www.amiroff.dev",
+    "followers": 124,
+    "public_repos": 23,
+    "top_language": "JavaScript",
+    "domain": "Frontend/Fullstack",
+    "seniority": "mid",
+    "top_repos": [
+      {
+        "name": "NextBook",
+        "description": "NextBook is quick and easy way to build technical books or documentation with markdown that run blazingly fast.",
+        "language": "JavaScript",
+        "stars": 242,
+        "topics": [
+          "buid-technical-books",
+          "documentation-generator",
+          "documentation-tool",
+          "gitbook",
+          "lighthouse-score",
+          "mdx",
+          "nextbook",
+          "nextjs",
+          "react",
+          "seo"
+        ],
+        "updated_at": "2025-10-31T20:58:23Z"
+      },
+      {
+        "name": "ReactSyntaxHighlighterExample",
+        "description": "Created with CodeSandbox",
+        "language": "JavaScript",
+        "stars": 2,
+        "topics": [],
+        "updated_at": "2023-11-30T02:17:00Z"
+      },
+      {
+        "name": "minimal-django-example",
+        "description": "A minimal Hello World example using Django, in my opinion, the most productive, intuitive and developer-friendly web framework.",
+        "language": "Python",
+        "stars": 3,
+        "topics": [
+          "django",
+          "minimal"
+        ],
+        "updated_at": "2024-08-31T01:13:22Z"
+      }
+    ],
+    "total_stars": 247,
+    "activity": {
+      "recent_pushes": 0,
+      "recent_prs": 0,
+      "recent_issues": 0,
+      "repos_recently_active": []
+    },
+    "topics": [
+      "minimal",
+      "mdx",
+      "lighthouse-score",
+      "documentation-tool",
+      "gitbook",
+      "django",
+      "nextjs",
+      "documentation-generator",
+      "react",
+      "buid-technical-books"
+    ]
+  },
+  {
+    "source": "github",
+    "username": "constantine-nikolaou",
+    "name": "Constantine Nikolaou",
+    "bio": "Solutions Architect. Startups. Ruby, Python & GoLang. Passionate about communities and the Open Source movement: @mena-devs",
+    "company": "Booking.com",
+    "location": "Amsterdam, Netherlands",
+    "blog": "https://cnikolaou.com",
+    "followers": 113,
+    "public_repos": 39,
+    "top_language": "CSS",
+    "domain": "Frontend/Fullstack",
+    "seniority": "mid",
+    "top_repos": [
+      {
+        "name": "constantine-nikolaou",
+        "description": null,
+        "language": null,
+        "stars": 0,
+        "topics": [],
+        "updated_at": "2020-07-04T14:07:02Z"
+      },
+      {
+        "name": "images_for_testing",
+        "description": null,
+        "language": null,
+        "stars": 0,
+        "topics": [],
+        "updated_at": "2020-04-07T13:31:33Z"
+      },
+      {
+        "name": "cnikolaou.github.io",
+        "description": "Constantine Nikolaou - Personal Website",
+        "language": "CSS",
+        "stars": 0,
+        "topics": [
+          "cnikolaou",
+          "jekyll",
+          "markdown",
+          "website"
+        ],
+        "updated_at": "2020-08-28T15:55:03Z"
+      }
+    ],
+    "total_stars": 0,
+    "activity": {
+      "recent_pushes": 0,
+      "recent_prs": 0,
+      "recent_issues": 0,
+      "repos_recently_active": []
+    },
+    "topics": [
+      "jekyll",
+      "website",
+      "markdown",
+      "cnikolaou"
+    ]
+  },
+  {
+    "source": "github",
+    "username": "jonuts",
+    "name": "jonah honeyman",
+    "bio": "",
+    "company": "",
+    "location": "Israel",
+    "blog": "",
+    "followers": 32,
+    "public_repos": 42,
+    "top_language": "Ruby",
+    "domain": "Software Engineering",
+    "seniority": "junior/unknown",
+    "top_repos": [
+      {
+        "name": "schemer",
+        "description": "Build and parse JSON schemas with a delightful ruby API",
+        "language": "Ruby",
+        "stars": 0,
+        "topics": [
+          "json-schema",
+          "json-schema-generator",
+          "ruby"
+        ],
+        "updated_at": "2018-02-27T20:05:52Z"
+      },
+      {
+        "name": "sendinc",
+        "description": "Ruby wrapper for Sendinc encrypted email service",
+        "language": "Ruby",
+        "stars": 0,
+        "topics": [
+          "email",
+          "encrypted-email",
+          "ruby"
+        ],
+        "updated_at": "2017-03-08T16:39:50Z"
+      },
+      {
+        "name": "rssendy",
+        "description": "Import an RSS feed into sendy.co",
+        "language": "Ruby",
+        "stars": 1,
+        "topics": [],
+        "updated_at": "2025-06-19T14:22:52Z"
+      }
+    ],
+    "total_stars": 1,
+    "activity": {
+      "recent_pushes": 0,
+      "recent_prs": 0,
+      "recent_issues": 0,
+      "repos_recently_active": []
+    },
+    "topics": [
+      "email",
+      "encrypted-email",
+      "ruby",
+      "json-schema",
+      "json-schema-generator"
+    ]
+  },
+  {
+    "source": "github",
+    "username": "ktheory",
+    "name": "Aaron Suggs",
+    "bio": "",
+    "company": "",
+    "location": "Chapel Hill, NC",
+    "blog": "https://ktheory.com/",
+    "followers": 147,
+    "public_repos": 136,
+    "top_language": "TypeScript",
+    "domain": "Software Engineering",
+    "seniority": "mid",
+    "top_repos": [
+      {
+        "name": "eventbridge-workshop",
+        "description": null,
+        "language": "TypeScript",
+        "stars": 0,
+        "topics": [],
+        "updated_at": "2022-07-14T15:36:08Z"
+      }
+    ],
+    "total_stars": 0,
+    "activity": {
+      "recent_pushes": 0,
+      "recent_prs": 0,
+      "recent_issues": 0,
+      "repos_recently_active": [
+        "f3-nation"
+      ]
+    },
+    "topics": []
+  },
+  {
+    "source": "github",
+    "username": "sunfmin",
+    "name": "Felix Sun",
+    "bio": "WeChat: sunfmin",
+    "company": "The Plant",
+    "location": "Hangzhou",
+    "blog": "http://sunfmin.com",
+    "followers": 245,
+    "public_repos": 177,
+    "top_language": "Shell",
+    "domain": "Software Engineering",
+    "seniority": "mid",
+    "top_repos": [
+      {
+        "name": "iterative-web-dev",
+        "description": null,
+        "language": null,
+        "stars": 0,
+        "topics": [],
+        "updated_at": "2026-03-17T13:58:14Z"
+      },
+      {
+        "name": "long-running-agents-windsurf",
+        "description": null,
+        "language": null,
+        "stars": 0,
+        "topics": [],
+        "updated_at": "2026-03-16T01:27:12Z"
+      },
+      {
+        "name": "todo-prototype3",
+        "description": null,
+        "language": "Shell",
+        "stars": 0,
+        "topics": [],
+        "updated_at": "2025-12-15T13:04:41Z"
+      }
+    ],
+    "total_stars": 0,
+    "activity": {
+      "recent_pushes": 20,
+      "recent_prs": 6,
+      "recent_issues": 0,
+      "repos_recently_active": [
+        "iterative-web-dev",
+        "iterative-dev"
+      ]
+    },
+    "topics": []
+  },
+  {
+    "source": "github",
+    "username": "ludwig",
+    "name": "Luis Armendariz",
+    "bio": "\u521d\u5fc3\u8005\u306e\u5fc3",
+    "company": "",
+    "location": "",
+    "blog": "",
+    "followers": 135,
+    "public_repos": 39,
+    "top_language": "Python",
+    "domain": "Software Engineering",
+    "seniority": "mid",
+    "top_repos": [
+      {
+        "name": "nvim-config",
+        "description": null,
+        "language": null,
+        "stars": 0,
+        "topics": [],
+        "updated_at": "2025-01-21T19:17:36Z"
+      },
+      {
+        "name": "homebrew-neverland",
+        "description": null,
+        "language": "Ruby",
+        "stars": 0,
+        "topics": [],
+        "updated_at": "2024-08-19T05:05:53Z"
+      },
+      {
+        "name": "sleep.py",
+        "description": "Track your sleep with the Google Calendar API",
+        "language": "Python",
+        "stars": 0,
+        "topics": [],
+        "updated_at": "2023-12-26T23:49:25Z"
+      }
+    ],
+    "total_stars": 0,
+    "activity": {
+      "recent_pushes": 4,
+      "recent_prs": 0,
+      "recent_issues": 0,
+      "repos_recently_active": [
+        "samples",
+        "tools",
+        "NemoClaw",
+        "ralph-orchestrator",
+        "tower-diff-merge-vscode"
+      ]
+    },
+    "topics": []
+  },
+  {
+    "source": "github",
+    "username": "defunkt",
+    "name": "Chris Wanstrath",
+    "bio": "\ud83c\udf54",
+    "company": "",
+    "location": "",
+    "blog": "http://chriswanstrath.com/",
+    "followers": 22653,
+    "public_repos": 107,
+    "top_language": "CoffeeScript",
+    "domain": "Software Engineering",
+    "seniority": "principal/staff",
+    "top_repos": [
+      {
+        "name": "Zen",
+        "description": "Distraction free writing for Atom.",
+        "language": "CoffeeScript",
+        "stars": 192,
+        "topics": [],
+        "updated_at": "2026-02-03T08:00:53Z"
+      },
+      {
+        "name": "redis-namespace",
+        "description": "Moved to resque/redis-namespace",
+        "language": null,
+        "stars": 5,
+        "topics": [],
+        "updated_at": "2025-07-16T04:15:35Z"
+      }
+    ],
+    "total_stars": 197,
+    "activity": {
+      "recent_pushes": 0,
+      "recent_prs": 0,
+      "recent_issues": 0,
+      "repos_recently_active": []
+    },
+    "topics": []
+  },
+  {
+    "source": "github",
+    "username": "atmos",
+    "name": "Corey Donohoe",
+    "bio": "",
+    "company": "",
+    "location": "GMT +/- 8",
+    "blog": "https://atmos.org",
+    "followers": 1401,
+    "public_repos": 3,
+    "top_language": "JavaScript",
+    "domain": "Frontend/Fullstack",
+    "seniority": "senior",
+    "top_repos": [
+      {
+        "name": "atmos.org",
+        "description": "redirect shit from heroku to github pages",
+        "language": "JavaScript",
+        "stars": 1,
+        "topics": [],
+        "updated_at": "2023-03-10T11:51:00Z"
+      },
+      {
+        "name": "camo",
+        "description": ":lock: an http proxy to route images through SSL",
+        "language": "CoffeeScript",
+        "stars": 1855,
+        "topics": [],
+        "updated_at": "2026-03-17T17:57:37Z"
+      },
+      {
+        "name": "atmos.github.io",
+        "description": null,
+        "language": "HTML",
+        "stars": 34,
+        "topics": [],
+        "updated_at": "2026-02-17T14:49:45Z"
+      }
+    ],
+    "total_stars": 1890,
+    "activity": {
+      "recent_pushes": 2,
+      "recent_prs": 1,
+      "recent_issues": 0,
+      "repos_recently_active": [
+        "atmos.github.io"
+      ]
+    },
+    "topics": []
+  },
+  {
+    "source": "github",
+    "username": "peterc",
+    "name": "Peter Cooper",
+    "bio": "",
+    "company": "realCooperpress ",
+    "location": "United Kingdom",
+    "blog": "https://twitter.com/cooperx86",
+    "followers": 744,
+    "public_repos": 55,
+    "top_language": "Ruby",
+    "domain": "Software Engineering",
+    "seniority": "senior",
+    "top_repos": [
+      {
+        "name": "yellownote",
+        "description": "Classic Mac-style sticky note for macOS",
+        "language": "Swift",
+        "stars": 0,
+        "topics": [
+          "macclassic",
+          "macos",
+          "stickies",
+          "sticky-notes",
+          "swift",
+          "system7"
+        ],
+        "updated_at": "2026-03-13T19:04:59Z"
+      },
+      {
+        "name": "pure_jpeg",
+        "description": "Pure Ruby JPEG encoder and decoder with no native dependencies",
+        "language": "Ruby",
+        "stars": 16,
+        "topics": [
+          "graphics",
+          "jpeg",
+          "jpeg-encoder",
+          "ruby"
+        ],
+        "updated_at": "2026-03-15T21:17:53Z"
+      },
+      {
+        "name": "planetruby",
+        "description": "Planet Ruby - The last month from the top Ruby blogs",
+        "language": "Ruby",
+        "stars": 13,
+        "topics": [],
+        "updated_at": "2026-03-04T18:42:17Z"
+      }
+    ],
+    "total_stars": 54,
+    "activity": {
+      "recent_pushes": 26,
+      "recent_prs": 0,
+      "recent_issues": 0,
+      "repos_recently_active": [
+        "driftwm",
+        "pure_jpeg",
+        "engblogs",
+        "yellownote"
+      ]
+    },
+    "topics": [
+      "macos",
+      "sticky-notes",
+      "swift",
+      "jpeg-encoder",
+      "macclassic",
+      "jpeg",
+      "ruby",
+      "graphics",
+      "system7",
+      "stickies"
+    ]
+  },
+  {
+    "source": "github",
+    "username": "ELLIOTTCABLE",
+    "name": "ELLIOTTCABLE",
+    "bio": "{PL,Q}T. Accidental creator of @Paws.",
+    "company": "Ahrefs",
+    "location": "Chicago, IL",
+    "blog": "http://ell.io/tt",
+    "followers": 478,
+    "public_repos": 256,
+    "top_language": "Rust",
+    "domain": "Infrastructure/DevOps",
+    "seniority": "mid",
+    "top_repos": [
+      {
+        "name": "twag",
+        "description": null,
+        "language": "Rust",
+        "stars": 1,
+        "topics": [],
+        "updated_at": "2025-08-08T01:18:01Z"
+      }
+    ],
+    "total_stars": 1,
+    "activity": {
+      "recent_pushes": 0,
+      "recent_prs": 0,
+      "recent_issues": 0,
+      "repos_recently_active": [
+        "koreader",
+        "acsm-calibre-plugin",
+        "readest",
+        "factorio-Inverted-Quality"
+      ]
+    },
+    "topics": []
+  },
+  {
+    "source": "github",
+    "username": "jseifer",
+    "name": "Jason Seifer",
+    "bio": "",
+    "company": "Doximity",
+    "location": "Orlando, FL",
+    "blog": "http://www.jasonseifer.com",
+    "followers": 248,
+    "public_repos": 15,
+    "top_language": "JavaScript",
+    "domain": "Frontend/Fullstack",
+    "seniority": "mid",
+    "top_repos": [
+      {
+        "name": "rails-select2-example",
+        "description": null,
+        "language": "JavaScript",
+        "stars": 15,
+        "topics": [],
+        "updated_at": "2023-08-04T10:53:53Z"
+      },
+      {
+        "name": "dotvim",
+        "description": "My vim config",
+        "language": "VimL",
+        "stars": 4,
+        "topics": [],
+        "updated_at": "2015-11-11T00:24:10Z"
+      }
+    ],
+    "total_stars": 19,
+    "activity": {
+      "recent_pushes": 0,
+      "recent_prs": 0,
+      "recent_issues": 0,
+      "repos_recently_active": []
+    },
+    "topics": []
+  },
+  {
+    "source": "github",
+    "username": "olleolleolle",
+    "name": "Olle Jonsson",
+    "bio": "",
+    "company": "Auctionet \u2728 ",
+    "location": "sunny Malm\u00f6 in Sweden",
+    "blog": "http://ollehost.dk/",
+    "followers": 405,
+    "public_repos": 1596,
+    "top_language": "Unknown",
+    "domain": "Software Engineering",
+    "seniority": "mid",
+    "top_repos": [],
+    "total_stars": 0,
+    "activity": {
+      "recent_pushes": 10,
+      "recent_prs": 3,
+      "recent_issues": 1,
+      "repos_recently_active": [
+        "ex-remit",
+        "net-http",
+        "test-prof",
+        "faraday-http",
+        "simple_xlsx_reader"
+      ]
+    },
+    "topics": []
+  },
+  {
+    "source": "github",
+    "username": "edward",
+    "name": "Edward Ocampo-Gooding",
+    "bio": "",
+    "company": "feenk",
+    "location": "Ottawa, Ontario, Canada",
+    "blog": "",
+    "followers": 350,
+    "public_repos": 124,
+    "top_language": "Smalltalk",
+    "domain": "Software Engineering",
+    "seniority": "mid",
+    "top_repos": [
+      {
+        "name": "hello-world-javascript-action",
+        "description": null,
+        "language": "JavaScript",
+        "stars": 0,
+        "topics": [],
+        "updated_at": "2023-03-29T20:44:53Z"
+      },
+      {
+        "name": "learningGitHubActions",
+        "description": "Just an example repository to learn GitHub Actions in \ud83d\ude04",
+        "language": null,
+        "stars": 0,
+        "topics": [],
+        "updated_at": "2023-03-29T14:58:04Z"
+      },
+      {
+        "name": "hubitat-ideas",
+        "description": "Sketches of ideas to learn Glamorous Toolkit through studying Hubitat",
+        "language": "Smalltalk",
+        "stars": 1,
+        "topics": [],
+        "updated_at": "2025-10-10T03:57:49Z"
+      }
+    ],
+    "total_stars": 1,
+    "activity": {
+      "recent_pushes": 0,
+      "recent_prs": 0,
+      "recent_issues": 0,
+      "repos_recently_active": [
+        "puzzle-time-tracker"
+      ]
+    },
+    "topics": []
+  },
+  {
+    "source": "github",
+    "username": "tobi",
+    "name": "Tobias L\u00fctke",
+    "bio": "",
+    "company": "Shopify",
+    "location": "Ottawa, Canada",
+    "blog": "tobi.lutke.com",
+    "followers": 4457,
+    "public_repos": 85,
+    "top_language": "Ruby",
+    "domain": "Software Engineering",
+    "seniority": "senior",
+    "top_repos": [
+      {
+        "name": "pi-gpu-monitor",
+        "description": "Live GPU monitoring widget for pi \u2014 sparkline utilization and memory via nvidia-smi",
+        "language": "TypeScript",
+        "stars": 3,
+        "topics": [],
+        "updated_at": "2026-03-16T05:58:39Z"
+      },
+      {
+        "name": "amux",
+        "description": null,
+        "language": "TypeScript",
+        "stars": 17,
+        "topics": [],
+        "updated_at": "2026-03-18T17:59:19Z"
+      },
+      {
+        "name": "onix",
+        "description": "what if the entire world of gems is available as nixpkgs like thing?",
+        "language": "Ruby",
+        "stars": 8,
+        "topics": [],
+        "updated_at": "2026-03-02T23:18:45Z"
+      }
+    ],
+    "total_stars": 684,
+    "activity": {
+      "recent_pushes": 27,
+      "recent_prs": 3,
+      "recent_issues": 0,
+      "repos_recently_active": [
+        "liquid-il",
+        "string_view",
+        "liquid-spec",
+        "amux"
+      ]
+    },
+    "topics": []
+  },
+  {
+    "source": "github",
+    "username": "melo",
+    "name": "Pedro Melo",
+    "bio": "Early 70's born, long time Perl programmer. Founder of EVOLUI.COM, mail.pt and a couple of others. Married, kids, dogs, the works.",
+    "company": "Ca\u00e7\u00e3o e Melo, Lda",
+    "location": "Figueira da Foz, Portugal",
+    "blog": "http://www.simplicidade.org/",
+    "followers": 299,
+    "public_repos": 219,
+    "top_language": "Dockerfile",
+    "domain": "Software Engineering",
+    "seniority": "mid",
+    "top_repos": [
+      {
+        "name": "session-mgmt-skill",
+        "description": "My personal workflow for multiple parallel coding sessions",
+        "language": "Python",
+        "stars": 0,
+        "topics": [],
+        "updated_at": "2026-03-16T11:49:49Z"
+      },
+      {
+        "name": "vscode-text-xslate",
+        "description": "VSCode Language Extension for the Text::Xslate Kolon language",
+        "language": "TypeScript",
+        "stars": 0,
+        "topics": [],
+        "updated_at": "2025-12-01T07:20:54Z"
+      },
+      {
+        "name": "chat-example",
+        "description": "A peer to peer, WebSocket-based, chat. This is for educational purposes, WIP",
+        "language": "Perl",
+        "stars": 0,
+        "topics": [],
+        "updated_at": "2025-11-23T13:32:43Z"
+      }
+    ],
+    "total_stars": 1,
+    "activity": {
+      "recent_pushes": 8,
+      "recent_prs": 2,
+      "recent_issues": 0,
+      "repos_recently_active": [
+        "session-mgmt-skill",
+        "mojo-redis"
+      ]
+    },
+    "topics": []
+  },
+  {
+    "source": "github",
+    "username": "Sutto",
+    "name": "Darcy Laycock",
+    "bio": "",
+    "company": "Tidy HQ",
+    "location": "Melbourne, Australia",
+    "blog": "sutto.net",
+    "followers": 372,
+    "public_repos": 123,
+    "top_language": "Unknown",
+    "domain": "Software Engineering",
+    "seniority": "mid",
+    "top_repos": [
+      {
+        "name": "open-pricing-api",
+        "description": "An open source price detection / scraping API",
+        "language": null,
+        "stars": 0,
+        "topics": [],
+        "updated_at": "2018-05-08T11:14:23Z"
+      }
+    ],
+    "total_stars": 0,
+    "activity": {
+      "recent_pushes": 0,
+      "recent_prs": 0,
+      "recent_issues": 0,
+      "repos_recently_active": [
+        "modly",
+        "anchor-engine-node",
+        "AMD-Strix-Halo-AI-Guide",
+        "StreamCore32",
+        "tinyuf2"
+      ]
+    },
+    "topics": []
+  },
+  {
+    "source": "github",
+    "username": "jdp",
+    "name": "Justin Poliey",
+    "bio": "",
+    "company": "LiveLike",
+    "location": "NYC",
+    "blog": "http://justinpoliey.com",
+    "followers": 108,
+    "public_repos": 45,
+    "top_language": "Python",
+    "domain": "Software Engineering",
+    "seniority": "mid",
+    "top_repos": [
+      {
+        "name": "cabin-datalog",
+        "description": "what if I had to make a datalog in a cabin with no internet",
+        "language": "Python",
+        "stars": 0,
+        "topics": [
+          "datalog",
+          "logic-programming",
+          "parser-combinators",
+          "query-processing",
+          "unification"
+        ],
+        "updated_at": "2025-08-17T02:58:20Z"
+      },
+      {
+        "name": "mdlisten",
+        "description": "Like mdfind -live, but useful",
+        "language": "Objective-C",
+        "stars": 4,
+        "topics": [],
+        "updated_at": "2022-10-14T21:13:48Z"
+      },
+      {
+        "name": "justinpoliey.com",
+        "description": "my personal website",
+        "language": "CSS",
+        "stars": 3,
+        "topics": [],
+        "updated_at": "2021-02-18T18:24:31Z"
+      }
+    ],
+    "total_stars": 92,
+    "activity": {
+      "recent_pushes": 0,
+      "recent_prs": 0,
+      "recent_issues": 0,
+      "repos_recently_active": [
+        "loon"
+      ]
+    },
+    "topics": [
+      "datalog",
+      "parser-combinators",
+      "query-processing",
+      "unification",
+      "logic-programming"
+    ]
+  },
+  {
+    "source": "github",
+    "username": "rubenlozano",
+    "name": "Ruben Lozano",
+    "bio": "Software Engineer",
+    "company": "",
+    "location": "California",
+    "blog": "rubenlozano.engineer",
+    "followers": 86,
+    "public_repos": 0,
+    "top_language": "Unknown",
+    "domain": "Software Engineering",
+    "seniority": "junior/unknown",
+    "top_repos": [],
+    "total_stars": 0,
+    "activity": {
+      "recent_pushes": 0,
+      "recent_prs": 0,
+      "recent_issues": 0,
+      "repos_recently_active": []
+    },
+    "topics": []
+  },
+  {
+    "source": "github",
+    "username": "njonsson",
+    "name": "Nils Jonsson",
+    "bio": "\ud83e\uddf7 \ud83c\uddfa\ud83c\udde6 \u2721\ufe0f \ud83c\uddf5\ud83c\uddf8 \u2022 #BlackLivesMatter \u2022 #antifascist software maker and mentor \u00b6\r\n\r\nI thrive where the business domain is complex and high availability matters.",
+    "company": "oracle",
+    "location": "Houston",
+    "blog": "nilsjonsson.com",
+    "followers": 82,
+    "public_repos": 27,
+    "top_language": "Elixir",
+    "domain": "Software Engineering",
+    "seniority": "junior/unknown",
+    "top_repos": [
+      {
+        "name": "structured_io",
+        "description": "An Elixir API for consuming structured input streams",
+        "language": "Elixir",
+        "stars": 11,
+        "topics": [
+          "binary",
+          "data",
+          "elixir",
+          "io",
+          "parser",
+          "stream"
+        ],
+        "updated_at": "2024-04-14T04:46:26Z"
+      },
+      {
+        "name": "speed",
+        "description": "The card game Speed \u2014 a first programming project with my 11-year-old son",
+        "language": "Elixir",
+        "stars": 0,
+        "topics": [
+          "command-line",
+          "game",
+          "learning-by-doing"
+        ],
+        "updated_at": "2017-06-22T19:08:21Z"
+      },
+      {
+        "name": "harmonex",
+        "description": "A collection of tools for music theory \u2014 pronounced \u201charmonics\u201d",
+        "language": "Elixir",
+        "stars": 8,
+        "topics": [
+          "elixir",
+          "elixir-library",
+          "music",
+          "music-composition",
+          "music-theory"
+        ],
+        "updated_at": "2024-04-07T21:13:40Z"
+      }
+    ],
+    "total_stars": 26,
+    "activity": {
+      "recent_pushes": 6,
+      "recent_prs": 2,
+      "recent_issues": 0,
+      "repos_recently_active": [
+        "dotfiles",
+        "Transfer"
+      ]
+    },
+    "topics": [
+      "configuration",
+      "stream",
+      "mix-tasks",
+      "bash",
+      "filesystem",
+      "nuget-packages",
+      "windows",
+      "hex-package",
+      "parser",
+      "music-theory"
+    ]
+  },
+  {
+    "source": "github",
+    "username": "pengwynn",
+    "name": "Wynn Netherland",
+    "bio": "Director, Engineering @adobe",
+    "company": "",
+    "location": "Bentonville, AR",
+    "blog": "https://wynnnetherland.com",
+    "followers": 1170,
+    "public_repos": 126,
+    "top_language": "Unknown",
+    "domain": "Software Engineering",
+    "seniority": "senior",
+    "top_repos": [],
+    "total_stars": 0,
+    "activity": {
+      "recent_pushes": 0,
+      "recent_prs": 0,
+      "recent_issues": 0,
+      "repos_recently_active": []
+    },
+    "topics": []
+  },
+  {
+    "source": "github",
+    "username": "alexvetter",
+    "name": "Alexander Vetter",
+    "bio": "",
+    "company": "dealercenter-digital",
+    "location": "Landshut, Germany",
+    "blog": "https://www.alexvetter.de",
+    "followers": 32,
+    "public_repos": 9,
+    "top_language": "Java",
+    "domain": "Software Engineering",
+    "seniority": "junior/unknown",
+    "top_repos": [
+      {
+        "name": "vertx3-gradle-scala",
+        "description": "This is a very simple example to show how to get goin' with Vert.x, Scala and Gradle.",
+        "language": "Scala",
+        "stars": 1,
+        "topics": [
+          "gradle",
+          "scala",
+          "vertx"
+        ],
+        "updated_at": "2019-05-02T23:02:35Z"
+      },
+      {
+        "name": "thesis-reactive-design-patterns",
+        "description": "Masterarbeit zum Thema \"Reactive Design Patterns\"",
+        "language": "TeX",
+        "stars": 3,
+        "topics": [],
+        "updated_at": "2016-06-20T07:40:10Z"
+      },
+      {
+        "name": "vertx3-restexample",
+        "description": "Simple rest application with vertx3",
+        "language": "Java",
+        "stars": 1,
+        "topics": [],
+        "updated_at": "2015-08-29T13:51:49Z"
+      }
+    ],
+    "total_stars": 20,
+    "activity": {
+      "recent_pushes": 0,
+      "recent_prs": 0,
+      "recent_issues": 0,
+      "repos_recently_active": [
+        "vendure-demo"
+      ]
+    },
+    "topics": [
+      "scala",
+      "gradle",
+      "vertx"
+    ]
+  },
+  {
+    "source": "github",
+    "username": "soveran",
+    "name": "Michel Martens",
+    "bio": "",
+    "company": "",
+    "location": "",
+    "blog": "https://soveran.com",
+    "followers": 923,
+    "public_repos": 101,
+    "top_language": "C",
+    "domain": "Software Engineering",
+    "seniority": "senior",
+    "top_repos": [
+      {
+        "name": "hypertext",
+        "description": "Hypertext authoring with Ruby",
+        "language": "Ruby",
+        "stars": 12,
+        "topics": [],
+        "updated_at": "2024-06-17T04:50:54Z"
+      },
+      {
+        "name": "walk",
+        "description": "Walk a directory tree and print the name of every regular file",
+        "language": "C",
+        "stars": 4,
+        "topics": [],
+        "updated_at": "2024-03-14T11:59:36Z"
+      },
+      {
+        "name": "hi",
+        "description": "Filter lines from stdin matching a given string",
+        "language": "C",
+        "stars": 0,
+        "topics": [],
+        "updated_at": "2024-03-14T11:59:30Z"
+      }
+    ],
+    "total_stars": 287,
+    "activity": {
+      "recent_pushes": 0,
+      "recent_prs": 0,
+      "recent_issues": 0,
+      "repos_recently_active": [
+        "ohm"
+      ]
+    },
+    "topics": []
+  },
+  {
+    "source": "github",
+    "username": "sr",
+    "name": "Simon Rozet",
+    "bio": "",
+    "company": "salesforce",
+    "location": "Europe",
+    "blog": "http://atonie.org",
+    "followers": 629,
+    "public_repos": 135,
+    "top_language": "Go",
+    "domain": "Software Engineering",
+    "seniority": "senior",
+    "top_repos": [
+      {
+        "name": "tsproxy",
+        "description": null,
+        "language": "Go",
+        "stars": 4,
+        "topics": [
+          "tailscale"
+        ],
+        "updated_at": "2025-04-28T11:54:02Z"
+      },
+      {
+        "name": "cert-manager-webhook-dnsimple",
+        "description": "DNSimple provider for cert-manager",
+        "language": "Go",
+        "stars": 5,
+        "topics": [
+          "cert-manager",
+          "cert-manager-webhook"
+        ],
+        "updated_at": "2024-09-25T13:53:39Z"
+      }
+    ],
+    "total_stars": 9,
+    "activity": {
+      "recent_pushes": 0,
+      "recent_prs": 0,
+      "recent_issues": 0,
+      "repos_recently_active": [
+        "crosspoint-reader"
+      ]
+    },
+    "topics": [
+      "tailscale",
+      "cert-manager",
+      "cert-manager-webhook"
+    ]
+  },
+  {
+    "source": "github",
+    "username": "josh",
+    "name": "Joshua Peek",
+    "bio": "",
+    "company": "",
+    "location": "San Francisco, CA",
+    "blog": "",
+    "followers": 2566,
+    "public_repos": 63,
+    "top_language": "Go",
+    "domain": "Infrastructure/DevOps",
+    "seniority": "senior",
+    "top_repos": [
+      {
+        "name": "restic-exporter",
+        "description": "Prometheus exporter for Restic metrics",
+        "language": "Go",
+        "stars": 3,
+        "topics": [
+          "prometheus",
+          "prometheus-exporter",
+          "restic"
+        ],
+        "updated_at": "2026-03-13T15:21:44Z"
+      },
+      {
+        "name": "ceph-mgr-endpoint-controller",
+        "description": "A Kube controller that keeps a service endpoint pointed to the active Ceph manager",
+        "language": "Go",
+        "stars": 0,
+        "topics": [
+          "ceph",
+          "kubernetes"
+        ],
+        "updated_at": "2026-03-16T17:11:45Z"
+      },
+      {
+        "name": "terraform-provider-sops",
+        "description": "Terraform SOPS provider",
+        "language": "Go",
+        "stars": 0,
+        "topics": [
+          "sops",
+          "terraform",
+          "terraform-provider"
+        ],
+        "updated_at": "2026-03-19T02:23:06Z"
+      }
+    ],
+    "total_stars": 13,
+    "activity": {
+      "recent_pushes": 15,
+      "recent_prs": 6,
+      "recent_issues": 1,
+      "repos_recently_active": [
+        "nurpkgs",
+        "tofu-age-encryption",
+        "wait4tailscale"
+      ]
+    },
+    "topics": [
+      "bonjour",
+      "opentofu",
+      "nix",
+      "mqtt",
+      "restic",
+      "mdns",
+      "tsnet",
+      "age-encryption",
+      "ceph",
+      "helm-charts"
+    ]
+  },
+  {
+    "source": "github",
+    "username": "mtodd",
+    "name": "Matt Todd",
+    "bio": "Principal Engineer @github. Ruby/Go mostly. Perpetual student.",
+    "company": "GitHub",
+    "location": "Philadelphia, PA",
+    "blog": "http://maraby.org/",
+    "followers": 960,
+    "public_repos": 162,
+    "top_language": "HTML",
+    "domain": "Software Engineering",
+    "seniority": "senior",
+    "top_repos": [
+      {
+        "name": "dotfiles",
+        "description": "Y'know, .dotfiles",
+        "language": null,
+        "stars": 3,
+        "topics": [],
+        "updated_at": "2023-11-30T02:04:39Z"
+      },
+      {
+        "name": "hugo-nogo",
+        "description": "Why can't I get Hugo to work?",
+        "language": "HTML",
+        "stars": 2,
+        "topics": [],
+        "updated_at": "2023-03-05T06:53:09Z"
+      },
+      {
+        "name": "gh-app-manifest-flow-demo",
+        "description": null,
+        "language": "Go",
+        "stars": 2,
+        "topics": [],
+        "updated_at": "2023-03-05T06:53:09Z"
+      }
+    ],
+    "total_stars": 11,
+    "activity": {
+      "recent_pushes": 0,
+      "recent_prs": 0,
+      "recent_issues": 0,
+      "repos_recently_active": [
+        "kustomize-sops",
+        "discard",
+        "superpowers",
+        "sops",
+        "ruby-xcrypt"
+      ]
+    },
+    "topics": []
+  },
+  {
+    "source": "github",
+    "username": "sbusso",
+    "name": "St\u00e9phane Busso",
+    "bio": "Software Builder",
+    "company": "gtm-innovation",
+    "location": "France / Chiang Mai (Thailand)",
+    "blog": "https://htdocs.dev",
+    "followers": 244,
+    "public_repos": 998,
+    "top_language": "Unknown",
+    "domain": "Software Engineering",
+    "seniority": "mid",
+    "top_repos": [],
+    "total_stars": 0,
+    "activity": {
+      "recent_pushes": 1,
+      "recent_prs": 12,
+      "recent_issues": 1,
+      "repos_recently_active": [
+        "AutoResearchClaw",
+        "m-courtyard",
+        "hermes-agent",
+        "awesome-agents",
+        "awesome-langchain"
+      ]
+    },
+    "topics": []
+  },
+  {
+    "source": "github",
+    "username": "ncdc",
+    "name": "Andy Goldstein",
+    "bio": "Kubernetes/Go developer",
+    "company": "Snowflake",
+    "location": "Maryland",
+    "blog": "",
+    "followers": 248,
+    "public_repos": 165,
+    "top_language": "Lua",
+    "domain": "Software Engineering",
+    "seniority": "mid",
+    "top_repos": [
+      {
+        "name": "dotfiles",
+        "description": null,
+        "language": "Lua",
+        "stars": 0,
+        "topics": [],
+        "updated_at": "2024-12-09T17:02:17Z"
+      },
+      {
+        "name": "github-release-stats",
+        "description": null,
+        "language": "Go",
+        "stars": 0,
+        "topics": [],
+        "updated_at": "2023-10-04T20:16:40Z"
+      }
+    ],
+    "total_stars": 0,
+    "activity": {
+      "recent_pushes": 0,
+      "recent_prs": 0,
+      "recent_issues": 0,
+      "repos_recently_active": []
+    },
+    "topics": []
+  },
+  {
+    "source": "github",
+    "username": "endersonmaia",
+    "name": "Enderson Maia",
+    "bio": "sysadmin, humble programmer, triathlete, coffee lover, drummer\r\n\r\nEBFD\u00a0DBB6\u00a073E9\u00a0985D\u00a0D047\u00a0\u00a0AF94\u00a05EBC\u00a0ECB6\u00a05B91\u00a0A2CA",
+    "company": "sunodo",
+    "location": "Arapiraca, Alagoas, Brazil",
+    "blog": "http://endersonmaia.github.io",
+    "followers": 128,
+    "public_repos": 77,
+    "top_language": "Dockerfile",
+    "domain": "Software Engineering",
+    "seniority": "mid",
+    "top_repos": [
+      {
+        "name": "cartesi-cruntime",
+        "description": null,
+        "language": "Dockerfile",
+        "stars": 1,
+        "topics": [],
+        "updated_at": "2026-03-06T16:28:24Z"
+      }
+    ],
+    "total_stars": 1,
+    "activity": {
+      "recent_pushes": 9,
+      "recent_prs": 1,
+      "recent_issues": 0,
+      "repos_recently_active": [
+        "helm-charts",
+        "cli"
+      ]
+    },
+    "topics": []
+  },
+  {
+    "source": "github",
+    "username": "kwe",
+    "name": "Kevin Evans",
+    "bio": "Let's build stuff.",
+    "company": "",
+    "location": "Wales, UK",
+    "blog": "www.linkedin.com/in/kwevanscto",
+    "followers": 31,
+    "public_repos": 120,
+    "top_language": "TypeScript",
+    "domain": "Software Engineering",
+    "seniority": "junior/unknown",
+    "top_repos": [
+      {
+        "name": "ag1",
+        "description": "A vibe angular todo app",
+        "language": "TypeScript",
+        "stars": 0,
+        "topics": [],
+        "updated_at": "2025-07-14T15:27:24Z"
+      },
+      {
+        "name": "copilot_agent_test",
+        "description": "A sample of an application created by the beta of copilot agent",
+        "language": "TypeScript",
+        "stars": 0,
+        "topics": [],
+        "updated_at": "2025-03-11T15:37:54Z"
+      },
+      {
+        "name": "docker-for-laravel-11",
+        "description": "An attempt at a Docker prod setup for Laravel 11",
+        "language": "PHP",
+        "stars": 0,
+        "topics": [],
+        "updated_at": "2024-10-02T19:56:19Z"
+      }
+    ],
+    "total_stars": 0,
+    "activity": {
+      "recent_pushes": 0,
+      "recent_prs": 0,
+      "recent_issues": 0,
+      "repos_recently_active": [
+        "nanoclaw"
+      ]
+    },
+    "topics": []
+  },
+  {
+    "source": "github",
+    "username": "AndrewO",
+    "name": "Andrew O'Brien",
+    "bio": "",
+    "company": "",
+    "location": "Annapolis, MD",
+    "blog": "https://rls.social/@AndrewO",
+    "followers": 54,
+    "public_repos": 68,
+    "top_language": "TypeScript",
+    "domain": "Software Engineering",
+    "seniority": "junior/unknown",
+    "top_repos": [
+      {
+        "name": "canary-releaser",
+        "description": "Demonstration of converting a command utility into a Temporal workflow",
+        "language": "TypeScript",
+        "stars": 1,
+        "topics": [],
+        "updated_at": "2023-03-05T06:14:38Z"
+      },
+      {
+        "name": "create-package",
+        "description": "NPM create script for my presets.",
+        "language": "Shell",
+        "stars": 2,
+        "topics": [],
+        "updated_at": "2023-03-05T06:14:38Z"
+      }
+    ],
+    "total_stars": 3,
+    "activity": {
+      "recent_pushes": 0,
+      "recent_prs": 0,
+      "recent_issues": 0,
+      "repos_recently_active": []
+    },
+    "topics": []
+  },
+  {
+    "source": "github",
+    "username": "joaovitor",
+    "name": "Joao Vitor Lacerda Guimaraes",
+    "bio": "",
+    "company": "Zero Hash",
+    "location": "Belo Horizonte, MG, Brasil",
+    "blog": "",
+    "followers": 129,
+    "public_repos": 32,
+    "top_language": "Shell",
+    "domain": "Infrastructure/DevOps",
+    "seniority": "mid",
+    "top_repos": [
+      {
+        "name": "parallel_commands",
+        "description": "Parallel commands",
+        "language": "Shell",
+        "stars": 7,
+        "topics": [],
+        "updated_at": "2025-07-06T20:33:46Z"
+      },
+      {
+        "name": "kubernetes-on-digital-ocean",
+        "description": "Kubernetes on Digital Ocean",
+        "language": null,
+        "stars": 3,
+        "topics": [
+          "digital-ocean",
+          "doks",
+          "elasticsearch",
+          "external-dns",
+          "kubernetes"
+        ],
+        "updated_at": "2025-10-27T11:06:19Z"
+      },
+      {
+        "name": "cloud-build-demo",
+        "description": "Google Cloud Build Demo Project",
+        "language": "Java",
+        "stars": 0,
+        "topics": [
+          "google-cloud-build"
+        ],
+        "updated_at": "2019-08-01T04:47:24Z"
+      }
+    ],
+    "total_stars": 10,
+    "activity": {
+      "recent_pushes": 0,
+      "recent_prs": 0,
+      "recent_issues": 0,
+      "repos_recently_active": []
+    },
+    "topics": [
+      "google-cloud-build",
+      "elasticsearch",
+      "doks",
+      "kubernetes",
+      "digital-ocean",
+      "external-dns"
+    ]
+  },
+  {
+    "source": "github",
+    "username": "hunter",
+    "name": "Hunter Nield",
+    "bio": "Eclectic Technologist\r\n\r\n\ud83d\udcbc Distinguished Engineer at Govtech Singapore",
+    "company": "",
+    "location": "Singapore",
+    "blog": "http://interfacelounge.net",
+    "followers": 108,
+    "public_repos": 9,
+    "top_language": "HTML",
+    "domain": "Software Engineering",
+    "seniority": "mid",
+    "top_repos": [
+      {
+        "name": "innersource",
+        "description": null,
+        "language": null,
+        "stars": 1,
+        "topics": [],
+        "updated_at": "2026-01-05T01:36:02Z"
+      },
+      {
+        "name": "hunter.github.io",
+        "description": null,
+        "language": "HTML",
+        "stars": 0,
+        "topics": [],
+        "updated_at": "2026-01-05T01:36:00Z"
+      },
+      {
+        "name": "typography-helper",
+        "description": "Set of small filters to facilitate better typography in Rails views. Based of typogrify and includes widon't and quotes. (svn import)",
+        "language": null,
+        "stars": 9,
+        "topics": [],
+        "updated_at": "2026-01-05T01:35:55Z"
+      }
+    ],
+    "total_stars": 10,
+    "activity": {
+      "recent_pushes": 0,
+      "recent_prs": 0,
+      "recent_issues": 0,
+      "repos_recently_active": []
+    },
+    "topics": []
+  },
+  {
+    "source": "github",
+    "username": "minter",
+    "name": "Wade Minter",
+    "bio": "PA Announcer for the NHL's Carolina Hurricanes. Founder/COO at @Suggestion-Ox. Ruby dev.",
+    "company": "Suggestion Ox",
+    "location": "Raleigh, NC",
+    "blog": "https://wademinter.com/",
+    "followers": 79,
+    "public_repos": 12,
+    "top_language": "SCSS",
+    "domain": "Software Engineering",
+    "seniority": "junior/unknown",
+    "top_repos": [
+      {
+        "name": "rod_the_bot",
+        "description": "A Bluesky bot to post game updates for NHL teams",
+        "language": "Ruby",
+        "stars": 5,
+        "topics": [],
+        "updated_at": "2026-03-18T15:40:58Z"
+      },
+      {
+        "name": "minter",
+        "description": "My personal repository",
+        "language": null,
+        "stars": 0,
+        "topics": [],
+        "updated_at": "2026-01-02T17:16:43Z"
+      },
+      {
+        "name": "wademinter-com",
+        "description": "Website for wademinter.com",
+        "language": "SCSS",
+        "stars": 0,
+        "topics": [],
+        "updated_at": "2026-02-12T22:46:00Z"
+      }
+    ],
+    "total_stars": 8,
+    "activity": {
+      "recent_pushes": 17,
+      "recent_prs": 0,
+      "recent_issues": 0,
+      "repos_recently_active": [
+        "rod_the_bot",
+        "mxvoice-website",
+        "mxvoice-electron"
+      ]
+    },
+    "topics": []
+  },
+  {
+    "source": "github",
+    "username": "amerine",
+    "name": "Mark Turner",
+    "bio": "Just a human slinging code and solving problems while floating on sunbeams through space. \ud83d\ude0d",
+    "company": "renderinc",
+    "location": "Portland",
+    "blog": "http://amerine.net",
+    "followers": 280,
+    "public_repos": 105,
+    "top_language": "Go",
+    "domain": "Software Engineering",
+    "seniority": "mid",
+    "top_repos": [
+      {
+        "name": "aoc",
+        "description": null,
+        "language": "Go",
+        "stars": 0,
+        "topics": [],
+        "updated_at": "2024-12-02T20:39:37Z"
+      }
+    ],
+    "total_stars": 0,
+    "activity": {
+      "recent_pushes": 0,
+      "recent_prs": 0,
+      "recent_issues": 0,
+      "repos_recently_active": [
+        "smart-knn",
+        "context-mode",
+        "nightingale"
+      ]
+    },
+    "topics": []
+  },
+  {
+    "source": "github",
+    "username": "haguro",
+    "name": "Ali A.",
+    "bio": "Father + Engineer + Gopher + Runner.",
+    "company": "",
+    "location": "Melbourne, Australia",
+    "blog": "haguro.io",
+    "followers": 53,
+    "public_repos": 17,
+    "top_language": "Go",
+    "domain": "Software Engineering",
+    "seniority": "junior/unknown",
+    "top_repos": [
+      {
+        "name": "go-dxl",
+        "description": "A go library for the ROBOTIS Dynamixel\u00ae servos",
+        "language": "Go",
+        "stars": 0,
+        "topics": [],
+        "updated_at": "2024-01-09T07:41:16Z"
+      },
+      {
+        "name": "elevenlabs-go",
+        "description": "A Go API client library for the ElevenLabs speech synthesis platform",
+        "language": "Go",
+        "stars": 31,
+        "topics": [
+          "artificial-inteligence",
+          "generative-ai",
+          "generative-audio",
+          "go",
+          "speech-synthesis",
+          "text-to-speech"
+        ],
+        "updated_at": "2025-12-02T20:39:19Z"
+      },
+      {
+        "name": "go-battlesnake-server",
+        "description": "A Battlesnake HTTP server written in Go ",
+        "language": "Go",
+        "stars": 0,
+        "topics": [
+          "battlesnake",
+          "go"
+        ],
+        "updated_at": "2023-06-25T06:24:53Z"
+      }
+    ],
+    "total_stars": 33,
+    "activity": {
+      "recent_pushes": 0,
+      "recent_prs": 0,
+      "recent_issues": 0,
+      "repos_recently_active": []
+    },
+    "topics": [
+      "go",
+      "artificial-inteligence",
+      "text-to-speech",
+      "speech-synthesis",
+      "battlesnake",
+      "generative-audio",
+      "generative-ai"
+    ]
+  },
+  {
+    "source": "github",
+    "username": "coty",
+    "name": "Coty Rosenblath",
+    "bio": "CTO at Katalon",
+    "company": "Katalon",
+    "location": "Atlanta, GA",
+    "blog": "",
+    "followers": 136,
+    "public_repos": 92,
+    "top_language": "Python",
+    "domain": "Software Engineering",
+    "seniority": "mid",
+    "top_repos": [
+      {
+        "name": "entire-demo",
+        "description": null,
+        "language": "Python",
+        "stars": 0,
+        "topics": [],
+        "updated_at": "2026-02-11T03:44:10Z"
+      },
+      {
+        "name": "agenthub-demo",
+        "description": null,
+        "language": null,
+        "stars": 0,
+        "topics": [],
+        "updated_at": "2026-01-27T21:50:55Z"
+      },
+      {
+        "name": "strava-equipment-manager",
+        "description": "Web app to manage Strava equipment assignments via configurable rules",
+        "language": "Vue",
+        "stars": 0,
+        "topics": [],
+        "updated_at": "2026-01-20T10:10:19Z"
+      }
+    ],
+    "total_stars": 0,
+    "activity": {
+      "recent_pushes": 6,
+      "recent_prs": 4,
+      "recent_issues": 0,
+      "repos_recently_active": [
+        "attractor",
+        "chrome-devtools-mcp",
+        "chainlink",
+        "awesome-studio-agents",
+        "promptfoo"
+      ]
+    },
+    "topics": []
+  },
+  {
+    "source": "github",
+    "username": "bennettandrews",
+    "name": "Bennett Andrews",
+    "bio": "",
+    "company": "reverbdotcom ",
+    "location": "Chicago, IL",
+    "blog": "",
+    "followers": 88,
+    "public_repos": 24,
+    "top_language": "HTML",
+    "domain": "Software Engineering",
+    "seniority": "junior/unknown",
+    "top_repos": [
+      {
+        "name": "bennettandrews",
+        "description": "Config files for my GitHub profile.",
+        "language": null,
+        "stars": 0,
+        "topics": [
+          "config",
+          "github-config"
+        ],
+        "updated_at": "2022-04-22T19:50:42Z"
+      },
+      {
+        "name": "hello-expressjs",
+        "description": null,
+        "language": "HTML",
+        "stars": 0,
+        "topics": [],
+        "updated_at": "2017-01-07T15:26:15Z"
+      }
+    ],
+    "total_stars": 0,
+    "activity": {
+      "recent_pushes": 0,
+      "recent_prs": 0,
+      "recent_issues": 0,
+      "repos_recently_active": [
+        "awesome-sheet-music",
+        "Teachable-dl",
+        "agentmemory",
+        "LIRA-8",
+        "rubber-duck"
+      ]
+    },
+    "topics": [
+      "github-config",
+      "config"
+    ]
+  },
+  {
+    "source": "github",
+    "username": "ry",
+    "name": "Ryan Dahl",
+    "bio": "",
+    "company": "denoland ",
+    "location": "New York City",
+    "blog": "http://tinyclouds.org/",
+    "followers": 33065,
+    "public_repos": 62,
+    "top_language": "TypeScript",
+    "domain": "Software Engineering",
+    "seniority": "principal/staff",
+    "top_repos": [
+      {
+        "name": "nextjs-hello-world",
+        "description": null,
+        "language": "TypeScript",
+        "stars": 1,
+        "topics": [],
+        "updated_at": "2026-03-08T03:16:01Z"
+      },
+      {
+        "name": "tutorial-with-svelte3",
+        "description": null,
+        "language": "TypeScript",
+        "stars": 6,
+        "topics": [],
+        "updated_at": "2026-03-08T15:32:55Z"
+      },
+      {
+        "name": "tutorial-with-svelte2",
+        "description": null,
+        "language": "TypeScript",
+        "stars": 3,
+        "topics": [],
+        "updated_at": "2026-03-08T03:16:02Z"
+      }
+    ],
+    "total_stars": 43,
+    "activity": {
+      "recent_pushes": 5,
+      "recent_prs": 7,
+      "recent_issues": 4,
+      "repos_recently_active": [
+        "sandbox-py",
+        "t4a",
+        "tinyclouds",
+        "deno",
+        "nextjs-hello-world"
+      ]
+    },
+    "topics": []
+  },
+  {
+    "source": "github",
+    "username": "brandonarbini",
+    "name": "Brandon Arbini",
+    "bio": "",
+    "company": "",
+    "location": "Costa Mesa, CA",
+    "blog": "",
+    "followers": 37,
+    "public_repos": 7,
+    "top_language": "TypeScript",
+    "domain": "Software Engineering",
+    "seniority": "junior/unknown",
+    "top_repos": [
+      {
+        "name": "arbini.family",
+        "description": null,
+        "language": "Shell",
+        "stars": 0,
+        "topics": [],
+        "updated_at": "2026-02-06T19:38:25Z"
+      },
+      {
+        "name": "sound-playground",
+        "description": null,
+        "language": "TypeScript",
+        "stars": 0,
+        "topics": [],
+        "updated_at": "2024-03-10T20:28:59Z"
+      },
+      {
+        "name": "scheduling-link",
+        "description": null,
+        "language": "TypeScript",
+        "stars": 0,
+        "topics": [],
+        "updated_at": "2023-06-16T17:05:15Z"
+      }
+    ],
+    "total_stars": 15,
+    "activity": {
+      "recent_pushes": 0,
+      "recent_prs": 0,
+      "recent_issues": 18,
+      "repos_recently_active": [
+        "forgery"
+      ]
+    },
+    "topics": []
+  },
+  {
+    "source": "github",
+    "username": "croaky",
+    "name": "Dan Croak",
+    "bio": "",
+    "company": "",
+    "location": "",
+    "blog": "https://dancroak.com",
+    "followers": 435,
+    "public_repos": 14,
+    "top_language": "Go",
+    "domain": "Software Engineering",
+    "seniority": "mid",
+    "top_repos": [
+      {
+        "name": "procman",
+        "description": "A process manager for local development on macOS",
+        "language": "Go",
+        "stars": 1,
+        "topics": [],
+        "updated_at": "2026-02-13T17:53:47Z"
+      },
+      {
+        "name": "tun",
+        "description": "Tunnel local services to the public internet",
+        "language": "Go",
+        "stars": 0,
+        "topics": [],
+        "updated_at": "2026-02-13T17:54:37Z"
+      },
+      {
+        "name": "mdembed",
+        "description": "CLI to embed file contents in Markdown",
+        "language": "Go",
+        "stars": 1,
+        "topics": [],
+        "updated_at": "2026-02-13T17:53:18Z"
+      }
+    ],
+    "total_stars": 60,
+    "activity": {
+      "recent_pushes": 1,
+      "recent_prs": 0,
+      "recent_issues": 0,
+      "repos_recently_active": [
+        "laptop"
+      ]
+    },
+    "topics": []
+  },
+  {
+    "source": "github",
+    "username": "pedromg",
+    "name": "pedro mg",
+    "bio": "software engineer",
+    "company": "",
+    "location": "Porto",
+    "blog": "http://blog.tquadrado.com",
+    "followers": 54,
+    "public_repos": 56,
+    "top_language": "Go",
+    "domain": "Software Engineering",
+    "seniority": "junior/unknown",
+    "top_repos": [
+      {
+        "name": "vim_pr0kter",
+        "description": "Vim colorscheme",
+        "language": "Vim script",
+        "stars": 3,
+        "topics": [],
+        "updated_at": "2025-08-27T20:22:31Z"
+      },
+      {
+        "name": "mailsender",
+        "description": "Very simple Go app to send notification email. Usually invoked by scripts. A set of standard emails can be built using the JSON formatted configuration file. So several notifications emails can be pre-defined and used accordingly.",
+        "language": "Go",
+        "stars": 0,
+        "topics": [
+          "email",
+          "go"
+        ],
+        "updated_at": "2021-05-03T18:25:30Z"
+      },
+      {
+        "name": "monitfiles",
+        "description": "monitor file changes and execute scripts upon results",
+        "language": "Go",
+        "stars": 0,
+        "topics": [],
+        "updated_at": "2025-09-09T18:22:28Z"
+      }
+    ],
+    "total_stars": 3,
+    "activity": {
+      "recent_pushes": 0,
+      "recent_prs": 0,
+      "recent_issues": 0,
+      "repos_recently_active": [
+        "Mole"
+      ]
+    },
+    "topics": [
+      "email",
+      "go"
+    ]
+  },
+  {
+    "source": "github",
+    "username": "hchoroomi",
+    "name": "H Choroomi",
+    "bio": "",
+    "company": "",
+    "location": "",
+    "blog": "",
+    "followers": 73,
+    "public_repos": 54,
+    "top_language": "Unknown",
+    "domain": "Software Engineering",
+    "seniority": "junior/unknown",
+    "top_repos": [],
+    "total_stars": 0,
+    "activity": {
+      "recent_pushes": 0,
+      "recent_prs": 0,
+      "recent_issues": 0,
+      "repos_recently_active": [
+        "cmux",
+        "chatterbox",
+        "checkset"
+      ]
+    },
+    "topics": []
+  },
+  {
+    "source": "github",
+    "username": "raggi",
+    "name": "James Tucker",
+    "bio": "Currently: Tailscale\r\n\r\n\r\nPreviously: Fuchsia, GCP, Google stuff, Wildfire, ECL, ...",
+    "company": "Tailscale",
+    "location": "California or Bermuda",
+    "blog": "https://rag.pub",
+    "followers": 871,
+    "public_repos": 192,
+    "top_language": "Go",
+    "domain": "Software Engineering",
+    "seniority": "senior",
+    "top_repos": [
+      {
+        "name": "qransi",
+        "description": "QR code renderer in ANSI blocks",
+        "language": "Go",
+        "stars": 0,
+        "topics": [],
+        "updated_at": "2025-12-09T22:56:14Z"
+      }
+    ],
+    "total_stars": 0,
+    "activity": {
+      "recent_pushes": 2,
+      "recent_prs": 1,
+      "recent_issues": 10,
+      "repos_recently_active": [
+        "desktop-app",
+        "horizon",
+        "tailscale",
+        "wireguard-go",
+        "Slug"
+      ]
+    },
+    "topics": []
+  },
+  {
+    "source": "github",
+    "username": "therealadam",
+    "name": "Adam Keys",
+    "bio": "",
+    "company": "",
+    "location": "Portland, OR",
+    "blog": "http://therealadam.com",
+    "followers": 255,
+    "public_repos": 67,
+    "top_language": "HTML",
+    "domain": "Software Engineering",
+    "seniority": "mid",
+    "top_repos": [
+      {
+        "name": "research",
+        "description": "This here's a re-search lab. That means they found it, lost it, and now they have to find it again.",
+        "language": "Swift",
+        "stars": 0,
+        "topics": [],
+        "updated_at": "2026-02-09T00:38:22Z"
+      },
+      {
+        "name": "LilDoc",
+        "description": "A prototype exploring little document editors and personal notations",
+        "language": "Swift",
+        "stars": 0,
+        "topics": [],
+        "updated_at": "2026-03-02T01:58:33Z"
+      },
+      {
+        "name": "llm-templates",
+        "description": null,
+        "language": null,
+        "stars": 0,
+        "topics": [],
+        "updated_at": "2025-10-14T10:41:50Z"
+      }
+    ],
+    "total_stars": 0,
+    "activity": {
+      "recent_pushes": 15,
+      "recent_prs": 0,
+      "recent_issues": 0,
+      "repos_recently_active": [
+        "glimpse",
+        "dotpowers",
+        "macos-agent-ballpits",
+        "gstack",
+        "dotfiles"
+      ]
+    },
+    "topics": []
+  },
+  {
+    "source": "github",
+    "username": "trevorturk",
+    "name": "Trevor Turk",
+    "bio": "Programming Hello Weather and HuxleyIQ. Previously Impactive, IFTTT, Clearbit, and Basecamp.",
+    "company": "",
+    "location": "",
+    "blog": "",
+    "followers": 371,
+    "public_repos": 88,
+    "top_language": "HTML",
+    "domain": "Software Engineering",
+    "seniority": "mid",
+    "top_repos": [
+      {
+        "name": "trevorturk.github.io",
+        "description": "by bots, for bots (and humans too)",
+        "language": "HTML",
+        "stars": 0,
+        "topics": [],
+        "updated_at": "2026-03-05T22:23:22Z"
+      },
+      {
+        "name": "rails_issue_56065",
+        "description": null,
+        "language": "HTML",
+        "stars": 1,
+        "topics": [],
+        "updated_at": "2026-01-14T18:58:08Z"
+      },
+      {
+        "name": "eager-loading-example",
+        "description": null,
+        "language": "HTML",
+        "stars": 0,
+        "topics": [],
+        "updated_at": "2025-11-05T17:22:16Z"
+      }
+    ],
+    "total_stars": 1,
+    "activity": {
+      "recent_pushes": 6,
+      "recent_prs": 11,
+      "recent_issues": 0,
+      "repos_recently_active": [
+        "ruby_llm",
+        "apple-platform-build-tools-claude-code-plugin",
+        "skills",
+        "cibuildgem",
+        "falcon"
+      ]
+    },
+    "topics": []
+  },
+  {
+    "source": "github",
+    "username": "frankbolero",
+    "name": "Frank Bolero",
+    "bio": "",
+    "company": "",
+    "location": "Sweden",
+    "blog": "www.frankbolero.com",
+    "followers": 49,
+    "public_repos": 7,
+    "top_language": "C#",
+    "domain": "Software Engineering",
+    "seniority": "junior/unknown",
+    "top_repos": [
+      {
+        "name": "dotnet-dump-mcp",
+        "description": "\ud83e\udd16 An AI-native MCP server for .NET memory dump investigations. Leverage LLMs (Claude/Gemini) to analyze heaps, threads, and exceptions using natural language. Built with ClrMD, token-efficient paging, and Docker support for cross-architecture (.NET/AMD64/ARM64) post-mortem analysis.",
+        "language": "C#",
+        "stars": 7,
+        "topics": [
+          "ai-debugging",
+          "clrmd",
+          "csharp",
+          "debugging",
+          "diagnostics",
+          "dotnet",
+          "llm-tools",
+          "mcp-server",
+          "memory-dump",
+          "model-context-protocol",
+          "post-mortem-analysis",
+          "troubleshooting"
+        ],
+        "updated_at": "2026-03-10T08:56:26Z"
+      },
+      {
+        "name": "frankbolero",
+        "description": "Config files for my GitHub profile.",
+        "language": null,
+        "stars": 0,
+        "topics": [
+          "config",
+          "github-config"
+        ],
+        "updated_at": "2022-10-22T15:58:10Z"
+      }
+    ],
+    "total_stars": 7,
+    "activity": {
+      "recent_pushes": 1,
+      "recent_prs": 0,
+      "recent_issues": 0,
+      "repos_recently_active": [
+        "contextflow",
+        "dotnet-dump-mcp"
+      ]
+    },
+    "topics": [
+      "memory-dump",
+      "dotnet",
+      "clrmd",
+      "mcp-server",
+      "model-context-protocol",
+      "csharp",
+      "troubleshooting",
+      "debugging",
+      "config",
+      "post-mortem-analysis"
+    ]
+  },
+  {
+    "source": "github",
+    "username": "foca",
+    "name": "Nicol\u00e1s Sanguinetti",
+    "bio": "Manduco ergo sum. ",
+    "company": "",
+    "location": "",
+    "blog": "https://foca.io",
+    "followers": 387,
+    "public_repos": 200,
+    "top_language": "Unknown",
+    "domain": "Software Engineering",
+    "seniority": "mid",
+    "top_repos": [],
+    "total_stars": 0,
+    "activity": {
+      "recent_pushes": 0,
+      "recent_prs": 0,
+      "recent_issues": 0,
+      "repos_recently_active": []
+    },
+    "topics": []
+  },
+  {
+    "source": "github",
+    "username": "hughbien",
+    "name": "Hugh Bien",
+    "bio": "",
+    "company": "",
+    "location": "",
+    "blog": "http://hughbien.com",
+    "followers": 32,
+    "public_repos": 30,
+    "top_language": "Crystal",
+    "domain": "Software Engineering",
+    "seniority": "junior/unknown",
+    "top_repos": [
+      {
+        "name": "quickmake",
+        "description": "Build drawer for Vim",
+        "language": "Vim Script",
+        "stars": 0,
+        "topics": [],
+        "updated_at": "2023-01-15T20:42:35Z"
+      },
+      {
+        "name": "homebrew-tap",
+        "description": "Taps for Homebrew",
+        "language": "Ruby",
+        "stars": 0,
+        "topics": [],
+        "updated_at": "2021-06-03T19:54:37Z"
+      },
+      {
+        "name": "tick",
+        "description": "Command line stock prices",
+        "language": "Crystal",
+        "stars": 1,
+        "topics": [],
+        "updated_at": "2021-03-20T01:32:01Z"
+      }
+    ],
+    "total_stars": 79,
+    "activity": {
+      "recent_pushes": 1,
+      "recent_prs": 0,
+      "recent_issues": 0,
+      "repos_recently_active": [
+        "micasa",
+        "notebook"
+      ]
+    },
+    "topics": []
+  },
+  {
+    "source": "github",
+    "username": "ph",
+    "name": "Pier-Hugues Pellerin",
+    "bio": "",
+    "company": "",
+    "location": "Montreal",
+    "blog": "http://stove.io",
+    "followers": 172,
+    "public_repos": 74,
+    "top_language": "Scheme",
+    "domain": "Software Engineering",
+    "seniority": "mid",
+    "top_repos": [
+      {
+        "name": "heyklab",
+        "description": null,
+        "language": "Nix",
+        "stars": 0,
+        "topics": [],
+        "updated_at": "2026-03-13T15:19:18Z"
+      },
+      {
+        "name": "heyk",
+        "description": "Guix channel of wonders",
+        "language": "Scheme",
+        "stars": 0,
+        "topics": [],
+        "updated_at": "2026-03-05T22:24:48Z"
+      },
+      {
+        "name": "myrkul",
+        "description": "play around scheme",
+        "language": "Rust",
+        "stars": 0,
+        "topics": [],
+        "updated_at": "2025-06-26T16:18:17Z"
+      }
+    ],
+    "total_stars": 0,
+    "activity": {
+      "recent_pushes": 28,
+      "recent_prs": 0,
+      "recent_issues": 0,
+      "repos_recently_active": [
+        "heyk",
+        "heyklab"
+      ]
+    },
+    "topics": []
+  }
+]

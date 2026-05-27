@@ -1,0 +1,335 @@
+[
+  {
+    "source": "greenhouse",
+    "company": "airbnb",
+    "company_industry": "Travel Tech",
+    "company_stage": "Series Unknown/Public",
+    "company_market": "Consumer",
+    "role_title": "Account Executive (12 Month FTC)",
+    "location": "Paris, France",
+    "skills_required": [
+      "Go",
+      "RAG"
+    ],
+    "seniority": "mid",
+    "department": "Sales/Marketing",
+    "jd_snippet": "<div class=\"content-intro\"><p><span style=\"font-family: helvetica, arial, sans-serif; font-size: 12pt;\">Airbnb was born in 2007 when two hosts welcomed three guests to their San Francisco home, and has since grown to over 5 million hosts who have welcomed over 2 billion guest arrivals in almost every country across the globe. Every day, hosts offer unique stays and experiences that make it possibl"
+  },
+  {
+    "source": "greenhouse",
+    "company": "airbnb",
+    "company_industry": "Travel Tech",
+    "company_stage": "Series Unknown/Public",
+    "company_market": "Consumer",
+    "role_title": "Accounting Intern, Statutory Reporting",
+    "location": "United States",
+    "skills_required": [
+      "Go",
+      "RAG"
+    ],
+    "seniority": "mid",
+    "department": "Sales/Marketing",
+    "jd_snippet": "<div class=\"content-intro\"><p><span style=\"font-family: helvetica, arial, sans-serif; font-size: 12pt;\">Airbnb was born in 2007 when two hosts welcomed three guests to their San Francisco home, and has since grown to over 5 million hosts who have welcomed over 2 billion guest arrivals in almost every country across the globe. Every day, hosts offer unique stays and experiences that make it possibl"
+  },
+  {
+    "source": "greenhouse",
+    "company": "airbnb",
+    "company_industry": "Travel Tech",
+    "company_stage": "Series Unknown/Public",
+    "company_market": "Consumer",
+    "role_title": "Acquisition Lead, Milan - Experiences (12 month FTC)",
+    "location": "Milan, Italy",
+    "skills_required": [
+      "Go",
+      "Rust",
+      "RAG",
+      "growth"
+    ],
+    "seniority": "senior",
+    "department": "Design",
+    "jd_snippet": "<div class=\"content-intro\"><p><span style=\"font-family: helvetica, arial, sans-serif; font-size: 12pt;\">Airbnb was born in 2007 when two hosts welcomed three guests to their San Francisco home, and has since grown to over 5 million hosts who have welcomed over 2 billion guest arrivals in almost every country across the globe. Every day, hosts offer unique stays and experiences that make it possibl"
+  },
+  {
+    "source": "greenhouse",
+    "company": "airbnb",
+    "company_industry": "Travel Tech",
+    "company_stage": "Series Unknown/Public",
+    "company_market": "Consumer",
+    "role_title": "Acquisition Lead, Rome - Experiences (12 month FTC)",
+    "location": "Rome, Italy",
+    "skills_required": [
+      "Go",
+      "Rust",
+      "RAG",
+      "growth"
+    ],
+    "seniority": "senior",
+    "department": "Design",
+    "jd_snippet": "<div class=\"content-intro\"><p><span style=\"font-family: helvetica, arial, sans-serif; font-size: 12pt;\">Airbnb was born in 2007 when two hosts welcomed three guests to their San Francisco home, and has since grown to over 5 million hosts who have welcomed over 2 billion guest arrivals in almost every country across the globe. Every day, hosts offer unique stays and experiences that make it possibl"
+  },
+  {
+    "source": "greenhouse",
+    "company": "airbnb",
+    "company_industry": "Travel Tech",
+    "company_stage": "Series Unknown/Public",
+    "company_market": "Consumer",
+    "role_title": "AI-Enabled Insights Lead",
+    "location": "United States ",
+    "skills_required": [
+      "Python",
+      "SQL",
+      "RAG",
+      "growth"
+    ],
+    "seniority": "senior",
+    "department": "Other",
+    "jd_snippet": "<div class=\"content-intro\"><p><span style=\"font-family: helvetica, arial, sans-serif; font-size: 12pt;\">Airbnb was born in 2007 when two hosts welcomed three guests to their San Francisco home, and has since grown to over 5 million hosts who have welcomed over 2 billion guest arrivals in almost every country across the globe. Every day, hosts offer unique stays and experiences that make it possibl"
+  },
+  {
+    "source": "greenhouse",
+    "company": "airbnb",
+    "company_industry": "Travel Tech",
+    "company_stage": "Series Unknown/Public",
+    "company_market": "Consumer",
+    "role_title": "Backend Engineer, Guest & Host",
+    "location": "London, United Kingdom",
+    "skills_required": [],
+    "seniority": "mid",
+    "department": "Engineering",
+    "jd_snippet": "<div class=\"content-intro\"><p><span style=\"font-family: helvetica, arial, sans-serif; font-size: 12pt;\">Airbnb was born in 2007 when two hosts welcomed three guests to their San Francisco home, and has since grown to over 5 million hosts who have welcomed over 2 billion guest arrivals in almost every country across the globe. Every day, hosts offer unique stays and experiences that make it possibl"
+  },
+  {
+    "source": "greenhouse",
+    "company": "airbnb",
+    "company_industry": "Travel Tech",
+    "company_stage": "Series Unknown/Public",
+    "company_market": "Consumer",
+    "role_title": "Brand Marketing Intern, France",
+    "location": "Paris, France",
+    "skills_required": [
+      "Go",
+      "Spark",
+      "growth"
+    ],
+    "seniority": "mid",
+    "department": "Design",
+    "jd_snippet": "<div class=\"content-intro\"><p><span style=\"font-family: helvetica, arial, sans-serif; font-size: 12pt;\">Airbnb was born in 2007 when two hosts welcomed three guests to their San Francisco home, and has since grown to over 5 million hosts who have welcomed over 2 billion guest arrivals in almost every country across the globe. Every day, hosts offer unique stays and experiences that make it possibl"
+  },
+  {
+    "source": "greenhouse",
+    "company": "airbnb",
+    "company_industry": "Travel Tech",
+    "company_stage": "Series Unknown/Public",
+    "company_market": "Consumer",
+    "role_title": "Business Development Intern, Experiences, Paris",
+    "location": "Paris, France",
+    "skills_required": [
+      "RAG"
+    ],
+    "seniority": "mid",
+    "department": "Product",
+    "jd_snippet": "<div class=\"content-intro\"><p><span style=\"font-family: helvetica, arial, sans-serif; font-size: 12pt;\">Airbnb was born in 2007 when two hosts welcomed three guests to their San Francisco home, and has since grown to over 5 million hosts who have welcomed over 2 billion guest arrivals in almost every country across the globe. Every day, hosts offer unique stays and experiences that make it possibl"
+  },
+  {
+    "source": "greenhouse",
+    "company": "airbnb",
+    "company_industry": "Travel Tech",
+    "company_stage": "Series Unknown/Public",
+    "company_market": "Consumer",
+    "role_title": "Business Solutions Engineer, (Agentic AI)",
+    "location": "Bangalore, India",
+    "skills_required": [
+      "Go",
+      "RAG"
+    ],
+    "seniority": "mid",
+    "department": "Engineering",
+    "jd_snippet": "<div class=\"content-intro\"><p><span style=\"font-family: helvetica, arial, sans-serif; font-size: 12pt;\">Airbnb was born in 2007 when two hosts welcomed three guests to their San Francisco home, and has since grown to over 5 million hosts who have welcomed over 2 billion guest arrivals in almost every country across the globe. Every day, hosts offer unique stays and experiences that make it possibl"
+  },
+  {
+    "source": "greenhouse",
+    "company": "airbnb",
+    "company_industry": "Travel Tech",
+    "company_stage": "Series Unknown/Public",
+    "company_market": "Consumer",
+    "role_title": "Chef de l\u2019Approvisionnement en Logements, Canada",
+    "location": "Canada",
+    "skills_required": [
+      "RAG"
+    ],
+    "seniority": "mid",
+    "department": "Other",
+    "jd_snippet": "<div class=\"content-intro\"><p><span style=\"font-family: helvetica, arial, sans-serif; font-size: 12pt;\">Airbnb was born in 2007 when two hosts welcomed three guests to their San Francisco home, and has since grown to over 5 million hosts who have welcomed over 2 billion guest arrivals in almost every country across the globe. Every day, hosts offer unique stays and experiences that make it possibl"
+  },
+  {
+    "source": "greenhouse",
+    "company": "airbnb",
+    "company_industry": "Travel Tech",
+    "company_stage": "Series Unknown/Public",
+    "company_market": "Consumer",
+    "role_title": "Chef d'\u00e9quipe, R\u00e9tablissement de service ",
+    "location": "Canada",
+    "skills_required": [
+      "Go",
+      "RAG"
+    ],
+    "seniority": "mid",
+    "department": "Design",
+    "jd_snippet": "<div class=\"content-intro\"><p><span style=\"font-family: helvetica, arial, sans-serif; font-size: 12pt;\">Airbnb was born in 2007 when two hosts welcomed three guests to their San Francisco home, and has since grown to over 5 million hosts who have welcomed over 2 billion guest arrivals in almost every country across the globe. Every day, hosts offer unique stays and experiences that make it possibl"
+  },
+  {
+    "source": "greenhouse",
+    "company": "airbnb",
+    "company_industry": "Travel Tech",
+    "company_stage": "Series Unknown/Public",
+    "company_market": "Consumer",
+    "role_title": "Claims Experience Specialist (French/Spanish/Italian/Portuguese)",
+    "location": "Canada",
+    "skills_required": [
+      "Go",
+      "RAG",
+      "growth"
+    ],
+    "seniority": "mid",
+    "department": "Other",
+    "jd_snippet": "<div class=\"content-intro\"><p><span style=\"font-family: helvetica, arial, sans-serif; font-size: 12pt;\">Airbnb was born in 2007 when two hosts welcomed three guests to their San Francisco home, and has since grown to over 5 million hosts who have welcomed over 2 billion guest arrivals in almost every country across the globe. Every day, hosts offer unique stays and experiences that make it possibl"
+  },
+  {
+    "source": "greenhouse",
+    "company": "airbnb",
+    "company_industry": "Travel Tech",
+    "company_stage": "Series Unknown/Public",
+    "company_market": "Consumer",
+    "role_title": "Claims Experience Specialist(Japanese and English Speaking)",
+    "location": "Japan",
+    "skills_required": [
+      "Go",
+      "RAG",
+      "growth"
+    ],
+    "seniority": "mid",
+    "department": "Other",
+    "jd_snippet": "<div class=\"content-intro\"><p><span style=\"font-family: helvetica, arial, sans-serif; font-size: 12pt;\">Airbnb was born in 2007 when two hosts welcomed three guests to their San Francisco home, and has since grown to over 5 million hosts who have welcomed over 2 billion guest arrivals in almost every country across the globe. Every day, hosts offer unique stays and experiences that make it possibl"
+  },
+  {
+    "source": "greenhouse",
+    "company": "airbnb",
+    "company_industry": "Travel Tech",
+    "company_stage": "Series Unknown/Public",
+    "company_market": "Consumer",
+    "role_title": "Communications Intern",
+    "location": "United States",
+    "skills_required": [
+      "Go",
+      "Rust",
+      "RAG"
+    ],
+    "seniority": "mid",
+    "department": "Other",
+    "jd_snippet": "<div class=\"content-intro\"><p><span style=\"font-family: helvetica, arial, sans-serif; font-size: 12pt;\">Airbnb was born in 2007 when two hosts welcomed three guests to their San Francisco home, and has since grown to over 5 million hosts who have welcomed over 2 billion guest arrivals in almost every country across the globe. Every day, hosts offer unique stays and experiences that make it possibl"
+  },
+  {
+    "source": "greenhouse",
+    "company": "airbnb",
+    "company_industry": "Travel Tech",
+    "company_stage": "Series Unknown/Public",
+    "company_market": "Consumer",
+    "role_title": "Communications Intern, France",
+    "location": "Paris, France",
+    "skills_required": [
+      "Go",
+      "RAG"
+    ],
+    "seniority": "mid",
+    "department": "Other",
+    "jd_snippet": "<div class=\"content-intro\"><p><span style=\"font-family: helvetica, arial, sans-serif; font-size: 12pt;\">Airbnb was born in 2007 when two hosts welcomed three guests to their San Francisco home, and has since grown to over 5 million hosts who have welcomed over 2 billion guest arrivals in almost every country across the globe. Every day, hosts offer unique stays and experiences that make it possibl"
+  },
+  {
+    "source": "greenhouse",
+    "company": "airbnb",
+    "company_industry": "Travel Tech",
+    "company_stage": "Series Unknown/Public",
+    "company_market": "Consumer",
+    "role_title": "Community Support Sourcing Manager",
+    "location": "United States ",
+    "skills_required": [
+      "Go",
+      "Rust",
+      "RAG",
+      "growth"
+    ],
+    "seniority": "manager",
+    "department": "Other",
+    "jd_snippet": "<div class=\"content-intro\"><p><span style=\"font-family: helvetica, arial, sans-serif; font-size: 12pt;\">Airbnb was born in 2007 when two hosts welcomed three guests to their San Francisco home, and has since grown to over 5 million hosts who have welcomed over 2 billion guest arrivals in almost every country across the globe. Every day, hosts offer unique stays and experiences that make it possibl"
+  },
+  {
+    "source": "greenhouse",
+    "company": "airbnb",
+    "company_industry": "Travel Tech",
+    "company_stage": "Series Unknown/Public",
+    "company_market": "Consumer",
+    "role_title": "Connectivity Specialist",
+    "location": "United States ",
+    "skills_required": [
+      "Go",
+      "SQL",
+      "RAG",
+      "growth"
+    ],
+    "seniority": "mid",
+    "department": "Other",
+    "jd_snippet": "<div class=\"content-intro\"><p><span style=\"font-family: helvetica, arial, sans-serif; font-size: 12pt;\">Airbnb was born in 2007 when two hosts welcomed three guests to their San Francisco home, and has since grown to over 5 million hosts who have welcomed over 2 billion guest arrivals in almost every country across the globe. Every day, hosts offer unique stays and experiences that make it possibl"
+  },
+  {
+    "source": "greenhouse",
+    "company": "airbnb",
+    "company_industry": "Travel Tech",
+    "company_stage": "Series Unknown/Public",
+    "company_market": "Consumer",
+    "role_title": "Conseill\u00e8re de march\u00e9",
+    "location": "Quebec, Canada",
+    "skills_required": [
+      "RAG"
+    ],
+    "seniority": "mid",
+    "department": "Other",
+    "jd_snippet": "<div class=\"content-intro\"><p><span style=\"font-family: helvetica, arial, sans-serif; font-size: 12pt;\">Airbnb was born in 2007 when two hosts welcomed three guests to their San Francisco home, and has since grown to over 5 million hosts who have welcomed over 2 billion guest arrivals in almost every country across the globe. Every day, hosts offer unique stays and experiences that make it possibl"
+  },
+  {
+    "source": "greenhouse",
+    "company": "airbnb",
+    "company_industry": "Travel Tech",
+    "company_stage": "Series Unknown/Public",
+    "company_market": "Consumer",
+    "role_title": "(Contract) Senior Data Scientist, Platform Inference - MarTech DS Measurement",
+    "location": "United States",
+    "skills_required": [
+      "Python",
+      "Go",
+      "SQL",
+      "RAG",
+      "data pipelines",
+      "causal inference"
+    ],
+    "seniority": "senior",
+    "department": "Engineering",
+    "jd_snippet": "<div class=\"content-intro\"><p><span style=\"font-family: helvetica, arial, sans-serif; font-size: 12pt;\">Airbnb was born in 2007 when two hosts welcomed three guests to their San Francisco home, and has since grown to over 5 million hosts who have welcomed over 2 billion guest arrivals in almost every country across the globe. Every day, hosts offer unique stays and experiences that make it possibl"
+  },
+  {
+    "source": "greenhouse",
+    "company": "airbnb",
+    "company_industry": "Travel Tech",
+    "company_stage": "Series Unknown/Public",
+    "company_market": "Consumer",
+    "role_title": "CS Delivery - Supervisor, Safety",
+    "location": "Singapore",
+    "skills_required": [
+      "Go",
+      "SQL",
+      "RAG"
+    ],
+    "seniority": "mid",
+    "department": "Other",
+    "jd_snippet": "<div class=\"content-intro\"><p><span style=\"font-family: helvetica, arial, sans-serif; font-size: 12pt;\">Airbnb was born in 2007 when two hosts welcomed three guests to their San Francisco home, and has since grown to over 5 million hosts who have welcomed over 2 billion guest arrivals in almost every country across the globe. Every day, hosts offer unique stays and experiences that make it possibl"
+  }
+]

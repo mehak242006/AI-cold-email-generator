@@ -1,0 +1,76 @@
+{
+  "source": "github",
+  "username": "vic",
+  "name": "Victor Borja",
+  "bio": "Code Suprematism.\r\n\r\n\r\n",
+  "company": "Life with a mission, a life with purpose.",
+  "location": "Mexico City",
+  "blog": "https://oeiuwq.com",
+  "followers": 604,
+  "public_repos": 401,
+  "top_language": "Nix",
+  "domain": "Software Engineering",
+  "seniority": "senior",
+  "top_repos": [
+    {
+      "name": "with-inputs",
+      "description": "A flake-inputs adapter for Nix projects that don't use `flake.nix`.",
+      "language": "Nix",
+      "stars": 6,
+      "topics": [
+        "dendritic",
+        "flake",
+        "flake-inputs",
+        "nix",
+        "no-flakes",
+        "npins",
+        "stable-nix",
+        "unflake"
+      ],
+      "updated_at": "2026-03-19T01:00:02Z"
+    },
+    {
+      "name": "nfx",
+      "description": "Nix Algebraic Effects System with Handlers",
+      "language": "Nix",
+      "stars": 14,
+      "topics": [
+        "algebraic-effect-handlers",
+        "effect-system",
+        "handlers",
+        "nix"
+      ],
+      "updated_at": "2026-03-17T18:02:29Z"
+    },
+    {
+      "name": "dendritic-flakes",
+      "description": "Dendritic Nix configuration examples with several flake libraries",
+      "language": null,
+      "stars": 0,
+      "topics": [],
+      "updated_at": "2025-12-16T07:08:13Z"
+    }
+  ],
+  "total_stars": 34,
+  "activity": {
+    "recent_pushes": 14,
+    "recent_prs": 10,
+    "recent_issues": 0,
+    "repos_recently_active": [
+      "den",
+      "vix"
+    ]
+  },
+  "topics": [
+    "nix",
+    "repository-search",
+    "starred",
+    "dendritic",
+    "starred-search",
+    "stable-nix",
+    "handlers",
+    "site-generator",
+    "algebraic-effect-handlers",
+    "github-repository-search"
+  ]
+}

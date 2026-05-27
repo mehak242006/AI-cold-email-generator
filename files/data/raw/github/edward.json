@@ -1,0 +1,50 @@
+{
+  "source": "github",
+  "username": "edward",
+  "name": "Edward Ocampo-Gooding",
+  "bio": "",
+  "company": "feenk",
+  "location": "Ottawa, Ontario, Canada",
+  "blog": "",
+  "followers": 350,
+  "public_repos": 124,
+  "top_language": "Smalltalk",
+  "domain": "Software Engineering",
+  "seniority": "mid",
+  "top_repos": [
+    {
+      "name": "hello-world-javascript-action",
+      "description": null,
+      "language": "JavaScript",
+      "stars": 0,
+      "topics": [],
+      "updated_at": "2023-03-29T20:44:53Z"
+    },
+    {
+      "name": "learningGitHubActions",
+      "description": "Just an example repository to learn GitHub Actions in \ud83d\ude04",
+      "language": null,
+      "stars": 0,
+      "topics": [],
+      "updated_at": "2023-03-29T14:58:04Z"
+    },
+    {
+      "name": "hubitat-ideas",
+      "description": "Sketches of ideas to learn Glamorous Toolkit through studying Hubitat",
+      "language": "Smalltalk",
+      "stars": 1,
+      "topics": [],
+      "updated_at": "2025-10-10T03:57:49Z"
+    }
+  ],
+  "total_stars": 1,
+  "activity": {
+    "recent_pushes": 0,
+    "recent_prs": 0,
+    "recent_issues": 0,
+    "repos_recently_active": [
+      "puzzle-time-tracker"
+    ]
+  },
+  "topics": []
+}

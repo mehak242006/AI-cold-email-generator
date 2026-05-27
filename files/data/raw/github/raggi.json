@@ -1,0 +1,38 @@
+{
+  "source": "github",
+  "username": "raggi",
+  "name": "James Tucker",
+  "bio": "Currently: Tailscale\r\n\r\n\r\nPreviously: Fuchsia, GCP, Google stuff, Wildfire, ECL, ...",
+  "company": "Tailscale",
+  "location": "California or Bermuda",
+  "blog": "https://rag.pub",
+  "followers": 871,
+  "public_repos": 192,
+  "top_language": "Go",
+  "domain": "Software Engineering",
+  "seniority": "senior",
+  "top_repos": [
+    {
+      "name": "qransi",
+      "description": "QR code renderer in ANSI blocks",
+      "language": "Go",
+      "stars": 0,
+      "topics": [],
+      "updated_at": "2025-12-09T22:56:14Z"
+    }
+  ],
+  "total_stars": 0,
+  "activity": {
+    "recent_pushes": 2,
+    "recent_prs": 1,
+    "recent_issues": 10,
+    "repos_recently_active": [
+      "desktop-app",
+      "horizon",
+      "tailscale",
+      "wireguard-go",
+      "Slug"
+    ]
+  },
+  "topics": []
+}

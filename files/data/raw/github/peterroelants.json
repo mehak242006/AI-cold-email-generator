@@ -1,0 +1,38 @@
+{
+  "source": "github",
+  "username": "peterroelants",
+  "name": "Peter Roelants",
+  "bio": "",
+  "company": "Anam.ai",
+  "location": "Belgium",
+  "blog": "http://peterroelants.github.io/",
+  "followers": 267,
+  "public_repos": 37,
+  "top_language": "Python",
+  "domain": "Software Engineering",
+  "seniority": "mid",
+  "top_repos": [
+    {
+      "name": "annotated-docs",
+      "description": "Convert annotated functions into JSON Schema for OpenAI function calling",
+      "language": "Python",
+      "stars": 2,
+      "topics": [],
+      "updated_at": "2024-06-18T09:09:21Z"
+    }
+  ],
+  "total_stars": 2,
+  "activity": {
+    "recent_pushes": 0,
+    "recent_prs": 0,
+    "recent_issues": 0,
+    "repos_recently_active": [
+      "Aperant",
+      "notes-on-writing",
+      "BettaFish",
+      "gstack",
+      "nanoclaw"
+    ]
+  },
+  "topics": []
+}

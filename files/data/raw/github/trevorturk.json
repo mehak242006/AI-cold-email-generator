@@ -1,0 +1,54 @@
+{
+  "source": "github",
+  "username": "trevorturk",
+  "name": "Trevor Turk",
+  "bio": "Programming Hello Weather and HuxleyIQ. Previously Impactive, IFTTT, Clearbit, and Basecamp.",
+  "company": "",
+  "location": "",
+  "blog": "",
+  "followers": 371,
+  "public_repos": 88,
+  "top_language": "HTML",
+  "domain": "Software Engineering",
+  "seniority": "mid",
+  "top_repos": [
+    {
+      "name": "trevorturk.github.io",
+      "description": "by bots, for bots (and humans too)",
+      "language": "HTML",
+      "stars": 0,
+      "topics": [],
+      "updated_at": "2026-03-05T22:23:22Z"
+    },
+    {
+      "name": "rails_issue_56065",
+      "description": null,
+      "language": "HTML",
+      "stars": 1,
+      "topics": [],
+      "updated_at": "2026-01-14T18:58:08Z"
+    },
+    {
+      "name": "eager-loading-example",
+      "description": null,
+      "language": "HTML",
+      "stars": 0,
+      "topics": [],
+      "updated_at": "2025-11-05T17:22:16Z"
+    }
+  ],
+  "total_stars": 1,
+  "activity": {
+    "recent_pushes": 6,
+    "recent_prs": 11,
+    "recent_issues": 0,
+    "repos_recently_active": [
+      "ruby_llm",
+      "apple-platform-build-tools-claude-code-plugin",
+      "skills",
+      "cibuildgem",
+      "falcon"
+    ]
+  },
+  "topics": []
+}

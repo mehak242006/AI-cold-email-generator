@@ -1,0 +1,50 @@
+{
+  "source": "github",
+  "username": "fchollet",
+  "name": "Fran\u00e7ois Chollet",
+  "bio": "",
+  "company": "",
+  "location": "",
+  "blog": "https://twitter.com/fchollet",
+  "followers": 17866,
+  "public_repos": 16,
+  "top_language": "Python",
+  "domain": "Software Engineering",
+  "seniority": "principal/staff",
+  "top_repos": [
+    {
+      "name": "namex",
+      "description": "Clean up the public namespace of your package!",
+      "language": "Python",
+      "stars": 59,
+      "topics": [],
+      "updated_at": "2026-02-16T14:10:36Z"
+    },
+    {
+      "name": "ARC-AGI",
+      "description": "The Abstraction and Reasoning Corpus",
+      "language": "JavaScript",
+      "stars": 4734,
+      "topics": [
+        "artificial-intelligence",
+        "intelligence-testing",
+        "program-synthesis",
+        "psychometrics"
+      ],
+      "updated_at": "2026-03-19T06:43:42Z"
+    }
+  ],
+  "total_stars": 4793,
+  "activity": {
+    "recent_pushes": 0,
+    "recent_prs": 0,
+    "recent_issues": 0,
+    "repos_recently_active": []
+  },
+  "topics": [
+    "artificial-intelligence",
+    "psychometrics",
+    "intelligence-testing",
+    "program-synthesis"
+  ]
+}

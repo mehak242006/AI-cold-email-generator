@@ -1,0 +1,53 @@
+{
+  "source": "github",
+  "username": "yyx990803",
+  "name": "Evan You",
+  "bio": "Founder @voidzero-dev, author of @vuejs and @vitejs. Connoisseur of sushi.",
+  "company": "VoidZero",
+  "location": "Singapore",
+  "blog": "http://evanyou.me",
+  "followers": 107423,
+  "public_repos": 199,
+  "top_language": "JavaScript",
+  "domain": "Frontend/Fullstack",
+  "seniority": "principal/staff",
+  "top_repos": [
+    {
+      "name": "bun-vs-node-sea-startup",
+      "description": null,
+      "language": "JavaScript",
+      "stars": 39,
+      "topics": [],
+      "updated_at": "2026-03-07T09:00:32Z"
+    },
+    {
+      "name": "bundle-vs-unbundle",
+      "description": null,
+      "language": "JavaScript",
+      "stars": 20,
+      "topics": [],
+      "updated_at": "2025-11-26T14:35:27Z"
+    },
+    {
+      "name": "oxc-node-loader",
+      "description": null,
+      "language": "JavaScript",
+      "stars": 27,
+      "topics": [],
+      "updated_at": "2025-11-28T01:08:09Z"
+    }
+  ],
+  "total_stars": 86,
+  "activity": {
+    "recent_pushes": 3,
+    "recent_prs": 0,
+    "recent_issues": 0,
+    "repos_recently_active": [
+      "docs-ru",
+      "bun-vs-node-sea-startup",
+      "vite",
+      "rolldown"
+    ]
+  },
+  "topics": []
+}

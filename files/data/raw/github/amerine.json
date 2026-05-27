@@ -1,0 +1,36 @@
+{
+  "source": "github",
+  "username": "amerine",
+  "name": "Mark Turner",
+  "bio": "Just a human slinging code and solving problems while floating on sunbeams through space. \ud83d\ude0d",
+  "company": "renderinc",
+  "location": "Portland",
+  "blog": "http://amerine.net",
+  "followers": 280,
+  "public_repos": 105,
+  "top_language": "Go",
+  "domain": "Software Engineering",
+  "seniority": "mid",
+  "top_repos": [
+    {
+      "name": "aoc",
+      "description": null,
+      "language": "Go",
+      "stars": 0,
+      "topics": [],
+      "updated_at": "2024-12-02T20:39:37Z"
+    }
+  ],
+  "total_stars": 0,
+  "activity": {
+    "recent_pushes": 0,
+    "recent_prs": 0,
+    "recent_issues": 0,
+    "repos_recently_active": [
+      "smart-knn",
+      "context-mode",
+      "nightingale"
+    ]
+  },
+  "topics": []
+}

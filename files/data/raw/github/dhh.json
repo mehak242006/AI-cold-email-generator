@@ -1,0 +1,54 @@
+{
+  "source": "github",
+  "username": "dhh",
+  "name": "David Heinemeier Hansson",
+  "bio": "",
+  "company": "37signals",
+  "location": "",
+  "blog": "https://dhh.dk",
+  "followers": 24542,
+  "public_repos": 4,
+  "top_language": "Ruby",
+  "domain": "Software Engineering",
+  "seniority": "principal/staff",
+  "top_repos": [
+    {
+      "name": "textmate-rails-bundle",
+      "description": "My stripped down Rails bundle for TextMate 2",
+      "language": null,
+      "stars": 51,
+      "topics": [],
+      "updated_at": "2026-03-12T06:50:57Z"
+    },
+    {
+      "name": "asset-hosting-with-minimum-ssl",
+      "description": "Rails plugin for picking a non-ssl asset host as often as possible",
+      "language": "Ruby",
+      "stars": 88,
+      "topics": [],
+      "updated_at": "2026-03-12T06:50:39Z"
+    },
+    {
+      "name": "conductor",
+      "description": null,
+      "language": "Ruby",
+      "stars": 73,
+      "topics": [],
+      "updated_at": "2026-03-12T06:50:42Z"
+    }
+  ],
+  "total_stars": 212,
+  "activity": {
+    "recent_pushes": 28,
+    "recent_prs": 0,
+    "recent_issues": 0,
+    "repos_recently_active": [
+      "omarchy",
+      "omarchy-pkgs",
+      "rails",
+      "omadots",
+      "omarchy-iso"
+    ]
+  },
+  "topics": []
+}

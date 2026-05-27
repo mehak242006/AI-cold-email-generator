@@ -1,0 +1,50 @@
+{
+  "source": "github",
+  "username": "mitchellh",
+  "name": "Mitchell Hashimoto",
+  "bio": "",
+  "company": "",
+  "location": "Los Angeles, CA",
+  "blog": "https://mitchellh.com",
+  "followers": 21179,
+  "public_repos": 116,
+  "top_language": "Zig",
+  "domain": "Software Engineering",
+  "seniority": "principal/staff",
+  "top_repos": [
+    {
+      "name": "vouch",
+      "description": "A community trust management system based on explicit vouches to participate.",
+      "language": "Nushell",
+      "stars": 3972,
+      "topics": [],
+      "updated_at": "2026-03-19T11:34:41Z"
+    },
+    {
+      "name": "zig-quickjs-ng",
+      "description": "Zig build and bindings for quickjs-ng",
+      "language": "Zig",
+      "stars": 103,
+      "topics": [],
+      "updated_at": "2026-03-15T14:56:20Z"
+    },
+    {
+      "name": "zig-mquickjs",
+      "description": "Zig build and bindings for Micro QuickJS",
+      "language": "Zig",
+      "stars": 84,
+      "topics": [],
+      "updated_at": "2026-03-14T07:41:34Z"
+    }
+  ],
+  "total_stars": 4159,
+  "activity": {
+    "recent_pushes": 11,
+    "recent_prs": 5,
+    "recent_issues": 1,
+    "repos_recently_active": [
+      "ghostty"
+    ]
+  },
+  "topics": []
+}

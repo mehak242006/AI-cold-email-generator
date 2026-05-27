@@ -1,0 +1,54 @@
+{
+  "source": "github",
+  "username": "mtodd",
+  "name": "Matt Todd",
+  "bio": "Principal Engineer @github. Ruby/Go mostly. Perpetual student.",
+  "company": "GitHub",
+  "location": "Philadelphia, PA",
+  "blog": "http://maraby.org/",
+  "followers": 960,
+  "public_repos": 162,
+  "top_language": "HTML",
+  "domain": "Software Engineering",
+  "seniority": "senior",
+  "top_repos": [
+    {
+      "name": "dotfiles",
+      "description": "Y'know, .dotfiles",
+      "language": null,
+      "stars": 3,
+      "topics": [],
+      "updated_at": "2023-11-30T02:04:39Z"
+    },
+    {
+      "name": "hugo-nogo",
+      "description": "Why can't I get Hugo to work?",
+      "language": "HTML",
+      "stars": 2,
+      "topics": [],
+      "updated_at": "2023-03-05T06:53:09Z"
+    },
+    {
+      "name": "gh-app-manifest-flow-demo",
+      "description": null,
+      "language": "Go",
+      "stars": 2,
+      "topics": [],
+      "updated_at": "2023-03-05T06:53:09Z"
+    }
+  ],
+  "total_stars": 11,
+  "activity": {
+    "recent_pushes": 0,
+    "recent_prs": 0,
+    "recent_issues": 0,
+    "repos_recently_active": [
+      "kustomize-sops",
+      "discard",
+      "superpowers",
+      "sops",
+      "ruby-xcrypt"
+    ]
+  },
+  "topics": []
+}

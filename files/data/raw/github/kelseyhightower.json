@@ -1,0 +1,50 @@
+{
+  "source": "github",
+  "username": "kelseyhightower",
+  "name": "Kelsey Hightower",
+  "bio": "",
+  "company": "",
+  "location": "Washington",
+  "blog": "",
+  "followers": 23893,
+  "public_repos": 196,
+  "top_language": "Go",
+  "domain": "Software Engineering",
+  "seniority": "principal/staff",
+  "top_repos": [
+    {
+      "name": "cue-labs-example",
+      "description": null,
+      "language": "HCL",
+      "stars": 4,
+      "topics": [],
+      "updated_at": "2025-11-03T17:59:14Z"
+    },
+    {
+      "name": "go-version-action",
+      "description": "Simple Github Action that prints the go version.",
+      "language": "Dockerfile",
+      "stars": 15,
+      "topics": [],
+      "updated_at": "2024-03-03T04:49:55Z"
+    },
+    {
+      "name": "buildinfo",
+      "description": null,
+      "language": "Go",
+      "stars": 29,
+      "topics": [],
+      "updated_at": "2025-11-05T11:50:28Z"
+    }
+  ],
+  "total_stars": 146,
+  "activity": {
+    "recent_pushes": 0,
+    "recent_prs": 0,
+    "recent_issues": 0,
+    "repos_recently_active": [
+      "helix"
+    ]
+  },
+  "topics": []
+}

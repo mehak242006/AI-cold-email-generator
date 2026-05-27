@@ -1,0 +1,54 @@
+{
+  "source": "github",
+  "username": "peleteiro",
+  "name": "Jose Peleteiro",
+  "bio": "Someone who has worked long enough to stop giving himself fancy titles.",
+  "company": "",
+  "location": "Earth",
+  "blog": "https://peleteiro.net",
+  "followers": 235,
+  "public_repos": 4,
+  "top_language": "Go",
+  "domain": "Software Engineering",
+  "seniority": "mid",
+  "top_repos": [
+    {
+      "name": "redirect-server",
+      "description": "Redirects every request to https and to root or www subdomain.",
+      "language": "Go",
+      "stars": 1,
+      "topics": [],
+      "updated_at": "2019-05-14T09:06:56Z"
+    },
+    {
+      "name": "site",
+      "description": "Meu site",
+      "language": "Astro",
+      "stars": 0,
+      "topics": [],
+      "updated_at": "2026-02-21T03:01:28Z"
+    },
+    {
+      "name": "dotfiles",
+      "description": null,
+      "language": "Shell",
+      "stars": 4,
+      "topics": [],
+      "updated_at": "2026-03-08T19:53:42Z"
+    }
+  ],
+  "total_stars": 5,
+  "activity": {
+    "recent_pushes": 6,
+    "recent_prs": 0,
+    "recent_issues": 0,
+    "repos_recently_active": [
+      "site",
+      "dotfiles",
+      "gstack",
+      "xyflow",
+      "agency-agents"
+    ]
+  },
+  "topics": []
+}

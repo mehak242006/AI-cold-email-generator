@@ -1,0 +1,51 @@
+{
+  "source": "github",
+  "username": "hughbien",
+  "name": "Hugh Bien",
+  "bio": "",
+  "company": "",
+  "location": "",
+  "blog": "http://hughbien.com",
+  "followers": 32,
+  "public_repos": 30,
+  "top_language": "Crystal",
+  "domain": "Software Engineering",
+  "seniority": "junior/unknown",
+  "top_repos": [
+    {
+      "name": "quickmake",
+      "description": "Build drawer for Vim",
+      "language": "Vim Script",
+      "stars": 0,
+      "topics": [],
+      "updated_at": "2023-01-15T20:42:35Z"
+    },
+    {
+      "name": "homebrew-tap",
+      "description": "Taps for Homebrew",
+      "language": "Ruby",
+      "stars": 0,
+      "topics": [],
+      "updated_at": "2021-06-03T19:54:37Z"
+    },
+    {
+      "name": "tick",
+      "description": "Command line stock prices",
+      "language": "Crystal",
+      "stars": 1,
+      "topics": [],
+      "updated_at": "2021-03-20T01:32:01Z"
+    }
+  ],
+  "total_stars": 79,
+  "activity": {
+    "recent_pushes": 1,
+    "recent_prs": 0,
+    "recent_issues": 0,
+    "repos_recently_active": [
+      "micasa",
+      "notebook"
+    ]
+  },
+  "topics": []
+}

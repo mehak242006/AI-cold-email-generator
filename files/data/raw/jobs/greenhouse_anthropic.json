@@ -1,0 +1,405 @@
+[
+  {
+    "source": "greenhouse",
+    "company": "anthropic",
+    "company_industry": "AI Safety",
+    "company_stage": "Series C+",
+    "company_market": "B2B/API",
+    "role_title": "Account Coordinator, Healthcare & Life Sciences",
+    "location": "New York City, NY; San Francisco, CA",
+    "skills_required": [
+      "Go",
+      "Rust",
+      "AWS",
+      "RAG"
+    ],
+    "seniority": "mid",
+    "department": "Sales/Marketing",
+    "jd_snippet": "<div class=\"content-intro\"><h2><strong>About Anthropic</strong></h2>\n<p>Anthropic\u2019s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole. Our team is a quickly growing group of committed researchers, engineers, policy experts, and business leaders working together to build beneficial AI systems.</p></d"
+  },
+  {
+    "source": "greenhouse",
+    "company": "anthropic",
+    "company_industry": "AI Safety",
+    "company_stage": "Series C+",
+    "company_market": "B2B/API",
+    "role_title": "Account Executive, Academic Medical Centers",
+    "location": "New York City, NY; San Francisco, CA",
+    "skills_required": [
+      "Go",
+      "Rust",
+      "AWS",
+      "RAG"
+    ],
+    "seniority": "mid",
+    "department": "Sales/Marketing",
+    "jd_snippet": "<div class=\"content-intro\"><h2><strong>About Anthropic</strong></h2>\n<p>Anthropic\u2019s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole. Our team is a quickly growing group of committed researchers, engineers, policy experts, and business leaders working together to build beneficial AI systems.</p></d"
+  },
+  {
+    "source": "greenhouse",
+    "company": "anthropic",
+    "company_industry": "AI Safety",
+    "company_stage": "Series C+",
+    "company_market": "B2B/API",
+    "role_title": "Account Executive, Mid Market - UKI",
+    "location": "Dublin, IE",
+    "skills_required": [
+      "Go",
+      "Rust",
+      "AWS",
+      "RAG",
+      "growth"
+    ],
+    "seniority": "mid",
+    "department": "Sales/Marketing",
+    "jd_snippet": "<div class=\"content-intro\"><h2><strong>About Anthropic</strong></h2>\n<p>Anthropic\u2019s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole. Our team is a quickly growing group of committed researchers, engineers, policy experts, and business leaders working together to build beneficial AI systems.</p></d"
+  },
+  {
+    "source": "greenhouse",
+    "company": "anthropic",
+    "company_industry": "AI Safety",
+    "company_stage": "Series C+",
+    "company_market": "B2B/API",
+    "role_title": "Account Executive, Mid Market - UKI",
+    "location": "Dublin, IE",
+    "skills_required": [
+      "Go",
+      "Rust",
+      "AWS",
+      "RAG",
+      "growth"
+    ],
+    "seniority": "mid",
+    "department": "Sales/Marketing",
+    "jd_snippet": "<div class=\"content-intro\"><h2><strong>About Anthropic</strong></h2>\n<p>Anthropic\u2019s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole. Our team is a quickly growing group of committed researchers, engineers, policy experts, and business leaders working together to build beneficial AI systems.</p></d"
+  },
+  {
+    "source": "greenhouse",
+    "company": "anthropic",
+    "company_industry": "AI Safety",
+    "company_stage": "Series C+",
+    "company_market": "B2B/API",
+    "role_title": "Account Executive, Nonprofit ",
+    "location": "San Francisco, CA | New York City, NY",
+    "skills_required": [
+      "Go",
+      "Rust",
+      "AWS",
+      "LLMs",
+      "RAG",
+      "growth"
+    ],
+    "seniority": "mid",
+    "department": "Sales/Marketing",
+    "jd_snippet": "<div class=\"content-intro\"><h2><strong>About Anthropic</strong></h2>\n<p>Anthropic\u2019s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole. Our team is a quickly growing group of committed researchers, engineers, policy experts, and business leaders working together to build beneficial AI systems.</p></d"
+  },
+  {
+    "source": "greenhouse",
+    "company": "anthropic",
+    "company_industry": "AI Safety",
+    "company_stage": "Series C+",
+    "company_market": "B2B/API",
+    "role_title": "Account Executive, Public Sector - India",
+    "location": "Bangalore, India",
+    "skills_required": [
+      "Go",
+      "Rust",
+      "AWS",
+      "RAG",
+      "growth"
+    ],
+    "seniority": "mid",
+    "department": "Sales/Marketing",
+    "jd_snippet": "<div class=\"content-intro\"><h2><strong>About Anthropic</strong></h2>\n<p>Anthropic\u2019s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole. Our team is a quickly growing group of committed researchers, engineers, policy experts, and business leaders working together to build beneficial AI systems.</p></d"
+  },
+  {
+    "source": "greenhouse",
+    "company": "anthropic",
+    "company_industry": "AI Safety",
+    "company_stage": "Series C+",
+    "company_market": "B2B/API",
+    "role_title": "Account Executive, Startups",
+    "location": "Seoul, South Korea",
+    "skills_required": [
+      "Go",
+      "Rust",
+      "AWS",
+      "LLMs",
+      "RAG",
+      "growth"
+    ],
+    "seniority": "mid",
+    "department": "Sales/Marketing",
+    "jd_snippet": "<div class=\"content-intro\"><h2><strong>About Anthropic</strong></h2>\n<p>Anthropic\u2019s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole. Our team is a quickly growing group of committed researchers, engineers, policy experts, and business leaders working together to build beneficial AI systems.</p></d"
+  },
+  {
+    "source": "greenhouse",
+    "company": "anthropic",
+    "company_industry": "AI Safety",
+    "company_stage": "Series C+",
+    "company_market": "B2B/API",
+    "role_title": "Account Executive, Startups",
+    "location": "San Francisco, CA | New York City, NY",
+    "skills_required": [
+      "Go",
+      "Rust",
+      "AWS",
+      "LLMs",
+      "RAG",
+      "growth"
+    ],
+    "seniority": "mid",
+    "department": "Sales/Marketing",
+    "jd_snippet": "<div class=\"content-intro\"><h2><strong>About Anthropic</strong></h2>\n<p>Anthropic\u2019s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole. Our team is a quickly growing group of committed researchers, engineers, policy experts, and business leaders working together to build beneficial AI systems.</p></d"
+  },
+  {
+    "source": "greenhouse",
+    "company": "anthropic",
+    "company_industry": "AI Safety",
+    "company_stage": "Series C+",
+    "company_market": "B2B/API",
+    "role_title": "AI Productivity Lead, Communications",
+    "location": "New York City, NY; San Francisco, CA; Seattle, WA",
+    "skills_required": [
+      "Go",
+      "Rust",
+      "AWS",
+      "RAG",
+      "growth"
+    ],
+    "seniority": "senior",
+    "department": "Product",
+    "jd_snippet": "<div class=\"content-intro\"><h2><strong>About Anthropic</strong></h2>\n<p>Anthropic\u2019s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole. Our team is a quickly growing group of committed researchers, engineers, policy experts, and business leaders working together to build beneficial AI systems.</p></d"
+  },
+  {
+    "source": "greenhouse",
+    "company": "anthropic",
+    "company_industry": "AI Safety",
+    "company_stage": "Series C+",
+    "company_market": "B2B/API",
+    "role_title": "Analyst, The Anthropic Institute",
+    "location": "San Francisco, CA",
+    "skills_required": [
+      "Go",
+      "Rust",
+      "AWS",
+      "RAG",
+      "growth"
+    ],
+    "seniority": "mid",
+    "department": "People/Recruiting",
+    "jd_snippet": "<div class=\"content-intro\"><h2><strong>About Anthropic</strong></h2>\n<p>Anthropic\u2019s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole. Our team is a quickly growing group of committed researchers, engineers, policy experts, and business leaders working together to build beneficial AI systems.</p></d"
+  },
+  {
+    "source": "greenhouse",
+    "company": "anthropic",
+    "company_industry": "AI Safety",
+    "company_stage": "Series C+",
+    "company_market": "B2B/API",
+    "role_title": "Analytics Data Engineer",
+    "location": "San Francisco, CA | New York City, NY | Seattle, WA",
+    "skills_required": [
+      "Python",
+      "Go",
+      "Rust",
+      "AWS",
+      "dbt",
+      "Airflow",
+      "SQL",
+      "RAG",
+      "data pipelines",
+      "growth"
+    ],
+    "seniority": "mid",
+    "department": "Engineering",
+    "jd_snippet": "<div class=\"content-intro\"><h2><strong>About Anthropic</strong></h2>\n<p>Anthropic\u2019s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole. Our team is a quickly growing group of committed researchers, engineers, policy experts, and business leaders working together to build beneficial AI systems.</p></d"
+  },
+  {
+    "source": "greenhouse",
+    "company": "anthropic",
+    "company_industry": "AI Safety",
+    "company_stage": "Series C+",
+    "company_market": "B2B/API",
+    "role_title": "Analytics Data Engineering Manager, Product",
+    "location": "San Francisco, CA | New York City, NY | Seattle, WA",
+    "skills_required": [
+      "Python",
+      "Go",
+      "Rust",
+      "AWS",
+      "dbt",
+      "SQL",
+      "RAG",
+      "data pipelines",
+      "product analytics",
+      "growth"
+    ],
+    "seniority": "manager",
+    "department": "Engineering",
+    "jd_snippet": "<div class=\"content-intro\"><h2><strong>About Anthropic</strong></h2>\n<p>Anthropic\u2019s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole. Our team is a quickly growing group of committed researchers, engineers, policy experts, and business leaders working together to build beneficial AI systems.</p></d"
+  },
+  {
+    "source": "greenhouse",
+    "company": "anthropic",
+    "company_industry": "AI Safety",
+    "company_stage": "Series C+",
+    "company_market": "B2B/API",
+    "role_title": "Anthropic AI Safety Fellow",
+    "location": "London, UK; Ontario, CAN; Remote-Friendly, United States; San Francisco, CA",
+    "skills_required": [
+      "Python",
+      "Go",
+      "Rust",
+      "AWS",
+      "deep learning",
+      "RAG"
+    ],
+    "seniority": "mid",
+    "department": "People/Recruiting",
+    "jd_snippet": "<div class=\"content-intro\"><h2><strong>About Anthropic</strong></h2>\n<p>Anthropic\u2019s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole. Our team is a quickly growing group of committed researchers, engineers, policy experts, and business leaders working together to build beneficial AI systems.</p></d"
+  },
+  {
+    "source": "greenhouse",
+    "company": "anthropic",
+    "company_industry": "AI Safety",
+    "company_stage": "Series C+",
+    "company_market": "B2B/API",
+    "role_title": "Anthropic AI Security Fellow",
+    "location": "London, UK; Ontario, CAN; Remote-Friendly, United States; San Francisco, CA",
+    "skills_required": [
+      "Python",
+      "Go",
+      "Rust",
+      "AWS",
+      "deep learning",
+      "RAG"
+    ],
+    "seniority": "mid",
+    "department": "People/Recruiting",
+    "jd_snippet": "<div class=\"content-intro\"><h2><strong>About Anthropic</strong></h2>\n<p>Anthropic\u2019s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole. Our team is a quickly growing group of committed researchers, engineers, policy experts, and business leaders working together to build beneficial AI systems.</p></d"
+  },
+  {
+    "source": "greenhouse",
+    "company": "anthropic",
+    "company_industry": "AI Safety",
+    "company_stage": "Series C+",
+    "company_market": "B2B/API",
+    "role_title": "Application Security Engineer",
+    "location": "Remote-Friendly (Travel-Required) | San Francisco, CA | Seattle, WA | New York City, NY",
+    "skills_required": [
+      "Python",
+      "Go",
+      "Rust",
+      "Java",
+      "Kubernetes",
+      "Docker",
+      "AWS",
+      "GCP",
+      "RAG",
+      "microservices"
+    ],
+    "seniority": "mid",
+    "department": "Engineering",
+    "jd_snippet": "<div class=\"content-intro\"><h2><strong>About Anthropic</strong></h2>\n<p>Anthropic\u2019s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole. Our team is a quickly growing group of committed researchers, engineers, policy experts, and business leaders working together to build beneficial AI systems.</p></d"
+  },
+  {
+    "source": "greenhouse",
+    "company": "anthropic",
+    "company_industry": "AI Safety",
+    "company_stage": "Series C+",
+    "company_market": "B2B/API",
+    "role_title": "Application Security Engineering Manager",
+    "location": "New York City, NY; San Francisco, CA; Seattle, WA",
+    "skills_required": [
+      "Go",
+      "Rust",
+      "Kubernetes",
+      "Docker",
+      "AWS",
+      "GCP",
+      "RAG"
+    ],
+    "seniority": "manager",
+    "department": "Engineering",
+    "jd_snippet": "<div class=\"content-intro\"><h2><strong>About Anthropic</strong></h2>\n<p>Anthropic\u2019s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole. Our team is a quickly growing group of committed researchers, engineers, policy experts, and business leaders working together to build beneficial AI systems.</p></d"
+  },
+  {
+    "source": "greenhouse",
+    "company": "anthropic",
+    "company_industry": "AI Safety",
+    "company_stage": "Series C+",
+    "company_market": "B2B/API",
+    "role_title": "Applied AI Engineer",
+    "location": "Seoul, South Korea",
+    "skills_required": [
+      "Python",
+      "Go",
+      "Rust",
+      "AWS",
+      "LLMs",
+      "RAG"
+    ],
+    "seniority": "mid",
+    "department": "Engineering",
+    "jd_snippet": "<div class=\"content-intro\"><h2><strong>About Anthropic</strong></h2>\n<p>Anthropic\u2019s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole. Our team is a quickly growing group of committed researchers, engineers, policy experts, and business leaders working together to build beneficial AI systems.</p></d"
+  },
+  {
+    "source": "greenhouse",
+    "company": "anthropic",
+    "company_industry": "AI Safety",
+    "company_stage": "Series C+",
+    "company_market": "B2B/API",
+    "role_title": "Applied AI Engineer",
+    "location": "Tokyo, Japan",
+    "skills_required": [
+      "Python",
+      "Go",
+      "Rust",
+      "AWS",
+      "LLMs",
+      "RAG"
+    ],
+    "seniority": "mid",
+    "department": "Engineering",
+    "jd_snippet": "<div class=\"content-intro\"><h2><strong>About Anthropic</strong></h2>\n<p>Anthropic\u2019s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole. Our team is a quickly growing group of committed researchers, engineers, policy experts, and business leaders working together to build beneficial AI systems.</p></d"
+  },
+  {
+    "source": "greenhouse",
+    "company": "anthropic",
+    "company_industry": "AI Safety",
+    "company_stage": "Series C+",
+    "company_market": "B2B/API",
+    "role_title": "Applied AI Engineer, Beneficial Deployments",
+    "location": "San Francisco, CA | New York City, NY",
+    "skills_required": [
+      "Go",
+      "Rust",
+      "AWS",
+      "RAG"
+    ],
+    "seniority": "mid",
+    "department": "Engineering",
+    "jd_snippet": "<div class=\"content-intro\"><h2><strong>About Anthropic</strong></h2>\n<p>Anthropic\u2019s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole. Our team is a quickly growing group of committed researchers, engineers, policy experts, and business leaders working together to build beneficial AI systems.</p></d"
+  },
+  {
+    "source": "greenhouse",
+    "company": "anthropic",
+    "company_industry": "AI Safety",
+    "company_stage": "Series C+",
+    "company_market": "B2B/API",
+    "role_title": "Applied AI Engineer (Digital Natives Business) ",
+    "location": "San Francisco, CA | New York City, NY | Seattle, WA",
+    "skills_required": [
+      "Python",
+      "Go",
+      "Rust",
+      "TypeScript",
+      "AWS",
+      "LLMs",
+      "RAG"
+    ],
+    "seniority": "mid",
+    "department": "Engineering",
+    "jd_snippet": "<div class=\"content-intro\"><h2><strong>About Anthropic</strong></h2>\n<p>Anthropic\u2019s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole. Our team is a quickly growing group of committed researchers, engineers, policy experts, and business leaders working together to build beneficial AI systems.</p></d"
+  }
+]

@@ -1,0 +1,63 @@
+{
+  "source": "github",
+  "username": "joaovitor",
+  "name": "Joao Vitor Lacerda Guimaraes",
+  "bio": "",
+  "company": "Zero Hash",
+  "location": "Belo Horizonte, MG, Brasil",
+  "blog": "",
+  "followers": 129,
+  "public_repos": 32,
+  "top_language": "Shell",
+  "domain": "Infrastructure/DevOps",
+  "seniority": "mid",
+  "top_repos": [
+    {
+      "name": "parallel_commands",
+      "description": "Parallel commands",
+      "language": "Shell",
+      "stars": 7,
+      "topics": [],
+      "updated_at": "2025-07-06T20:33:46Z"
+    },
+    {
+      "name": "kubernetes-on-digital-ocean",
+      "description": "Kubernetes on Digital Ocean",
+      "language": null,
+      "stars": 3,
+      "topics": [
+        "digital-ocean",
+        "doks",
+        "elasticsearch",
+        "external-dns",
+        "kubernetes"
+      ],
+      "updated_at": "2025-10-27T11:06:19Z"
+    },
+    {
+      "name": "cloud-build-demo",
+      "description": "Google Cloud Build Demo Project",
+      "language": "Java",
+      "stars": 0,
+      "topics": [
+        "google-cloud-build"
+      ],
+      "updated_at": "2019-08-01T04:47:24Z"
+    }
+  ],
+  "total_stars": 10,
+  "activity": {
+    "recent_pushes": 0,
+    "recent_prs": 0,
+    "recent_issues": 0,
+    "repos_recently_active": []
+  },
+  "topics": [
+    "google-cloud-build",
+    "elasticsearch",
+    "doks",
+    "kubernetes",
+    "digital-ocean",
+    "external-dns"
+  ]
+}

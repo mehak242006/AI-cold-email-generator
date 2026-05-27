@@ -1,0 +1,52 @@
+{
+  "source": "github",
+  "username": "shenoudab",
+  "name": "Shenouda Bertel",
+  "bio": "Passionate Product Mindset, Product Manager, Entrepreneur & Developer .. Thinking for Clarity of Thoughts ",
+  "company": "mobiThought",
+  "location": "Germany",
+  "blog": "shenoudabertel.net",
+  "followers": 66,
+  "public_repos": 30,
+  "top_language": "JavaScript",
+  "domain": "Frontend/Fullstack",
+  "seniority": "junior/unknown",
+  "top_repos": [
+    {
+      "name": "docs",
+      "description": null,
+      "language": "MDX",
+      "stars": 0,
+      "topics": [],
+      "updated_at": "2025-11-05T11:58:46Z"
+    },
+    {
+      "name": "reactnd-flashcards",
+      "description": "Flashcards Project - Udacity's React Nanodegree - 3rd Project using ReactNative",
+      "language": "JavaScript",
+      "stars": 0,
+      "topics": [],
+      "updated_at": "2018-05-27T18:39:37Z"
+    },
+    {
+      "name": "reactnd-readable",
+      "description": "My Readable Project - Udacity's React Nanodegree - 2nd Project using Redux and React",
+      "language": "JavaScript",
+      "stars": 0,
+      "topics": [],
+      "updated_at": "2018-03-13T16:19:57Z"
+    }
+  ],
+  "total_stars": 6,
+  "activity": {
+    "recent_pushes": 0,
+    "recent_prs": 0,
+    "recent_issues": 0,
+    "repos_recently_active": [
+      "pm-skills",
+      "testing-business-ideas-with-claude",
+      "skills"
+    ]
+  },
+  "topics": []
+}

@@ -1,0 +1,51 @@
+{
+  "source": "github",
+  "username": "rauchg",
+  "name": "Guillermo Rauch",
+  "bio": "",
+  "company": "https://vercel.com",
+  "location": "SF",
+  "blog": "http://twitter.com/rauchg",
+  "followers": 16574,
+  "public_repos": 140,
+  "top_language": "TypeScript",
+  "domain": "Software Engineering",
+  "seniority": "principal/staff",
+  "top_repos": [
+    {
+      "name": "ai-say",
+      "description": null,
+      "language": "JavaScript",
+      "stars": 7,
+      "topics": [],
+      "updated_at": "2026-02-10T17:33:29Z"
+    },
+    {
+      "name": "typing-stats",
+      "description": null,
+      "language": "Swift",
+      "stars": 13,
+      "topics": [],
+      "updated_at": "2026-02-02T08:02:19Z"
+    },
+    {
+      "name": "doom-captcha",
+      "description": null,
+      "language": "C++",
+      "stars": 711,
+      "topics": [],
+      "updated_at": "2026-03-09T12:30:37Z"
+    }
+  ],
+  "total_stars": 1223,
+  "activity": {
+    "recent_pushes": 1,
+    "recent_prs": 3,
+    "recent_issues": 0,
+    "repos_recently_active": [
+      "blog",
+      "sso-wall-of-shame"
+    ]
+  },
+  "topics": []
+}

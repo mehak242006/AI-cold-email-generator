@@ -1,0 +1,40 @@
+{
+  "source": "github",
+  "username": "malkomalko",
+  "name": "Robert Malko",
+  "bio": "Innovation @ MGM Resorts International",
+  "company": "Doximity",
+  "location": "Atlanta, GA",
+  "blog": "",
+  "followers": 179,
+  "public_repos": 144,
+  "top_language": "Svelte",
+  "domain": "Software Engineering",
+  "seniority": "mid",
+  "top_repos": [
+    {
+      "name": "dotfiles",
+      "description": null,
+      "language": null,
+      "stars": 0,
+      "topics": [],
+      "updated_at": "2021-10-27T12:45:40Z"
+    },
+    {
+      "name": "pivotal-tracker-hub",
+      "description": null,
+      "language": "Svelte",
+      "stars": 0,
+      "topics": [],
+      "updated_at": "2021-10-07T17:32:51Z"
+    }
+  ],
+  "total_stars": 0,
+  "activity": {
+    "recent_pushes": 0,
+    "recent_prs": 0,
+    "recent_issues": 0,
+    "repos_recently_active": []
+  },
+  "topics": []
+}

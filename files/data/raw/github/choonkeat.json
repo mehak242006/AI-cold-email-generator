@@ -1,0 +1,58 @@
+{
+  "source": "github",
+  "username": "choonkeat",
+  "name": "Chew Choon Keat",
+  "bio": "",
+  "company": "",
+  "location": "Singapore",
+  "blog": "https://blog.choonkeat.com",
+  "followers": 195,
+  "public_repos": 170,
+  "top_language": "HTML",
+  "domain": "Software Engineering",
+  "seniority": "mid",
+  "top_repos": [
+    {
+      "name": "purets",
+      "description": "Typescript minus minus",
+      "language": "JavaScript",
+      "stars": 0,
+      "topics": [],
+      "updated_at": "2026-03-14T05:19:27Z"
+    },
+    {
+      "name": "agent-reverse-proxy",
+      "description": null,
+      "language": "Go",
+      "stars": 0,
+      "topics": [],
+      "updated_at": "2026-03-14T05:44:19Z"
+    },
+    {
+      "name": "agent-chat",
+      "description": "A \"less intimidating\" chat UI for any agent",
+      "language": "JavaScript",
+      "stars": 0,
+      "topics": [],
+      "updated_at": "2026-03-13T00:43:47Z"
+    }
+  ],
+  "total_stars": 0,
+  "activity": {
+    "recent_pushes": 22,
+    "recent_prs": 3,
+    "recent_issues": 0,
+    "repos_recently_active": [
+      "purets",
+      "tiny-form-fields",
+      "agent-reverse-proxy",
+      "swe-swe",
+      "agent-chat"
+    ]
+  },
+  "topics": [
+    "whiteboard",
+    "turtle-graphics",
+    "mcp"
+  ]
+}

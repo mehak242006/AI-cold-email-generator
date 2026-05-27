@@ -1,0 +1,69 @@
+{
+  "source": "github",
+  "username": "jxnblk",
+  "name": "Brent Jackson",
+  "bio": "Building @system-ui @styled-system, @rebassjs, MDX Deck",
+  "company": "",
+  "location": "New York City",
+  "blog": "https://jxnblk.com",
+  "followers": 6094,
+  "public_repos": 265,
+  "top_language": "JavaScript",
+  "domain": "Frontend/Fullstack",
+  "seniority": "principal/staff",
+  "top_repos": [
+    {
+      "name": "valtown-github-sync-v2",
+      "description": "Sync files from Val Town to GitHub and back",
+      "language": "TypeScript",
+      "stars": 1,
+      "topics": [],
+      "updated_at": "2025-02-17T13:07:42Z"
+    },
+    {
+      "name": "valtown-github-sync",
+      "description": "Demo repo for https://val.town/v/jxnblk/gitHubSync",
+      "language": "TypeScript",
+      "stars": 1,
+      "topics": [],
+      "updated_at": "2024-12-15T20:21:05Z"
+    },
+    {
+      "name": "layouts",
+      "description": "Grab-and-go layouts for React",
+      "language": "JavaScript",
+      "stars": 215,
+      "topics": [
+        "css",
+        "emotion",
+        "layout",
+        "react",
+        "rebass",
+        "styled-components",
+        "styles",
+        "theme-ui",
+        "ui"
+      ],
+      "updated_at": "2025-03-27T21:37:42Z"
+    }
+  ],
+  "total_stars": 475,
+  "activity": {
+    "recent_pushes": 0,
+    "recent_prs": 0,
+    "recent_issues": 0,
+    "repos_recently_active": []
+  },
+  "topics": [
+    "styles",
+    "layout",
+    "css",
+    "badge",
+    "rebass",
+    "styled-components",
+    "theme-ui",
+    "image",
+    "react",
+    "color"
+  ]
+}

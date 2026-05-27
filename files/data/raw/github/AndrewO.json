@@ -1,0 +1,40 @@
+{
+  "source": "github",
+  "username": "AndrewO",
+  "name": "Andrew O'Brien",
+  "bio": "",
+  "company": "",
+  "location": "Annapolis, MD",
+  "blog": "https://rls.social/@AndrewO",
+  "followers": 54,
+  "public_repos": 68,
+  "top_language": "TypeScript",
+  "domain": "Software Engineering",
+  "seniority": "junior/unknown",
+  "top_repos": [
+    {
+      "name": "canary-releaser",
+      "description": "Demonstration of converting a command utility into a Temporal workflow",
+      "language": "TypeScript",
+      "stars": 1,
+      "topics": [],
+      "updated_at": "2023-03-05T06:14:38Z"
+    },
+    {
+      "name": "create-package",
+      "description": "NPM create script for my presets.",
+      "language": "Shell",
+      "stars": 2,
+      "topics": [],
+      "updated_at": "2023-03-05T06:14:38Z"
+    }
+  ],
+  "total_stars": 3,
+  "activity": {
+    "recent_pushes": 0,
+    "recent_prs": 0,
+    "recent_issues": 0,
+    "repos_recently_active": []
+  },
+  "topics": []
+}

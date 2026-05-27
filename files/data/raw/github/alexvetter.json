@@ -1,0 +1,58 @@
+{
+  "source": "github",
+  "username": "alexvetter",
+  "name": "Alexander Vetter",
+  "bio": "",
+  "company": "dealercenter-digital",
+  "location": "Landshut, Germany",
+  "blog": "https://www.alexvetter.de",
+  "followers": 32,
+  "public_repos": 9,
+  "top_language": "Java",
+  "domain": "Software Engineering",
+  "seniority": "junior/unknown",
+  "top_repos": [
+    {
+      "name": "vertx3-gradle-scala",
+      "description": "This is a very simple example to show how to get goin' with Vert.x, Scala and Gradle.",
+      "language": "Scala",
+      "stars": 1,
+      "topics": [
+        "gradle",
+        "scala",
+        "vertx"
+      ],
+      "updated_at": "2019-05-02T23:02:35Z"
+    },
+    {
+      "name": "thesis-reactive-design-patterns",
+      "description": "Masterarbeit zum Thema \"Reactive Design Patterns\"",
+      "language": "TeX",
+      "stars": 3,
+      "topics": [],
+      "updated_at": "2016-06-20T07:40:10Z"
+    },
+    {
+      "name": "vertx3-restexample",
+      "description": "Simple rest application with vertx3",
+      "language": "Java",
+      "stars": 1,
+      "topics": [],
+      "updated_at": "2015-08-29T13:51:49Z"
+    }
+  ],
+  "total_stars": 20,
+  "activity": {
+    "recent_pushes": 0,
+    "recent_prs": 0,
+    "recent_issues": 0,
+    "repos_recently_active": [
+      "vendure-demo"
+    ]
+  },
+  "topics": [
+    "scala",
+    "gradle",
+    "vertx"
+  ]
+}

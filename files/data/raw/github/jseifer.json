@@ -1,0 +1,40 @@
+{
+  "source": "github",
+  "username": "jseifer",
+  "name": "Jason Seifer",
+  "bio": "",
+  "company": "Doximity",
+  "location": "Orlando, FL",
+  "blog": "http://www.jasonseifer.com",
+  "followers": 248,
+  "public_repos": 15,
+  "top_language": "JavaScript",
+  "domain": "Frontend/Fullstack",
+  "seniority": "mid",
+  "top_repos": [
+    {
+      "name": "rails-select2-example",
+      "description": null,
+      "language": "JavaScript",
+      "stars": 15,
+      "topics": [],
+      "updated_at": "2023-08-04T10:53:53Z"
+    },
+    {
+      "name": "dotvim",
+      "description": "My vim config",
+      "language": "VimL",
+      "stars": 4,
+      "topics": [],
+      "updated_at": "2015-11-11T00:24:10Z"
+    }
+  ],
+  "total_stars": 19,
+  "activity": {
+    "recent_pushes": 0,
+    "recent_prs": 0,
+    "recent_issues": 0,
+    "repos_recently_active": []
+  },
+  "topics": []
+}

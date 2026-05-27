@@ -1,0 +1,70 @@
+{
+  "source": "github",
+  "username": "andrew",
+  "name": "Andrew Nesbitt",
+  "bio": "Working on mapping the world of open source software @ecosyste-ms  and empowering developers with @octobox ",
+  "company": "ecosyste-ms and @octobox ",
+  "location": "Bristol, UK",
+  "blog": "https://nesbitt.io",
+  "followers": 3492,
+  "public_repos": 166,
+  "top_language": "PLpgSQL",
+  "domain": "Software Engineering",
+  "seniority": "senior",
+  "top_repos": [
+    {
+      "name": "omni_git",
+      "description": "A PostgreSQL extension that stores git repositories in database tables and serves the git smart HTTP protocol, turning Postgres into a git remote.",
+      "language": "PLpgSQL",
+      "stars": 5,
+      "topics": [],
+      "updated_at": "2026-03-14T20:01:02Z"
+    },
+    {
+      "name": "foss-backstage",
+      "description": "Is InnerSource Commons good for open source?",
+      "language": "Ruby",
+      "stars": 2,
+      "topics": [],
+      "updated_at": "2026-03-18T15:53:09Z"
+    },
+    {
+      "name": "gitlocal",
+      "description": "A pre-commit hook for .gitlocal marked files",
+      "language": "Shell",
+      "stars": 3,
+      "topics": [
+        "git",
+        "gitlocal",
+        "pre-commit",
+        "pre-commit-hook"
+      ],
+      "updated_at": "2026-03-09T05:20:51Z"
+    }
+  ],
+  "total_stars": 91,
+  "activity": {
+    "recent_pushes": 20,
+    "recent_prs": 3,
+    "recent_issues": 1,
+    "repos_recently_active": [
+      "proxy",
+      "octobox",
+      "ost",
+      "radar",
+      "dependabot"
+    ]
+  },
+  "topics": [
+    "gitlocal",
+    "agent-skills",
+    "software-heritage",
+    "pre-commit",
+    "swhid",
+    "package-management",
+    "git",
+    "dependency-management",
+    "claude-code",
+    "skill"
+  ]
+}

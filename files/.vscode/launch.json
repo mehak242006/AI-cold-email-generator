@@ -1,0 +1,54 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "1. Generate synthetic data",
+      "type": "python",
+      "request": "launch",
+      "program": "${workspaceFolder}/scripts/generate_synthetic.py",
+      "args": ["--count", "500"]
+    },
+    {
+      "name": "2. Scrape GitHub",
+      "type": "python",
+      "request": "launch",
+      "program": "${workspaceFolder}/scripts/scrape_github.py"
+    },
+    {
+      "name": "3. Scrape job boards",
+      "type": "python",
+      "request": "launch",
+      "program": "${workspaceFolder}/scripts/scrape_jobs.py"
+    },
+    {
+      "name": "4. Parse LinkedIn CSV",
+      "type": "python",
+      "request": "launch",
+      "program": "${workspaceFolder}/scripts/parse_linkedin.py"
+    },
+    {
+      "name": "5. Build training dataset",
+      "type": "python",
+      "request": "launch",
+      "program": "${workspaceFolder}/scripts/build_dataset.py"
+    },
+    {
+      "name": "6. Train model (LoRA)",
+      "type": "python",
+      "request": "launch",
+      "program": "${workspaceFolder}/model/train.py"
+    },
+    {
+      "name": "7. Merge LoRA adapter",
+      "type": "python",
+      "request": "launch",
+      "program": "${workspaceFolder}/model/merge_adapter.py"
+    },
+    {
+      "name": "8. Run inference API",
+      "type": "python",
+      "request": "launch",
+      "program": "${workspaceFolder}/api/inference.py"
+    }
+  ]
+}

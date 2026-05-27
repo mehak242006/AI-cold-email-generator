@@ -1,0 +1,53 @@
+{
+  "source": "github",
+  "username": "tobi",
+  "name": "Tobias L\u00fctke",
+  "bio": "",
+  "company": "Shopify",
+  "location": "Ottawa, Canada",
+  "blog": "tobi.lutke.com",
+  "followers": 4457,
+  "public_repos": 85,
+  "top_language": "Ruby",
+  "domain": "Software Engineering",
+  "seniority": "senior",
+  "top_repos": [
+    {
+      "name": "pi-gpu-monitor",
+      "description": "Live GPU monitoring widget for pi \u2014 sparkline utilization and memory via nvidia-smi",
+      "language": "TypeScript",
+      "stars": 3,
+      "topics": [],
+      "updated_at": "2026-03-16T05:58:39Z"
+    },
+    {
+      "name": "amux",
+      "description": null,
+      "language": "TypeScript",
+      "stars": 17,
+      "topics": [],
+      "updated_at": "2026-03-18T17:59:19Z"
+    },
+    {
+      "name": "onix",
+      "description": "what if the entire world of gems is available as nixpkgs like thing?",
+      "language": "Ruby",
+      "stars": 8,
+      "topics": [],
+      "updated_at": "2026-03-02T23:18:45Z"
+    }
+  ],
+  "total_stars": 684,
+  "activity": {
+    "recent_pushes": 27,
+    "recent_prs": 3,
+    "recent_issues": 0,
+    "repos_recently_active": [
+      "liquid-il",
+      "string_view",
+      "liquid-spec",
+      "amux"
+    ]
+  },
+  "topics": []
+}

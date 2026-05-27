@@ -1,0 +1,53 @@
+{
+  "source": "github",
+  "username": "sverrejoh",
+  "name": "Sverre Johansen",
+  "bio": "",
+  "company": "Microsoft",
+  "location": "Oslo, Norway",
+  "blog": "http://sverrejoh.org",
+  "followers": 187,
+  "public_repos": 86,
+  "top_language": "Shell",
+  "domain": "Software Engineering",
+  "seniority": "mid",
+  "top_repos": [
+    {
+      "name": "ado-tui",
+      "description": "A world-class TUI for Azure DevOps, built with Rust and Ratatui",
+      "language": "Rust",
+      "stars": 0,
+      "topics": [],
+      "updated_at": "2026-02-09T13:45:02Z"
+    },
+    {
+      "name": "isolated-declarations-codefix",
+      "description": null,
+      "language": "TypeScript",
+      "stars": 0,
+      "topics": [],
+      "updated_at": "2026-03-06T19:08:19Z"
+    },
+    {
+      "name": "spillklokke",
+      "description": "Colorful countdown timer for children",
+      "language": "HTML",
+      "stars": 0,
+      "topics": [],
+      "updated_at": "2025-11-24T22:12:04Z"
+    }
+  ],
+  "total_stars": 0,
+  "activity": {
+    "recent_pushes": 10,
+    "recent_prs": 3,
+    "recent_issues": 1,
+    "repos_recently_active": [
+      "isolated-declarations-codefix",
+      "rootshell",
+      "rnx-kit",
+      "oxc"
+    ]
+  },
+  "topics": []
+}

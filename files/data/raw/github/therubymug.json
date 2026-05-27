@@ -1,0 +1,40 @@
+{
+  "source": "github",
+  "username": "therubymug",
+  "name": "Rogelio J. Samour",
+  "bio": "Human. Programmer. Alumni: @hashrocket, @goldstar.",
+  "company": "",
+  "location": "Portland, Oregon",
+  "blog": "",
+  "followers": 138,
+  "public_repos": 22,
+  "top_language": "CSS",
+  "domain": "Frontend/Fullstack",
+  "seniority": "mid",
+  "top_repos": [
+    {
+      "name": "cromley",
+      "description": "A collection of Dockerfiles.",
+      "language": null,
+      "stars": 0,
+      "topics": [],
+      "updated_at": "2019-03-25T22:31:46Z"
+    },
+    {
+      "name": "therubymug.github.io",
+      "description": null,
+      "language": "CSS",
+      "stars": 0,
+      "topics": [],
+      "updated_at": "2015-09-05T00:27:36Z"
+    }
+  ],
+  "total_stars": 0,
+  "activity": {
+    "recent_pushes": 0,
+    "recent_prs": 0,
+    "recent_issues": 0,
+    "repos_recently_active": []
+  },
+  "topics": []
+}

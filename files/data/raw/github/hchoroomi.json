@@ -1,0 +1,27 @@
+{
+  "source": "github",
+  "username": "hchoroomi",
+  "name": "H Choroomi",
+  "bio": "",
+  "company": "",
+  "location": "",
+  "blog": "",
+  "followers": 73,
+  "public_repos": 54,
+  "top_language": "Unknown",
+  "domain": "Software Engineering",
+  "seniority": "junior/unknown",
+  "top_repos": [],
+  "total_stars": 0,
+  "activity": {
+    "recent_pushes": 0,
+    "recent_prs": 0,
+    "recent_issues": 0,
+    "repos_recently_active": [
+      "cmux",
+      "chatterbox",
+      "checkset"
+    ]
+  },
+  "topics": []
+}

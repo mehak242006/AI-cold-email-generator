@@ -1,0 +1,51 @@
+{
+  "source": "github",
+  "username": "kjf",
+  "name": "Kevin Fagan",
+  "bio": "",
+  "company": "",
+  "location": "Dublin, Ireland",
+  "blog": "",
+  "followers": 44,
+  "public_repos": 3,
+  "top_language": "Ruby",
+  "domain": "Software Engineering",
+  "seniority": "junior/unknown",
+  "top_repos": [
+    {
+      "name": "tu-dublin-deep-learning",
+      "description": null,
+      "language": null,
+      "stars": 0,
+      "topics": [],
+      "updated_at": "2024-12-15T10:21:17Z"
+    },
+    {
+      "name": "firecamp",
+      "description": null,
+      "language": null,
+      "stars": 0,
+      "topics": [],
+      "updated_at": "2024-02-29T20:33:53Z"
+    },
+    {
+      "name": "dublin_bikes",
+      "description": null,
+      "language": "Ruby",
+      "stars": 11,
+      "topics": [],
+      "updated_at": "2014-05-12T22:58:53Z"
+    }
+  ],
+  "total_stars": 11,
+  "activity": {
+    "recent_pushes": 0,
+    "recent_prs": 0,
+    "recent_issues": 0,
+    "repos_recently_active": [
+      "better-bear-cli",
+      "starter"
+    ]
+  },
+  "topics": []
+}

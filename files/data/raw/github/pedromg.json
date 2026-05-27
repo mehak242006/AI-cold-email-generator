@@ -1,0 +1,56 @@
+{
+  "source": "github",
+  "username": "pedromg",
+  "name": "pedro mg",
+  "bio": "software engineer",
+  "company": "",
+  "location": "Porto",
+  "blog": "http://blog.tquadrado.com",
+  "followers": 54,
+  "public_repos": 56,
+  "top_language": "Go",
+  "domain": "Software Engineering",
+  "seniority": "junior/unknown",
+  "top_repos": [
+    {
+      "name": "vim_pr0kter",
+      "description": "Vim colorscheme",
+      "language": "Vim script",
+      "stars": 3,
+      "topics": [],
+      "updated_at": "2025-08-27T20:22:31Z"
+    },
+    {
+      "name": "mailsender",
+      "description": "Very simple Go app to send notification email. Usually invoked by scripts. A set of standard emails can be built using the JSON formatted configuration file. So several notifications emails can be pre-defined and used accordingly.",
+      "language": "Go",
+      "stars": 0,
+      "topics": [
+        "email",
+        "go"
+      ],
+      "updated_at": "2021-05-03T18:25:30Z"
+    },
+    {
+      "name": "monitfiles",
+      "description": "monitor file changes and execute scripts upon results",
+      "language": "Go",
+      "stars": 0,
+      "topics": [],
+      "updated_at": "2025-09-09T18:22:28Z"
+    }
+  ],
+  "total_stars": 3,
+  "activity": {
+    "recent_pushes": 0,
+    "recent_prs": 0,
+    "recent_issues": 0,
+    "repos_recently_active": [
+      "Mole"
+    ]
+  },
+  "topics": [
+    "email",
+    "go"
+  ]
+}

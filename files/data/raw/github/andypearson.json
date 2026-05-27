@@ -1,0 +1,65 @@
+{
+  "source": "github",
+  "username": "andypearson",
+  "name": "Andy Pearson",
+  "bio": "Programmer. PC gamer. Comic reader. Model painter. Bike rider. Runner. Cat fan. Beard grower. Totally a nerd",
+  "company": "",
+  "location": "Buckinghamshire, UK",
+  "blog": "http://andypearson.co",
+  "followers": 59,
+  "public_repos": 12,
+  "top_language": "JavaScript",
+  "domain": "Frontend/Fullstack",
+  "seniority": "junior/unknown",
+  "top_repos": [
+    {
+      "name": "paint-pad-circles",
+      "description": "Randomly generated Paint Pad background images.",
+      "language": "JavaScript",
+      "stars": 3,
+      "topics": [
+        "art",
+        "canvas",
+        "javascript",
+        "random-generation",
+        "react"
+      ],
+      "updated_at": "2025-12-09T13:32:50Z"
+    },
+    {
+      "name": "trundle",
+      "description": "A gem for reading and writing TextBundle files.",
+      "language": "Ruby",
+      "stars": 2,
+      "topics": [
+        "gem",
+        "markdown",
+        "ruby",
+        "textbundle"
+      ],
+      "updated_at": "2018-11-16T11:20:41Z"
+    }
+  ],
+  "total_stars": 5,
+  "activity": {
+    "recent_pushes": 0,
+    "recent_prs": 0,
+    "recent_issues": 0,
+    "repos_recently_active": [
+      "refactorex",
+      "fellowship",
+      "x86CSS"
+    ]
+  },
+  "topics": [
+    "javascript",
+    "art",
+    "canvas",
+    "gem",
+    "markdown",
+    "react",
+    "ruby",
+    "random-generation",
+    "textbundle"
+  ]
+}

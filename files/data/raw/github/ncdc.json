@@ -1,0 +1,40 @@
+{
+  "source": "github",
+  "username": "ncdc",
+  "name": "Andy Goldstein",
+  "bio": "Kubernetes/Go developer",
+  "company": "Snowflake",
+  "location": "Maryland",
+  "blog": "",
+  "followers": 248,
+  "public_repos": 165,
+  "top_language": "Lua",
+  "domain": "Software Engineering",
+  "seniority": "mid",
+  "top_repos": [
+    {
+      "name": "dotfiles",
+      "description": null,
+      "language": "Lua",
+      "stars": 0,
+      "topics": [],
+      "updated_at": "2024-12-09T17:02:17Z"
+    },
+    {
+      "name": "github-release-stats",
+      "description": null,
+      "language": "Go",
+      "stars": 0,
+      "topics": [],
+      "updated_at": "2023-10-04T20:16:40Z"
+    }
+  ],
+  "total_stars": 0,
+  "activity": {
+    "recent_pushes": 0,
+    "recent_prs": 0,
+    "recent_issues": 0,
+    "repos_recently_active": []
+  },
+  "topics": []
+}

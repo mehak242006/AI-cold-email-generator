@@ -1,0 +1,76 @@
+{
+  "source": "github",
+  "username": "peterc",
+  "name": "Peter Cooper",
+  "bio": "",
+  "company": "realCooperpress ",
+  "location": "United Kingdom",
+  "blog": "https://twitter.com/cooperx86",
+  "followers": 744,
+  "public_repos": 55,
+  "top_language": "Ruby",
+  "domain": "Software Engineering",
+  "seniority": "senior",
+  "top_repos": [
+    {
+      "name": "yellownote",
+      "description": "Classic Mac-style sticky note for macOS",
+      "language": "Swift",
+      "stars": 0,
+      "topics": [
+        "macclassic",
+        "macos",
+        "stickies",
+        "sticky-notes",
+        "swift",
+        "system7"
+      ],
+      "updated_at": "2026-03-13T19:04:59Z"
+    },
+    {
+      "name": "pure_jpeg",
+      "description": "Pure Ruby JPEG encoder and decoder with no native dependencies",
+      "language": "Ruby",
+      "stars": 16,
+      "topics": [
+        "graphics",
+        "jpeg",
+        "jpeg-encoder",
+        "ruby"
+      ],
+      "updated_at": "2026-03-15T21:17:53Z"
+    },
+    {
+      "name": "planetruby",
+      "description": "Planet Ruby - The last month from the top Ruby blogs",
+      "language": "Ruby",
+      "stars": 13,
+      "topics": [],
+      "updated_at": "2026-03-04T18:42:17Z"
+    }
+  ],
+  "total_stars": 54,
+  "activity": {
+    "recent_pushes": 26,
+    "recent_prs": 0,
+    "recent_issues": 0,
+    "repos_recently_active": [
+      "driftwm",
+      "pure_jpeg",
+      "engblogs",
+      "yellownote"
+    ]
+  },
+  "topics": [
+    "macos",
+    "sticky-notes",
+    "swift",
+    "jpeg-encoder",
+    "macclassic",
+    "jpeg",
+    "ruby",
+    "graphics",
+    "system7",
+    "stickies"
+  ]
+}

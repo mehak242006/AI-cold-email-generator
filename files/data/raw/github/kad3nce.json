@@ -1,0 +1,38 @@
+{
+  "source": "github",
+  "username": "kad3nce",
+  "name": "Jedidiah Hurt",
+  "bio": "Long-time full stack developer. Jack of many trades. Fan of functional style. Started on Rails 1.0. Currently enjoying managing a product team practicing CD.",
+  "company": "Idealism Inc",
+  "location": "Eugene, OR",
+  "blog": "jedidiahhurt.com",
+  "followers": 25,
+  "public_repos": 55,
+  "top_language": "Dockerfile",
+  "domain": "Software Engineering",
+  "seniority": "junior/unknown",
+  "top_repos": [
+    {
+      "name": "FlowiseAI-Railway",
+      "description": null,
+      "language": "Dockerfile",
+      "stars": 0,
+      "topics": [],
+      "updated_at": "2023-07-21T23:25:50Z"
+    }
+  ],
+  "total_stars": 0,
+  "activity": {
+    "recent_pushes": 0,
+    "recent_prs": 0,
+    "recent_issues": 0,
+    "repos_recently_active": [
+      "prose",
+      "temporal",
+      "mcporter",
+      "RuView",
+      "open-mercato"
+    ]
+  },
+  "topics": []
+}
